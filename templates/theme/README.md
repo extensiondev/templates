@@ -1,0 +1,43 @@
+<a href="https://extension.js.org" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Powered%20by%20%7C%20Extension.js-0065e6" alt="Powered by Extension.js" align="right" /></a>
+
+# Theme
+
+> A starter browser theme for Chrome, Edge and Firefox. A theme runs no code: `src/manifest.json` holds its colors, once as `chromium:theme` (RGB arrays) and once as `firefox:theme` (CSS colors).
+
+## Commands
+
+### dev
+
+Run the extension in development mode. Target a browser with `--browser`:
+
+```bash
+npm run dev
+npm run dev -- --browser=firefox
+npm run dev -- --browser=edge
+```
+
+### build
+
+Build for production. Convenience scripts target each browser:
+
+```bash
+npm run build           # Chromium (default)
+npm run build:firefox
+npm run build:edge
+```
+
+### preview
+
+Preview the production build in the browser:
+
+```bash
+npm run preview
+```
+
+## Make it yours
+
+Change the colors under `chromium:theme` and `firefox:theme` together, keeping the two in step. Set `toolbar_text` and `tab_text` yourself: when they are left out, Chrome derives them and the result can be hard to read. To preview the colors as you pick them, open the theme in https://themes.extension.dev.
+
+## Learn more
+
+[Extension.js docs](https://extension.js.org).

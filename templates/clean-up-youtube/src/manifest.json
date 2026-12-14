@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json.schemastore.org/chrome-manifest.json",
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Clean Up YouTube",
+  "description": "Hides YouTube Shorts, the suggested videos sidebar and comments, with three switches in a popup.",
+  "firefox:browser_specific_settings": {
+    "gecko": {
+      "id": "{d11b09a4-0e40-45cc-a026-364c6b5f20d5}",
+      "strict_min_version": "127.0"
+    }
+  },
+  "icons": {
+    "16": "images/icon-16.png",
+    "32": "images/icon-32.png",
+    "48": "images/icon-48.png",
+    "64": "images/icon-64.png",
+    "128": "images/icon-128.png"
+  },
+  "action": {
+    "default_popup": "./action/index.html",
+    "default_title": "Clean Up YouTube",
+    "default_icon": {
+      "16": "images/icon-16.png",
+      "32": "images/icon-32.png",
+      "48": "images/icon-48.png",
+      "64": "images/icon-64.png",
+      "128": "images/icon-128.png"
+    }
+  },
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content/scripts.ts"],
+      "run_at": "document_start"
+    }
+  ]
+}

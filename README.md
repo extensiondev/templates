@@ -1,3 +1,77 @@
 # extension.dev templates
 
-extension.dev's own purpose templates and themes.
+extension.dev's own purpose templates and themes. Each template does one job well and is a very useful starting point for it, not a finished product: open it, make it yours, and ship your own version.
+
+This repository is private.
+
+## Shelves
+
+- **Purpose templates** do one job on the web, such as hiding the parts of a site you do not want to see. Each README says what the template can read.
+- **Themes** paint the browser frame, toolbar, tabs and new tab page. A theme runs no code.
+
+| Template | Shelf | Job |
+| --- | --- | --- |
+| [clean-up-youtube](templates/clean-up-youtube) | purpose | Hides YouTube Shorts, the suggested videos sidebar and comments, with three switches in a popup. |
+| [theme](templates/theme) | theme | Paints the browser frame, toolbar, tabs and new tab page in your colors on Chrome, Edge and Firefox. |
+
+## Create from a template
+
+Start from a template on [code.extension.dev](https://code.extension.dev) or from the console at [extension.dev](https://www.extension.dev). Either one copies the template into a new project of yours. A public create link is coming later.
+
+## Layout
+
+```
+templates/<slug>/
+  README.md             what it does, what it can read, and how to make it yours
+  STORE.md              store listing material, with TODO lines the owner fills in
+  template.meta.json    catalog fields, including the purpose fields below
+  src/manifest.json     the extension's manifest
+  extension.config.js   Extension.js config
+  package.json          exact pinned dependencies
+  screenshot.png        the picture the catalog shows
+templates-meta.json     the generated catalog every extension.dev surface reads
+templates-meta.d.ts     its TypeScript types
+scripts/                the catalog generator, the checks and the build
+```
+
+`templates-meta.json` uses the same version 2 schema as the Extension.js templates catalog, plus six fields read from each `template.meta.json`:
+
+| Field | Meaning |
+| --- | --- |
+| `purpose` | The template's job, in one sentence. |
+| `makeItYours` | Three prompts that change the template into your own extension. |
+| `selectors` | The file that holds the page selectors, or `null` (always `null` for a theme). |
+| `standIn` | The stand-in page the template runs against, or `null`. |
+| `shelf` | `purpose` or `theme`. |
+| `builtWith` | The extension.dev product that made it: `mcp`, `code`, `claude-app` or `chatgpt-app`. |
+
+## Work on the templates
+
+Node 22 or later and pnpm, at the version `package.json` names.
+
+```bash
+pnpm install
+pnpm run generate          # rewrite templates-meta.json after changing a template
+pnpm run check             # every check CI runs
+pnpm run build:templates   # build every template for chrome, firefox and edge
+```
+
+To work on one template, run `pnpm exec extension dev` from its folder.
+
+## Checks
+
+`pnpm run check` runs each of these, and CI runs them on every pull request:
+
+- Every `.json` file is strict JSON.
+- Every dependency is pinned to an exact version, and each template pins the same Extension.js version as the root.
+- Every template ships a tracked `screenshot.png` of at least 640x400.
+- Every `template.meta.json` carries the six purpose fields above.
+- No manifest declares `data_collection_permissions`: the owner declares it to Mozilla.
+- Every README has a "Make it yours" section, and every purpose template's README has a "What it can read" section.
+- `templates-meta.json` matches what the generator writes.
+
+## Add a template
+
+1. Add `templates/<slug>/` with the files in the layout above.
+2. Run `pnpm install`, `pnpm run generate`, `pnpm run check` and `pnpm run build:templates`.
+3. Open a pull request. It merges once CI is green.

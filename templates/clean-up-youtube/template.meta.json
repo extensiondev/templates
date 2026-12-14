@@ -1,0 +1,27 @@
+{
+  "title": "Clean Up YouTube",
+  "tags": ["youtube", "content-script", "popup", "typescript"],
+  "difficulty": "beginner",
+  "timeToFirstSuccessMinutes": 2,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Open youtube.com and flip a switch in the popup to hide Shorts, the sidebar or comments",
+    "Edit the lists in src/selectors.ts to change what each switch hides"
+  ],
+  "useCases": [
+    "Hide parts of a site you visit every day",
+    "Starting point for a popup with switches that restyle a page",
+    "A content script that hides elements with CSS and no page reload"
+  ],
+  "docsUrl": "https://extension.js.org/docs",
+  "purpose": "Hides YouTube Shorts, the suggested videos sidebar and comments, with three switches in a popup.",
+  "makeItYours": [
+    "Hide the whole right column on a watch page, not only the suggested videos.",
+    "Add a switch that hides the left navigation menu.",
+    "Turn every switch off by default and give the popup my brand colors."
+  ],
+  "selectors": "src/selectors.ts",
+  "standIn": null,
+  "shelf": "purpose",
+  "builtWith": "mcp"
+}
