@@ -1,0 +1,15 @@
+node_modules
+.pnpm-store/
+dist/
+.extension/
+.extension-js/
+extension-env.d.ts
+.xdg-config/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+templates/*/package-lock.json
+templates/*/yarn.lock
+templates/*/pnpm-lock.yaml
