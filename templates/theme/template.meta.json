@@ -1,0 +1,37 @@
+{
+  "title": "Browser Theme",
+  "tags": [
+    "theme",
+    "colors",
+    "no-code"
+  ],
+  "difficulty": "beginner",
+  "timeToFirstSuccessMinutes": 1,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the theme applied",
+    "Open a new tab to see the frame, toolbar and new tab page colors",
+    "Edit the colors under chromium:theme and firefox:theme in src/manifest.json"
+  ],
+  "useCases": [
+    "A browser theme for Chrome, Edge and Firefox from one manifest",
+    "Starting point for a dark, light or brand-colored theme",
+    "A theme that ships no code, only colors and icons"
+  ],
+  "docsUrl": "https://extension.js.org/docs",
+  "store": {
+    "summary": "A clean light browser theme with a blue accent.",
+    "versionHistory": [
+      "1.0.0 (unreleased): initial version from the theme template. Not yet submitted to any store."
+    ]
+  },
+  "purpose": "Paints the browser frame, toolbar, tabs and new tab page in your colors on Chrome, Edge and Firefox.",
+  "makeItYours": [
+    "Make it a dark theme with a blue accent.",
+    "Change the colors to match my brand, keeping chromium:theme and firefox:theme in step.",
+    "Set toolbar_text and tab_text so every label stays easy to read."
+  ],
+  "selectors": null,
+  "standIn": null,
+  "shelf": "theme",
+  "builtWith": "mcp"
+}

@@ -1,0 +1,8 @@
+packages:
+  - './templates/*'
+
+minimumReleaseAgeExclude:
+  - extension
+  - extension-create
+  - extension-develop
+  - extension-install

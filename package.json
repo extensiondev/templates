@@ -1,0 +1,31 @@
+{
+  "private": true,
+  "name": "extensiondev-templates",
+  "version": "1.0.0",
+  "description": "extension.dev purpose templates and themes",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "generate": "node scripts/catalog/generate-templates-meta.mjs",
+    "build:templates": "node scripts/build/build-all.mjs",
+    "check": "node scripts/checks/run-all.mjs",
+    "check:strict-json": "node scripts/checks/assert-strict-json.mjs",
+    "check:exact-pins": "node scripts/checks/assert-exact-template-pins.mjs",
+    "check:screenshots": "node scripts/checks/assert-template-screenshots.mjs",
+    "check:purpose-meta": "node scripts/checks/assert-purpose-meta.mjs",
+    "check:no-data-declaration": "node scripts/checks/assert-no-data-declaration.mjs",
+    "check:readme-sections": "node scripts/checks/assert-readme-sections.mjs",
+    "check:templates-meta": "node scripts/catalog/generate-templates-meta.mjs --check"
+  },
+  "files": [
+    "templates-meta.json",
+    "templates-meta.d.ts"
+  ],
+  "devDependencies": {
+    "extension": "4.4.5"
+  }
+}

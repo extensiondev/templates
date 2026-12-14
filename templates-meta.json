@@ -1,0 +1,186 @@
+{
+  "version": "2",
+  "sourceRepo": "extensiondev/templates",
+  "generatorVersion": "2",
+  "commit": "main",
+  "generatedAt": "2026-12-14T23:26:09.650Z",
+  "templates": [
+    {
+      "slug": "clean-up-youtube",
+      "name": "clean-up-youtube",
+      "title": "Clean Up YouTube",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "Hides YouTube Shorts, the suggested videos sidebar and comments, with three switches in a popup.",
+      "uiContext": [
+        "content",
+        "action"
+      ],
+      "surfaces": [
+        "content",
+        "action"
+      ],
+      "entrypoints": [
+        "./action/index.html",
+        "content/scripts.ts"
+      ],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "tsconfig.json",
+        "extension.config.js"
+      ],
+      "hasBackground": false,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [
+        "storage"
+      ],
+      "host_permissions": [],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "youtube",
+        "content-script",
+        "popup",
+        "typescript"
+      ],
+      "difficulty": "beginner",
+      "timeToFirstSuccessMinutes": 2,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the extension",
+        "Open youtube.com and flip a switch in the popup to hide Shorts, the sidebar or comments",
+        "Edit the lists in src/selectors.ts to change what each switch hides"
+      ],
+      "useCases": [
+        "Hide parts of a site you visit every day",
+        "Starting point for a popup with switches that restyle a page",
+        "A content script that hides elements with CSS and no page reload"
+      ],
+      "docsUrl": "https://extension.js.org/docs",
+      "files": [
+        "templates/clean-up-youtube/extension.config.js",
+        "templates/clean-up-youtube/src/action/index.html",
+        "templates/clean-up-youtube/src/action/scripts.ts",
+        "templates/clean-up-youtube/src/action/styles.css",
+        "templates/clean-up-youtube/src/content/scripts.ts",
+        "templates/clean-up-youtube/src/images/icon-128.png",
+        "templates/clean-up-youtube/src/images/icon-16.png",
+        "templates/clean-up-youtube/src/images/icon-32.png",
+        "templates/clean-up-youtube/src/images/icon-48.png",
+        "templates/clean-up-youtube/src/images/icon-64.png",
+        "templates/clean-up-youtube/src/images/icon.png",
+        "templates/clean-up-youtube/src/manifest.json",
+        "templates/clean-up-youtube/src/selectors.ts",
+        "templates/clean-up-youtube/src/settings.ts"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": "templates/clean-up-youtube/screenshot.png",
+      "icon": "templates/clean-up-youtube/src/images/icon.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/clean-up-youtube",
+      "purpose": "Hides YouTube Shorts, the suggested videos sidebar and comments, with three switches in a popup.",
+      "makeItYours": [
+        "Hide the whole right column on a watch page, not only the suggested videos.",
+        "Add a switch that hides the left navigation menu.",
+        "Turn every switch off by default and give the popup my brand colors."
+      ],
+      "selectors": "templates/clean-up-youtube/src/selectors.ts",
+      "standIn": null,
+      "shelf": "purpose",
+      "builtWith": "mcp"
+    },
+    {
+      "slug": "theme",
+      "name": "theme",
+      "title": "Browser Theme",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "A starter browser theme: change the colors in src/manifest.json.",
+      "uiContext": [],
+      "surfaces": [],
+      "entrypoints": [],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "extension.config.js"
+      ],
+      "hasBackground": false,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [],
+      "host_permissions": [],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "theme",
+        "colors",
+        "no-code"
+      ],
+      "difficulty": "beginner",
+      "timeToFirstSuccessMinutes": 1,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the theme applied",
+        "Open a new tab to see the frame, toolbar and new tab page colors",
+        "Edit the colors under chromium:theme and firefox:theme in src/manifest.json"
+      ],
+      "useCases": [
+        "A browser theme for Chrome, Edge and Firefox from one manifest",
+        "Starting point for a dark, light or brand-colored theme",
+        "A theme that ships no code, only colors and icons"
+      ],
+      "docsUrl": "https://extension.js.org/docs",
+      "files": [
+        "templates/theme/extension.config.js",
+        "templates/theme/src/images/icon-128.png",
+        "templates/theme/src/images/icon-16.png",
+        "templates/theme/src/images/icon-32.png",
+        "templates/theme/src/images/icon-48.png",
+        "templates/theme/src/images/icon-64.png",
+        "templates/theme/src/images/icon.png",
+        "templates/theme/src/manifest.json"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": "templates/theme/screenshot.png",
+      "icon": "templates/theme/src/images/icon.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/theme",
+      "purpose": "Paints the browser frame, toolbar, tabs and new tab page in your colors on Chrome, Edge and Firefox.",
+      "makeItYours": [
+        "Make it a dark theme with a blue accent.",
+        "Change the colors to match my brand, keeping chromium:theme and firefox:theme in step.",
+        "Set toolbar_text and tab_text so every label stays easy to read."
+      ],
+      "selectors": null,
+      "standIn": null,
+      "shelf": "theme",
+      "builtWith": "mcp"
+    }
+  ]
+}

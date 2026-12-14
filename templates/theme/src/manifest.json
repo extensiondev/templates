@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json.schemastore.org/chrome-manifest.json",
+  "chromium:manifest_version": 3,
+  "firefox:manifest_version": 2,
+  "version": "1.0.0",
+  "firefox:browser_specific_settings": {
+    "gecko": {
+      "id": "{b56ab398-b7fd-4224-9166-1c1a1511a446}"
+    }
+  },
+  "name": "Theme",
+  "description": "A starter browser theme: change the colors in src/manifest.json.",
+  "icons": {
+    "16": "images/icon-16.png",
+    "32": "images/icon-32.png",
+    "48": "images/icon-48.png",
+    "64": "images/icon-64.png",
+    "128": "images/icon-128.png"
+  },
+  "chromium:theme": {
+    "colors": {
+      "frame": [
+        228,
+        228,
+        231
+      ],
+      "frame_inactive": [
+        228,
+        228,
+        231
+      ],
+      "toolbar": [
+        250,
+        250,
+        250
+      ],
+      "toolbar_text": [
+        24,
+        24,
+        27
+      ],
+      "toolbar_button_icon": [
+        24,
+        24,
+        27
+      ],
+      "tab_text": [
+        24,
+        24,
+        27
+      ],
+      "tab_background_text": [
+        82,
+        82,
+        91
+      ],
+      "bookmark_text": [
+        24,
+        24,
+        27
+      ],
+      "omnibox_background": [
+        255,
+        255,
+        255
+      ],
+      "omnibox_text": [
+        24,
+        24,
+        27
+      ],
+      "ntp_background": [
+        250,
+        250,
+        250
+      ],
+      "ntp_text": [
+        24,
+        24,
+        27
+      ],
+      "ntp_link": [
+        37,
+        99,
+        235
+      ]
+    }
+  },
+  "firefox:theme": {
+    "colors": {
+      "frame": "#e4e4e7",
+      "frame_inactive": "#e4e4e7",
+      "tab_background_text": "#52525b",
+      "tab_text": "#18181b",
+      "tab_selected": "#fafafa",
+      "tab_line": "#2563eb",
+      "toolbar": "#fafafa",
+      "toolbar_text": "#18181b",
+      "toolbar_field": "#ffffff",
+      "toolbar_field_text": "#18181b",
+      "toolbar_field_focus": "#ffffff",
+      "popup": "#fafafa",
+      "popup_text": "#18181b",
+      "ntp_background": "#fafafa",
+      "ntp_text": "#18181b"
+    }
+  }
+}
