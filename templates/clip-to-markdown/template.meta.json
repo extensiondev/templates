@@ -1,0 +1,27 @@
+{
+  "title": "Clip to Markdown",
+  "tags": ["markdown", "context-menu", "popup", "typescript"],
+  "difficulty": "beginner",
+  "timeToFirstSuccessMinutes": 2,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Open an article, select a paragraph and open the popup to see it as Markdown",
+    "Edit the selectors in src/selectors.ts to change what counts as the article"
+  ],
+  "useCases": [
+    "Save articles and snippets to a notes app that reads Markdown",
+    "Starting point for a popup and context menu that act on the current page",
+    "A converter that runs inside the page through activeTab with no content script"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "Turns the selection or the whole article on a page into Markdown, then copies it or saves a .md file.",
+  "makeItYours": [
+    "Add YAML front matter with the title, address and date to every clip.",
+    "Add a keyboard shortcut that copies the selection as Markdown.",
+    "Use asterisks for italics and reference-style links at the end of the clip."
+  ],
+  "selectors": "src/selectors.ts",
+  "standIn": null,
+  "shelf": "purpose",
+  "builtWith": "claude-app"
+}

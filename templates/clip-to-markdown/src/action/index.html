@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Clip to Markdown</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <img class="logo" src="../images/icon-48.png" alt="" width="32" height="32" />
+      <h1>Clip to Markdown</h1>
+    </header>
+    <div class="tabs" role="radiogroup" aria-label="What to clip">
+      <label><input type="radio" name="scope" value="selection" /> Selection</label>
+      <label><input type="radio" name="scope" value="article" /> Whole article</label>
+    </div>
+    <textarea id="output" rows="12" spellcheck="false" aria-label="Markdown"></textarea>
+    <div class="row">
+      <button id="copy" type="button">Copy</button>
+      <button id="download" type="button" class="secondary">Download .md</button>
+      <span id="status" role="status"></span>
+    </div>
+    <script src="./scripts.ts"></script>
+  </body>
+</html>

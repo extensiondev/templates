@@ -10,11 +10,12 @@ extension.dev's own purpose templates and themes. Each template does one job wel
 | Template | Shelf | Job |
 | --- | --- | --- |
 | [clean-up-youtube](templates/clean-up-youtube) | purpose | Hides YouTube Shorts, the suggested videos sidebar and comments, with three switches in a popup. |
+| [clip-to-markdown](templates/clip-to-markdown) | purpose | Turns the selection or the whole article on a page into Markdown, then copies it or saves a .md file. |
+| [focus-gate](templates/focus-gate) | purpose | Puts a short countdown gate in front of the sites you list, with a popup switch to turn focus on or off. |
 | [hide-private-data](templates/hide-private-data) | purpose | Hides emails, phone numbers and card numbers on every page behind one switch in a popup. |
+| [pull-request-helper](templates/pull-request-helper) | purpose | Lists the changed files on a GitHub pull request and lets you mark each one as reviewed. |
 | [word-saver](templates/word-saver) | purpose | Saves a word you select on any page with its sentence, and lists your words in a popup with search, CSV export and delete. |
 | [youtube-notes](templates/youtube-notes) | purpose | Shows a YouTube video's transcript in a side panel and keeps timestamped notes for each video. |
-| [pull-request-helper](templates/pull-request-helper) | purpose | Lists the changed files on a GitHub pull request and lets you mark each one as reviewed. |
-| [focus-gate](templates/focus-gate) | purpose | Puts a short countdown gate in front of the sites you list, with a popup switch to turn focus on or off. |
 | [theme](templates/theme) | theme | Paints the browser frame, toolbar, tabs and new tab page in your colors on Chrome, Edge and Firefox. |
 
 ## Create from a template

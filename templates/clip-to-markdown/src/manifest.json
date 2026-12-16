@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json.schemastore.org/chrome-manifest.json",
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Clip to Markdown",
+  "description": "Turns the selection or the whole article on a page into Markdown, then copies it or saves a .md file.",
+  "firefox:browser_specific_settings": {
+    "gecko": {
+      "id": "{0b8f4e62-3d1a-4c7e-b2f9-5a6d8c1e4f73}",
+      "strict_min_version": "115.0"
+    }
+  },
+  "icons": {
+    "16": "images/icon-16.png",
+    "32": "images/icon-32.png",
+    "48": "images/icon-48.png",
+    "128": "images/icon-128.png"
+  },
+  "action": {
+    "default_popup": "./action/index.html",
+    "default_title": "Clip to Markdown",
+    "default_icon": {
+      "16": "images/icon-16.png",
+      "32": "images/icon-32.png",
+      "48": "images/icon-48.png",
+      "128": "images/icon-128.png"
+    }
+  },
+  "chromium:background": {
+    "service_worker": "background.ts"
+  },
+  "firefox:background": {
+    "scripts": ["background.ts"]
+  },
+  "permissions": ["activeTab", "scripting", "contextMenus", "clipboardWrite"]
+}
