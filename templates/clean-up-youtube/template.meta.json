@@ -13,7 +13,7 @@
     "Starting point for a popup with switches that restyle a page",
     "A content script that hides elements with CSS and no page reload"
   ],
-  "docsUrl": "https://extension.js.org/docs",
+  "docsUrl": "https://docs.extension.dev/",
   "purpose": "Hides YouTube Shorts, the suggested videos sidebar and comments, with three switches in a popup.",
   "makeItYours": [
     "Hide the whole right column on a watch page, not only the suggested videos.",

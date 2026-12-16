@@ -17,7 +17,7 @@
     "Starting point for a dark, light or brand-colored theme",
     "A theme that ships no code, only colors and icons"
   ],
-  "docsUrl": "https://extension.js.org/docs",
+  "docsUrl": "https://docs.extension.dev/",
   "store": {
     "summary": "A clean light browser theme with a blue accent.",
     "versionHistory": [

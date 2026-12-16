@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-16T19:52:17.698Z",
+  "generatedAt": "2026-12-16T20:15:33.903Z",
   "templates": [
     {
       "slug": "clean-up-youtube",
@@ -67,7 +67,7 @@
         "Starting point for a popup with switches that restyle a page",
         "A content script that hides elements with CSS and no page reload"
       ],
-      "docsUrl": "https://extension.js.org/docs",
+      "docsUrl": "https://docs.extension.dev/",
       "files": [
         "templates/clean-up-youtube/extension.config.js",
         "templates/clean-up-youtube/src/action/index.html",
@@ -152,7 +152,7 @@
         "Starting point for a dark, light or brand-colored theme",
         "A theme that ships no code, only colors and icons"
       ],
-      "docsUrl": "https://extension.js.org/docs",
+      "docsUrl": "https://docs.extension.dev/",
       "files": [
         "templates/theme/extension.config.js",
         "templates/theme/src/images/icon-128.png",
