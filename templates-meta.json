@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-14T23:26:09.650Z",
+  "generatedAt": "2026-12-16T19:52:17.698Z",
   "templates": [
     {
       "slug": "clean-up-youtube",
@@ -165,8 +165,7 @@
       ],
       "browsers": [
         "chrome",
-        "edge",
-        "firefox"
+        "edge"
       ],
       "screenshot": "templates/theme/screenshot.png",
       "icon": "templates/theme/src/images/icon.png",

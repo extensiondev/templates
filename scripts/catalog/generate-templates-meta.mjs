@@ -529,7 +529,7 @@ function buildTemplateEntry(templateDir, problems) {
     docsUrl: curated.docsUrl,
     video: curated.video,
     files: collectFiles(templateDir, slug),
-    browsers: ['chrome', 'edge', 'firefox'],
+    browsers: manifest.theme ? ['chrome', 'edge'] : ['chrome', 'edge', 'firefox'],
     screenshot: detectScreenshot(templateDir, slug),
     icon: detectTemplateIcon(templateDir, slug, manifest),
     repositoryUrl: `https://github.com/${REPO}/tree/main/templates/${slug}`,
