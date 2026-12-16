@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Chat Companion settings</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>AI Chat Companion settings</h1>
+      <p class="lede">
+        Your key is kept in this browser's extension storage and is sent only
+        to the provider you pick.
+      </p>
+      <form id="settings">
+        <label>
+          Provider
+          <select id="provider"></select>
+        </label>
+        <label>
+          API key
+          <input id="api-key" type="password" autocomplete="off" spellcheck="false" />
+        </label>
+        <label>
+          Model
+          <input id="model" type="text" spellcheck="false" />
+        </label>
+        <div class="row">
+          <button type="submit">Save</button>
+          <button id="remove" type="button" class="secondary">Remove key</button>
+          <span id="status" role="status"></span>
+        </div>
+      </form>
+    </main>
+    <script src="./scripts.ts"></script>
+  </body>
+</html>

@@ -3,8 +3,119 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-16T23:41:11.541Z",
+  "generatedAt": "2026-12-16T23:41:22.819Z",
   "templates": [
+    {
+      "slug": "ai-chat-companion",
+      "name": "ai-chat-companion",
+      "title": "AI Chat Companion",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "A side panel chat about the current page, using your own API key for the AI provider you pick.",
+      "uiContext": [
+        "sidebar",
+        "action",
+        "options",
+        "background"
+      ],
+      "surfaces": [
+        "action",
+        "sidebar",
+        "options",
+        "background"
+      ],
+      "entrypoints": [
+        "sidebar/index.html",
+        "options/index.html",
+        "background.ts"
+      ],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "tsconfig.json",
+        "extension.config.js"
+      ],
+      "hasBackground": true,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [
+        "storage",
+        "activeTab",
+        "scripting",
+        "sidePanel"
+      ],
+      "host_permissions": [
+        "https://api.openai.com/*",
+        "https://api.anthropic.com/*"
+      ],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "ai",
+        "side-panel",
+        "options",
+        "typescript"
+      ],
+      "difficulty": "intermediate",
+      "timeToFirstSuccessMinutes": 3,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the extension",
+        "Open Settings from the side panel, pick a provider and paste your API key",
+        "Open any article, tick Include this page and ask for a summary"
+      ],
+      "useCases": [
+        "Ask questions about the page you are reading with your own AI key",
+        "Starting point for a side panel that calls an AI provider",
+        "An options page that keeps a secret in local extension storage"
+      ],
+      "docsUrl": "https://docs.extension.dev/",
+      "files": [
+        "templates/ai-chat-companion/extension.config.js",
+        "templates/ai-chat-companion/src/background.ts",
+        "templates/ai-chat-companion/src/images/icon-128.png",
+        "templates/ai-chat-companion/src/images/icon-16.png",
+        "templates/ai-chat-companion/src/images/icon-32.png",
+        "templates/ai-chat-companion/src/images/icon-48.png",
+        "templates/ai-chat-companion/src/manifest.json",
+        "templates/ai-chat-companion/src/options/index.html",
+        "templates/ai-chat-companion/src/options/scripts.ts",
+        "templates/ai-chat-companion/src/options/styles.css",
+        "templates/ai-chat-companion/src/page.ts",
+        "templates/ai-chat-companion/src/providers.ts",
+        "templates/ai-chat-companion/src/settings.ts",
+        "templates/ai-chat-companion/src/sidebar/index.html",
+        "templates/ai-chat-companion/src/sidebar/scripts.ts",
+        "templates/ai-chat-companion/src/sidebar/styles.css"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": "templates/ai-chat-companion/screenshot.png",
+      "icon": "templates/ai-chat-companion/src/images/icon-128.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/ai-chat-companion",
+      "purpose": "A side panel chat about the current page, using your own API key for the AI provider you pick.",
+      "makeItYours": [
+        "Add Google Gemini as a third provider next to OpenAI and Anthropic.",
+        "Add buttons for Summarize, Explain simply and Translate that send the page with a fixed prompt.",
+        "Keep the last ten conversations in local storage and show them in a history list."
+      ],
+      "selectors": null,
+      "standIn": null,
+      "shelf": "purpose",
+      "builtWith": "claude-app"
+    },
     {
       "slug": "clean-up-youtube",
       "name": "clean-up-youtube",

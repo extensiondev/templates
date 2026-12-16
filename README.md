@@ -9,6 +9,7 @@ extension.dev's own purpose templates and themes. Each template does one job wel
 
 | Template | Shelf | Job |
 | --- | --- | --- |
+| [ai-chat-companion](templates/ai-chat-companion) | purpose | A side panel chat about the current page, using your own API key for the AI provider you pick. |
 | [clean-up-youtube](templates/clean-up-youtube) | purpose | Hides YouTube Shorts, the suggested videos sidebar and comments, with three switches in a popup. |
 | [clip-to-markdown](templates/clip-to-markdown) | purpose | Turns the selection or the whole article on a page into Markdown, then copies it or saves a .md file. |
 | [focus-gate](templates/focus-gate) | purpose | Puts a short countdown gate in front of the sites you list, with a popup switch to turn focus on or off. |

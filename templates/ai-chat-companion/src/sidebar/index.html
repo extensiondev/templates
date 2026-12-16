@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Chat Companion</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <img class="logo" src="../images/icon-48.png" alt="" width="28" height="28" />
+      <h1>AI Chat Companion</h1>
+      <button id="settings" class="link" type="button">Settings</button>
+    </header>
+    <p id="setup" class="notice" hidden>
+      Add your API key in <button id="open-options" class="link" type="button">Settings</button> to start.
+    </p>
+    <ol id="messages" aria-live="polite"></ol>
+    <form id="composer">
+      <label class="include">
+        <input id="include-page" type="checkbox" />
+        Include this page
+      </label>
+      <textarea id="prompt" rows="3" placeholder="Ask about this page" required></textarea>
+      <div class="row">
+        <span id="status" role="status"></span>
+        <button id="send" type="submit">Send</button>
+      </div>
+    </form>
+    <script src="./scripts.ts"></script>
+  </body>
+</html>
