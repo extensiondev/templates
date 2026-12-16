@@ -2,8 +2,6 @@
 
 extension.dev's own purpose templates and themes. Each template does one job well and is a very useful starting point for it, not a finished product: open it, make it yours, and ship your own version.
 
-This repository is private.
-
 ## Shelves
 
 - **Purpose templates** do one job on the web, such as hiding the parts of a site you do not want to see. Each README says what the template can read.
