@@ -14,6 +14,7 @@ extension.dev's own purpose templates and themes. Each template does one job wel
 | [word-saver](templates/word-saver) | purpose | Saves a word you select on any page with its sentence, and lists your words in a popup with search, CSV export and delete. |
 | [youtube-notes](templates/youtube-notes) | purpose | Shows a YouTube video's transcript in a side panel and keeps timestamped notes for each video. |
 | [pull-request-helper](templates/pull-request-helper) | purpose | Lists the changed files on a GitHub pull request and lets you mark each one as reviewed. |
+| [focus-gate](templates/focus-gate) | purpose | Puts a short countdown gate in front of the sites you list, with a popup switch to turn focus on or off. |
 | [theme](templates/theme) | theme | Paints the browser frame, toolbar, tabs and new tab page in your colors on Chrome, Edge and Firefox. |
 
 ## Create from a template

@@ -1,0 +1,34 @@
+{
+  "title": "Focus Gate",
+  "tags": [
+    "productivity",
+    "focus",
+    "content-script",
+    "options-page",
+    "popup",
+    "typescript"
+  ],
+  "difficulty": "beginner",
+  "timeToFirstSuccessMinutes": 2,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Open one of the example sites, such as news.ycombinator.com, and meet the gate",
+    "Change the list of sites and the countdown on the options page"
+  ],
+  "useCases": [
+    "Add a pause before opening sites that pull you away from work",
+    "Starting point for an options page, a popup and a content script that share settings",
+    "Cover a page before it paints with a document_start content script"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "Puts a short countdown gate in front of the sites you list, with a popup switch to turn focus on or off.",
+  "makeItYours": [
+    "Only show the gate between 9 and 5 on weekdays.",
+    "Make me type why I want to visit before Continue unlocks.",
+    "Count how many times I turned back and show it in the popup."
+  ],
+  "selectors": null,
+  "standIn": null,
+  "shelf": "purpose",
+  "builtWith": "claude-app"
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Focus Gate settings</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Focus Gate</h1>
+      <p class="lede">
+        Visiting a listed site shows a gate with a countdown before you can
+        continue. A site covers its subdomains.
+      </p>
+      <form id="form">
+        <label for="sites">Distracting sites, one per line</label>
+        <textarea id="sites" rows="8" spellcheck="false"></textarea>
+        <label for="seconds">Countdown in seconds</label>
+        <input id="seconds" type="number" min="0" max="120" step="1" />
+        <div class="actions">
+          <button type="submit">Save</button>
+          <span id="saved" role="status"></span>
+        </div>
+      </form>
+    </main>
+    <script src="./scripts.ts"></script>
+  </body>
+</html>

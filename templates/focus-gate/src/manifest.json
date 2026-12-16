@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json.schemastore.org/chrome-manifest.json",
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Focus Gate",
+  "description": "Puts a short countdown gate in front of the sites you list, with a popup switch to turn focus on or off.",
+  "firefox:browser_specific_settings": {
+    "gecko": {
+      "id": "{f0c5a7e2-9b34-4d1e-8a62-1c7e3b9d5f48}",
+      "strict_min_version": "127.0"
+    }
+  },
+  "icons": {
+    "16": "images/icon-16.png",
+    "32": "images/icon-32.png",
+    "48": "images/icon-48.png",
+    "64": "images/icon-64.png",
+    "128": "images/icon-128.png"
+  },
+  "action": {
+    "default_popup": "./action/index.html",
+    "default_title": "Focus Gate",
+    "default_icon": {
+      "16": "images/icon-16.png",
+      "32": "images/icon-32.png",
+      "48": "images/icon-48.png",
+      "64": "images/icon-64.png",
+      "128": "images/icon-128.png"
+    }
+  },
+  "options_ui": {
+    "page": "./options/index.html",
+    "open_in_tab": true
+  },
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content/scripts.ts"],
+      "css": ["content/styles.css"],
+      "run_at": "document_start"
+    }
+  ]
+}

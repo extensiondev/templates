@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-16T23:38:06.880Z",
+  "generatedAt": "2026-12-16T23:38:07.305Z",
   "templates": [
     {
       "slug": "clean-up-youtube",
@@ -102,6 +102,113 @@
       "standIn": null,
       "shelf": "purpose",
       "builtWith": "mcp"
+    },
+    {
+      "slug": "focus-gate",
+      "name": "focus-gate",
+      "title": "Focus Gate",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "Puts a short countdown gate in front of the sites you list, with a popup switch to turn focus on or off.",
+      "uiContext": [
+        "content",
+        "action",
+        "options"
+      ],
+      "surfaces": [
+        "content",
+        "action",
+        "options"
+      ],
+      "entrypoints": [
+        "./action/index.html",
+        "./options/index.html",
+        "content/scripts.ts",
+        "content/styles.css"
+      ],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "tsconfig.json",
+        "extension.config.js"
+      ],
+      "hasBackground": false,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [
+        "storage"
+      ],
+      "host_permissions": [],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "productivity",
+        "focus",
+        "content-script",
+        "options-page",
+        "popup",
+        "typescript"
+      ],
+      "difficulty": "beginner",
+      "timeToFirstSuccessMinutes": 2,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the extension",
+        "Open one of the example sites, such as news.ycombinator.com, and meet the gate",
+        "Change the list of sites and the countdown on the options page"
+      ],
+      "useCases": [
+        "Add a pause before opening sites that pull you away from work",
+        "Starting point for an options page, a popup and a content script that share settings",
+        "Cover a page before it paints with a document_start content script"
+      ],
+      "docsUrl": "https://docs.extension.dev/",
+      "files": [
+        "templates/focus-gate/extension.config.js",
+        "templates/focus-gate/src/action/index.html",
+        "templates/focus-gate/src/action/scripts.ts",
+        "templates/focus-gate/src/action/styles.css",
+        "templates/focus-gate/src/content/scripts.ts",
+        "templates/focus-gate/src/content/styles.css",
+        "templates/focus-gate/src/images/icon-128.png",
+        "templates/focus-gate/src/images/icon-16.png",
+        "templates/focus-gate/src/images/icon-32.png",
+        "templates/focus-gate/src/images/icon-48.png",
+        "templates/focus-gate/src/images/icon-64.png",
+        "templates/focus-gate/src/images/icon.png",
+        "templates/focus-gate/src/manifest.json",
+        "templates/focus-gate/src/options/index.html",
+        "templates/focus-gate/src/options/scripts.ts",
+        "templates/focus-gate/src/options/styles.css",
+        "templates/focus-gate/src/settings.ts"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": "templates/focus-gate/screenshot.png",
+      "icon": "templates/focus-gate/src/images/icon.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/focus-gate",
+      "purpose": "Puts a short countdown gate in front of the sites you list, with a popup switch to turn focus on or off.",
+      "makeItYours": [
+        "Only show the gate between 9 and 5 on weekdays.",
+        "Make me type why I want to visit before Continue unlocks.",
+        "Count how many times I turned back and show it in the popup."
+      ],
+      "selectors": null,
+      "standIn": null,
+      "shelf": "purpose",
+      "builtWith": "claude-app"
     },
     {
       "slug": "hide-private-data",
