@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-16T22:12:31.741Z",
+  "generatedAt": "2026-12-16T23:32:24.500Z",
   "templates": [
     {
       "slug": "clean-up-youtube",
@@ -278,6 +278,107 @@
       "standIn": null,
       "shelf": "theme",
       "builtWith": "mcp"
+    },
+    {
+      "slug": "word-saver",
+      "name": "word-saver",
+      "title": "Word Saver",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "Saves a word you select on any page with its sentence, and lists your words in a popup with search, CSV export and delete.",
+      "uiContext": [
+        "content",
+        "action",
+        "background"
+      ],
+      "surfaces": [
+        "content",
+        "action",
+        "background"
+      ],
+      "entrypoints": [
+        "./action/index.html",
+        "background.ts",
+        "content/scripts.ts"
+      ],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "tsconfig.json",
+        "extension.config.js"
+      ],
+      "hasBackground": true,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [
+        "storage",
+        "contextMenus"
+      ],
+      "host_permissions": [],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "language-learning",
+        "content-script",
+        "context-menu",
+        "typescript"
+      ],
+      "difficulty": "beginner",
+      "timeToFirstSuccessMinutes": 2,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the extension",
+        "Select a word on any page and click the Save button that appears",
+        "Open the popup to search your words, delete one or export them to CSV"
+      ],
+      "useCases": [
+        "Collect new vocabulary with its sentence while you read in another language",
+        "Starting point for a content script button that acts on a selection",
+        "A popup list over chrome.storage with search, delete and export"
+      ],
+      "docsUrl": "https://docs.extension.dev/",
+      "files": [
+        "templates/word-saver/extension.config.js",
+        "templates/word-saver/src/action/index.html",
+        "templates/word-saver/src/action/scripts.ts",
+        "templates/word-saver/src/action/styles.css",
+        "templates/word-saver/src/background.ts",
+        "templates/word-saver/src/content/scripts.ts",
+        "templates/word-saver/src/images/icon-128.png",
+        "templates/word-saver/src/images/icon-16.png",
+        "templates/word-saver/src/images/icon-32.png",
+        "templates/word-saver/src/images/icon-48.png",
+        "templates/word-saver/src/manifest.json",
+        "templates/word-saver/src/sentence.ts",
+        "templates/word-saver/src/words.ts"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": "templates/word-saver/screenshot.png",
+      "icon": "templates/word-saver/src/images/icon-128.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/word-saver",
+      "purpose": "Saves a word you select on any page with its sentence, and lists your words in a popup with search, CSV export and delete.",
+      "makeItYours": [
+        "Look up each saved word in a free dictionary API and save its definition.",
+        "Let me tag words by language and filter the list by tag.",
+        "Export to an Anki-ready file with the word on the front and the sentence on the back."
+      ],
+      "selectors": null,
+      "standIn": null,
+      "shelf": "purpose",
+      "builtWith": "claude-app"
     }
   ]
 }

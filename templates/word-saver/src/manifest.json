@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json.schemastore.org/chrome-manifest.json",
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Word Saver",
+  "description": "Saves a word you select on any page with its sentence, and lists your words in a popup with search, CSV export and delete.",
+  "firefox:browser_specific_settings": {
+    "gecko": {
+      "id": "{a4d29c71-6e5b-4f08-9c3a-2b7e1d8f5a96}",
+      "strict_min_version": "115.0"
+    }
+  },
+  "icons": {
+    "16": "images/icon-16.png",
+    "32": "images/icon-32.png",
+    "48": "images/icon-48.png",
+    "128": "images/icon-128.png"
+  },
+  "action": {
+    "default_popup": "./action/index.html",
+    "default_title": "Word Saver",
+    "default_icon": {
+      "16": "images/icon-16.png",
+      "32": "images/icon-32.png",
+      "48": "images/icon-48.png",
+      "128": "images/icon-128.png"
+    }
+  },
+  "chromium:background": {
+    "service_worker": "background.ts"
+  },
+  "firefox:background": {
+    "scripts": ["background.ts"]
+  },
+  "permissions": ["storage", "contextMenus"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content/scripts.ts"],
+      "run_at": "document_idle"
+    }
+  ]
+}

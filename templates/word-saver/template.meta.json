@@ -1,0 +1,27 @@
+{
+  "title": "Word Saver",
+  "tags": ["language-learning", "content-script", "context-menu", "typescript"],
+  "difficulty": "beginner",
+  "timeToFirstSuccessMinutes": 2,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Select a word on any page and click the Save button that appears",
+    "Open the popup to search your words, delete one or export them to CSV"
+  ],
+  "useCases": [
+    "Collect new vocabulary with its sentence while you read in another language",
+    "Starting point for a content script button that acts on a selection",
+    "A popup list over chrome.storage with search, delete and export"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "Saves a word you select on any page with its sentence, and lists your words in a popup with search, CSV export and delete.",
+  "makeItYours": [
+    "Look up each saved word in a free dictionary API and save its definition.",
+    "Let me tag words by language and filter the list by tag.",
+    "Export to an Anki-ready file with the word on the front and the sentence on the back."
+  ],
+  "selectors": null,
+  "standIn": null,
+  "shelf": "purpose",
+  "builtWith": "claude-app"
+}
