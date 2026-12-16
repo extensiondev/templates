@@ -1,0 +1,33 @@
+{
+  "title": "YouTube Notes and Transcript",
+  "tags": [
+    "youtube",
+    "side-panel",
+    "content-script",
+    "storage",
+    "typescript"
+  ],
+  "difficulty": "intermediate",
+  "timeToFirstSuccessMinutes": 3,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Open a YouTube video and click the toolbar button to open the side panel",
+    "Write a note, then click its timestamp to jump the video back to that moment"
+  ],
+  "useCases": [
+    "Take timestamped notes on talks, courses and tutorials",
+    "Starting point for a side panel that talks to a content script",
+    "Read what a page already shows, such as a transcript, with no network calls"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "Shows a YouTube video's transcript in a side panel and keeps timestamped notes for each video.",
+  "makeItYours": [
+    "Add an Export as Markdown button that copies every note with a link to its moment.",
+    "Let me tag each note with a color and filter the list by tag.",
+    "Give the side panel my brand colors and rename it to Study Notes."
+  ],
+  "selectors": "src/selectors.ts",
+  "standIn": null,
+  "shelf": "purpose",
+  "builtWith": "claude-app"
+}

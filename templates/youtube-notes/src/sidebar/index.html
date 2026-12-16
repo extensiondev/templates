@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>YouTube Notes</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <img class="logo" src="../images/icon.png" alt="" width="32" height="32" />
+      <div class="heading">
+        <h1 id="title">YouTube Notes</h1>
+        <p class="lede" id="status">Open a YouTube video to take notes.</p>
+      </div>
+    </header>
+
+    <section class="block" id="notes-block" hidden>
+      <form id="note-form" class="note-form">
+        <label class="sr-only" for="note-text">Note</label>
+        <textarea
+          id="note-text"
+          rows="3"
+          placeholder="Write a note. It is stamped with the video's current time."
+        ></textarea>
+        <button type="submit" id="add-note">Add note at <span id="now">0:00</span></button>
+      </form>
+      <ol id="notes" class="list"></ol>
+    </section>
+
+    <section class="block" id="transcript-block" hidden>
+      <div class="block-head">
+        <h2>Transcript</h2>
+        <button type="button" id="load-transcript" class="ghost">Load</button>
+      </div>
+      <p class="hint" id="transcript-hint">
+        Shows the transcript when the video has one. Press Load to open it.
+      </p>
+      <ol id="transcript" class="list transcript"></ol>
+    </section>
+
+    <script src="./scripts.ts"></script>
+  </body>
+</html>

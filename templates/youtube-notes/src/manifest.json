@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json.schemastore.org/chrome-manifest.json",
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "YouTube Notes and Transcript",
+  "description": "Shows a YouTube video's transcript in a side panel and keeps timestamped notes for each video.",
+  "firefox:browser_specific_settings": {
+    "gecko": {
+      "id": "{6b0f3c2e-8d1a-4c57-9e0b-3f4a5d6c7e81}",
+      "strict_min_version": "127.0"
+    }
+  },
+  "icons": {
+    "16": "images/icon-16.png",
+    "32": "images/icon-32.png",
+    "48": "images/icon-48.png",
+    "64": "images/icon-64.png",
+    "128": "images/icon-128.png"
+  },
+  "action": {
+    "default_title": "YouTube Notes and Transcript",
+    "default_icon": {
+      "16": "images/icon-16.png",
+      "32": "images/icon-32.png",
+      "48": "images/icon-48.png",
+      "64": "images/icon-64.png",
+      "128": "images/icon-128.png"
+    }
+  },
+  "background": {
+    "chromium:service_worker": "background.ts",
+    "firefox:scripts": ["background.ts"]
+  },
+  "chromium:side_panel": {
+    "default_path": "sidebar/index.html"
+  },
+  "firefox:sidebar_action": {
+    "default_panel": "sidebar/index.html",
+    "default_title": "YouTube Notes",
+    "default_icon": "images/icon-32.png"
+  },
+  "chromium:permissions": ["storage", "sidePanel"],
+  "firefox:permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "js": ["content/scripts.ts"]
+    }
+  ]
+}
