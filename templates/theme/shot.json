@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "build": {
+    "template": "theme",
+    "sha": "75ef985"
+  },
+  "browser": "chromium",
+  "surface": "newtab",
+  "view": {
+    "width": 1280,
+    "height": 800,
+    "theme": "light"
+  },
+  "pin": "511527611056c6cc40c49fd8f292748a1129afd5",
+  "png": "90459a2637018e2d88f88f4e2b0e7257134541b5bed810ddcfdf0d49728d9cf0"
+}

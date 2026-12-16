@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "build": {
+    "template": "clean-up-youtube",
+    "sha": "75ef985"
+  },
+  "browser": "chromium",
+  "surface": "popup",
+  "view": {
+    "width": 1280,
+    "height": 800,
+    "theme": "light"
+  },
+  "pin": "511527611056c6cc40c49fd8f292748a1129afd5",
+  "png": "836f12661c0494997510a789b3d126796465569fb332801a23949bed083c11c5"
+}
