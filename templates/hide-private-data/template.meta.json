@@ -1,0 +1,27 @@
+{
+  "title": "Hide Private Data",
+  "tags": ["privacy", "content-script", "popup", "typescript"],
+  "difficulty": "beginner",
+  "timeToFirstSuccessMinutes": 2,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Open a page that shows an email address or phone number and turn on the switch in the popup",
+    "Edit the patterns in src/patterns.ts to change what gets hidden"
+  ],
+  "useCases": [
+    "Share your screen or record a demo without showing personal details",
+    "Starting point for a popup switch that changes every open tab",
+    "A content script that finds text on any page and masks it with no reload"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "Hides emails, phone numbers and card numbers on every page behind one switch in a popup.",
+  "makeItYours": [
+    "Also hide US Social Security numbers and IBAN bank account numbers.",
+    "Run only on mail.google.com and my company's admin pages.",
+    "Blur the hidden values instead of drawing a solid bar, and start with the switch on."
+  ],
+  "selectors": "src/patterns.ts",
+  "standIn": null,
+  "shelf": "purpose",
+  "builtWith": "mcp"
+}

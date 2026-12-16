@@ -10,6 +10,7 @@ extension.dev's own purpose templates and themes. Each template does one job wel
 | Template | Shelf | Job |
 | --- | --- | --- |
 | [clean-up-youtube](templates/clean-up-youtube) | purpose | Hides YouTube Shorts, the suggested videos sidebar and comments, with three switches in a popup. |
+| [hide-private-data](templates/hide-private-data) | purpose | Hides emails, phone numbers and card numbers on every page behind one switch in a popup. |
 | [theme](templates/theme) | theme | Paints the browser frame, toolbar, tabs and new tab page in your colors on Chrome, Edge and Firefox. |
 
 ## Create from a template
