@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-16T23:38:02.019Z",
+  "generatedAt": "2026-12-16T23:38:06.880Z",
   "templates": [
     {
       "slug": "clean-up-youtube",
@@ -200,6 +200,101 @@
       "standIn": null,
       "shelf": "purpose",
       "builtWith": "mcp"
+    },
+    {
+      "slug": "pull-request-helper",
+      "name": "pull-request-helper",
+      "title": "Pull Request Helper",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "Lists the changed files on a GitHub pull request and lets you mark each one as reviewed.",
+      "uiContext": [
+        "content"
+      ],
+      "surfaces": [
+        "content"
+      ],
+      "entrypoints": [
+        "content/scripts.ts",
+        "content/styles.css"
+      ],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "tsconfig.json",
+        "extension.config.js"
+      ],
+      "hasBackground": false,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [
+        "storage"
+      ],
+      "host_permissions": [],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "github",
+        "code-review",
+        "content-script",
+        "storage",
+        "typescript"
+      ],
+      "difficulty": "beginner",
+      "timeToFirstSuccessMinutes": 2,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the extension",
+        "Open the Files changed tab of any GitHub pull request",
+        "Tick files as you review them and watch the progress bar fill"
+      ],
+      "useCases": [
+        "Keep track of a long code review across visits",
+        "Starting point for a panel injected into a single-page app",
+        "Keep state per page in storage with no API token"
+      ],
+      "docsUrl": "https://docs.extension.dev/",
+      "files": [
+        "templates/pull-request-helper/extension.config.js",
+        "templates/pull-request-helper/src/content/scripts.ts",
+        "templates/pull-request-helper/src/content/styles.css",
+        "templates/pull-request-helper/src/images/icon-128.png",
+        "templates/pull-request-helper/src/images/icon-16.png",
+        "templates/pull-request-helper/src/images/icon-32.png",
+        "templates/pull-request-helper/src/images/icon-48.png",
+        "templates/pull-request-helper/src/images/icon-64.png",
+        "templates/pull-request-helper/src/images/icon.png",
+        "templates/pull-request-helper/src/manifest.json",
+        "templates/pull-request-helper/src/reviewed.ts",
+        "templates/pull-request-helper/src/selectors.ts"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": "templates/pull-request-helper/screenshot.png",
+      "icon": "templates/pull-request-helper/src/images/icon.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/pull-request-helper",
+      "purpose": "Lists the changed files on a GitHub pull request and lets you mark each one as reviewed.",
+      "makeItYours": [
+        "Keep my ticks in step with GitHub's own Viewed checkbox on each file.",
+        "Group the files by folder and put test files last.",
+        "Move the panel to the left side and give it my brand colors."
+      ],
+      "selectors": "templates/pull-request-helper/src/selectors.ts",
+      "standIn": null,
+      "shelf": "purpose",
+      "builtWith": "claude-app"
     },
     {
       "slug": "theme",

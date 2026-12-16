@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json.schemastore.org/chrome-manifest.json",
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Pull Request Helper",
+  "description": "Lists the changed files on a GitHub pull request and lets you mark each one as reviewed.",
+  "firefox:browser_specific_settings": {
+    "gecko": {
+      "id": "{a3c8e1d4-27b6-4f0a-9c15-6e2d8b4f7a90}",
+      "strict_min_version": "127.0"
+    }
+  },
+  "icons": {
+    "16": "images/icon-16.png",
+    "32": "images/icon-32.png",
+    "48": "images/icon-48.png",
+    "64": "images/icon-64.png",
+    "128": "images/icon-128.png"
+  },
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*"],
+      "js": ["content/scripts.ts"],
+      "css": ["content/styles.css"]
+    }
+  ]
+}
