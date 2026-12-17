@@ -10,7 +10,19 @@ importers:
     devDependencies:
       extension:
         specifier: 4.4.5
+        version: 4.4.5(svelte@5.61.0)(webpack@5.113.0)
+
+  templates/ai-chat-companion:
+    devDependencies:
+      '@types/chrome':
+        specifier: 0.0.287
+        version: 0.0.287
+      extension:
+        specifier: 4.4.5
         version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0(postcss@8.5.23))
+      typescript:
+        specifier: 7.0.2
+        version: 7.0.2
 
   templates/clean-up-youtube:
     devDependencies:
@@ -19,7 +31,31 @@ importers:
         version: 0.0.287
       extension:
         specifier: 4.4.5
-        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0(postcss@8.5.23))
+        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0)
+      typescript:
+        specifier: 7.0.2
+        version: 7.0.2
+
+  templates/clip-to-markdown:
+    devDependencies:
+      '@types/chrome':
+        specifier: 0.0.287
+        version: 0.0.287
+      extension:
+        specifier: 4.4.5
+        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0)
+      typescript:
+        specifier: 7.0.2
+        version: 7.0.2
+
+  templates/focus-gate:
+    devDependencies:
+      '@types/chrome':
+        specifier: 0.0.287
+        version: 0.0.287
+      extension:
+        specifier: 4.4.5
+        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0)
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -31,7 +67,19 @@ importers:
         version: 0.0.287
       extension:
         specifier: 4.4.5
-        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0(postcss@8.5.23))
+        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0)
+      typescript:
+        specifier: 7.0.2
+        version: 7.0.2
+
+  templates/pull-request-helper:
+    devDependencies:
+      '@types/chrome':
+        specifier: 0.0.287
+        version: 0.0.287
+      extension:
+        specifier: 4.4.5
+        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0)
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -40,7 +88,31 @@ importers:
     devDependencies:
       extension:
         specifier: 4.4.5
-        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0(postcss@8.5.23))
+        version: 4.4.5(svelte@5.61.0)(webpack@5.113.0)
+
+  templates/word-saver:
+    devDependencies:
+      '@types/chrome':
+        specifier: 0.0.287
+        version: 0.0.287
+      extension:
+        specifier: 4.4.5
+        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0)
+      typescript:
+        specifier: 7.0.2
+        version: 7.0.2
+
+  templates/youtube-notes:
+    devDependencies:
+      '@types/chrome':
+        specifier: 0.0.287
+        version: 0.0.287
+      extension:
+        specifier: 4.4.5
+        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0)
+      typescript:
+        specifier: 7.0.2
+        version: 7.0.2
 
 packages:
 
@@ -2152,6 +2224,14 @@ snapshots:
       '@rspack/core': 2.3.3
       webpack: 5.113.0(postcss@8.5.23)
 
+  babel-loader@10.1.1(@babel/core@7.29.7)(@rspack/core@2.3.3)(webpack@5.113.0):
+    dependencies:
+      '@babel/core': 7.29.7
+      find-up: 5.0.0
+    optionalDependencies:
+      '@rspack/core': 2.3.3
+      webpack: 5.113.0
+
   babel-plugin-jsx-dom-expressions@0.40.14(@babel/core@7.29.7):
     dependencies:
       '@babel/core': 7.29.7
@@ -2408,6 +2488,114 @@ snapshots:
       - utf-8-validate
       - webpack
 
+  extension-develop@4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0):
+    dependencies:
+      '@babel/core': 7.29.7
+      '@babel/preset-typescript': 7.29.7(@babel/core@7.29.7)
+      '@rspack/core': 2.3.3
+      '@rspack/dev-server': 2.1.0(@rspack/core@2.3.3)
+      '@rspack/plugin-react-refresh': 2.0.2(@rspack/core@2.3.3)(react-refresh@0.18.0)
+      '@vue/compiler-sfc': 3.5.43
+      acorn: 8.19.2
+      babel-loader: 10.1.1(@babel/core@7.29.7)(@rspack/core@2.3.3)(webpack@5.113.0)
+      babel-preset-solid: 1.9.15(@babel/core@7.29.7)
+      browser-extension-manifest-fields: 3.0.3
+      case-sensitive-paths-webpack-plugin: 2.4.0
+      content-security-policy-parser: 0.6.0
+      cross-spawn: 7.1.2
+      dotenv: 18.0.10
+      es-module-lexer: 3.0.6
+      extension-from-store: 0.2.5
+      fflate: 0.8.4
+      go-git-it: 5.1.7
+      ignore: 7.0.17
+      less: 4.9.1
+      less-loader: 13.0.0(@rspack/core@2.3.3)(less@4.9.1)(webpack@5.113.0)
+      parse5-utilities: 1.0.4
+      pintor: 0.3.0
+      postcss: 8.5.23
+      postcss-loader: 8.2.1(@rspack/core@2.3.3)(postcss@8.5.23)(typescript@7.0.2)(webpack@5.113.0)
+      postcss-scss: 4.0.9(postcss@8.5.23)
+      prefers-yarn: 2.0.1
+      react-refresh: 0.18.0
+      sass-loader: 17.0.0(@rspack/core@2.3.3)(webpack@5.113.0)
+      schema-utils: 4.8.7(webpack@5.113.0)
+      svelte-loader: 3.2.4(svelte@5.61.0)
+      tiny-glob: 0.2.9
+      vue: 3.5.43(typescript@7.0.2)
+      vue-loader: 17.4.2(@vue/compiler-sfc@3.5.43)(vue@3.5.43(typescript@7.0.2))(webpack@5.113.0)
+      webextension-polyfill: 0.12.0
+      webpack-merge: 6.0.1
+      webpack-target-webextension: 2.1.3(webpack@5.113.0)
+      ws: 8.23.2
+    transitivePeerDependencies:
+      - '@module-federation/runtime-tools'
+      - '@swc/helpers'
+      - bufferutil
+      - sass
+      - sass-embedded
+      - selfsigned
+      - solid-js
+      - supports-color
+      - svelte
+      - typescript
+      - utf-8-validate
+      - webpack
+
+  extension-develop@4.4.5(svelte@5.61.0)(webpack@5.113.0):
+    dependencies:
+      '@babel/core': 7.29.7
+      '@babel/preset-typescript': 7.29.7(@babel/core@7.29.7)
+      '@rspack/core': 2.3.3
+      '@rspack/dev-server': 2.1.0(@rspack/core@2.3.3)
+      '@rspack/plugin-react-refresh': 2.0.2(@rspack/core@2.3.3)(react-refresh@0.18.0)
+      '@vue/compiler-sfc': 3.5.43
+      acorn: 8.19.2
+      babel-loader: 10.1.1(@babel/core@7.29.7)(@rspack/core@2.3.3)(webpack@5.113.0)
+      babel-preset-solid: 1.9.15(@babel/core@7.29.7)
+      browser-extension-manifest-fields: 3.0.3
+      case-sensitive-paths-webpack-plugin: 2.4.0
+      content-security-policy-parser: 0.6.0
+      cross-spawn: 7.1.2
+      dotenv: 18.0.10
+      es-module-lexer: 3.0.6
+      extension-from-store: 0.2.5
+      fflate: 0.8.4
+      go-git-it: 5.1.7
+      ignore: 7.0.17
+      less: 4.9.1
+      less-loader: 13.0.0(@rspack/core@2.3.3)(less@4.9.1)(webpack@5.113.0)
+      parse5-utilities: 1.0.4
+      pintor: 0.3.0
+      postcss: 8.5.23
+      postcss-loader: 8.2.1(@rspack/core@2.3.3)(postcss@8.5.23)(webpack@5.113.0)
+      postcss-scss: 4.0.9(postcss@8.5.23)
+      prefers-yarn: 2.0.1
+      react-refresh: 0.18.0
+      sass-loader: 17.0.0(@rspack/core@2.3.3)(webpack@5.113.0)
+      schema-utils: 4.8.7(webpack@5.113.0)
+      svelte-loader: 3.2.4(svelte@5.61.0)
+      tiny-glob: 0.2.9
+      vue: 3.5.43(typescript@7.0.2)
+      vue-loader: 17.4.2(@vue/compiler-sfc@3.5.43)(vue@3.5.43)(webpack@5.113.0)
+      webextension-polyfill: 0.12.0
+      webpack-merge: 6.0.1
+      webpack-target-webextension: 2.1.3(webpack@5.113.0)
+      ws: 8.23.2
+    transitivePeerDependencies:
+      - '@module-federation/runtime-tools'
+      - '@swc/helpers'
+      - bufferutil
+      - sass
+      - sass-embedded
+      - selfsigned
+      - solid-js
+      - supports-color
+      - svelte
+      - typescript
+      - utf-8-validate
+      - webpack
+
   extension-from-store@0.2.5:
     dependencies:
       fflate: 0.8.4
@@ -2428,6 +2616,86 @@ snapshots:
       edge-location: 2.3.1
       extension-create: 4.4.5
       extension-develop: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0(postcss@8.5.23))
+      extension-install: 4.4.5
+      firefox-location2: 3.2.0
+      floorp-location: 1.0.0
+      librewolf-location: 1.2.1
+      opera-location2: 2.1.1
+      pintor: 0.3.0
+      semver: 7.8.6
+      unique-names-generator: 4.7.1
+      vivaldi-location2: 2.1.1
+      waterfox-location: 2.1.1
+      ws: 8.23.2
+      wsl-support: 0.1.0
+      yandex-location: 2.1.1
+      zen-location: 1.0.0
+    transitivePeerDependencies:
+      - '@module-federation/runtime-tools'
+      - '@swc/helpers'
+      - bufferutil
+      - debug
+      - sass
+      - sass-embedded
+      - selfsigned
+      - solid-js
+      - supports-color
+      - svelte
+      - typescript
+      - utf-8-validate
+      - webpack
+
+  extension@4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0):
+    dependencies:
+      '@types/node': 26.6.12
+      '@types/webextension-polyfill': 0.12.6
+      brave-location: 3.1.1
+      chrome-location2: 4.1.1
+      chrome-types: 0.1.469
+      chromium-location: 2.1.2
+      edge-location: 2.3.1
+      extension-create: 4.4.5
+      extension-develop: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0)
+      extension-install: 4.4.5
+      firefox-location2: 3.2.0
+      floorp-location: 1.0.0
+      librewolf-location: 1.2.1
+      opera-location2: 2.1.1
+      pintor: 0.3.0
+      semver: 7.8.6
+      unique-names-generator: 4.7.1
+      vivaldi-location2: 2.1.1
+      waterfox-location: 2.1.1
+      ws: 8.23.2
+      wsl-support: 0.1.0
+      yandex-location: 2.1.1
+      zen-location: 1.0.0
+    transitivePeerDependencies:
+      - '@module-federation/runtime-tools'
+      - '@swc/helpers'
+      - bufferutil
+      - debug
+      - sass
+      - sass-embedded
+      - selfsigned
+      - solid-js
+      - supports-color
+      - svelte
+      - typescript
+      - utf-8-validate
+      - webpack
+
+  extension@4.4.5(svelte@5.61.0)(webpack@5.113.0):
+    dependencies:
+      '@types/node': 26.6.12
+      '@types/webextension-polyfill': 0.12.6
+      brave-location: 3.1.1
+      chrome-location2: 4.1.1
+      chrome-types: 0.1.469
+      chromium-location: 2.1.2
+      edge-location: 2.3.1
+      extension-create: 4.4.5
+      extension-develop: 4.4.5(svelte@5.61.0)(webpack@5.113.0)
       extension-install: 4.4.5
       firefox-location2: 3.2.0
       floorp-location: 1.0.0
@@ -2613,6 +2881,14 @@ snapshots:
       '@rspack/core': 2.3.3
       webpack: 5.113.0(postcss@8.5.23)
 
+  less-loader@13.0.0(@rspack/core@2.3.3)(less@4.9.1)(webpack@5.113.0):
+    dependencies:
+      '@types/less': 3.0.8
+      less: 4.9.1
+    optionalDependencies:
+      '@rspack/core': 2.3.3
+      webpack: 5.113.0
+
   less@4.9.1:
     dependencies:
       copy-anything: 3.0.5
@@ -2683,6 +2959,13 @@ snapshots:
       webpack: 5.113.0(postcss@8.5.23)
     optionalDependencies:
       postcss: 8.5.23
+
+  minimizer-webpack-plugin@5.16.1(webpack@5.113.0):
+    dependencies:
+      jest-worker: 27.5.1
+      schema-utils: 4.8.7(webpack@5.113.0)
+      terser: 5.51.4
+      webpack: 5.113.0
 
   ms@2.1.3: {}
 
@@ -2764,6 +3047,30 @@ snapshots:
     transitivePeerDependencies:
       - typescript
 
+  postcss-loader@8.2.1(@rspack/core@2.3.3)(postcss@8.5.23)(typescript@7.0.2)(webpack@5.113.0):
+    dependencies:
+      cosmiconfig: 9.0.2(typescript@7.0.2)
+      jiti: 2.7.0
+      postcss: 8.5.23
+      semver: 7.8.6
+    optionalDependencies:
+      '@rspack/core': 2.3.3
+      webpack: 5.113.0
+    transitivePeerDependencies:
+      - typescript
+
+  postcss-loader@8.2.1(@rspack/core@2.3.3)(postcss@8.5.23)(webpack@5.113.0):
+    dependencies:
+      cosmiconfig: 9.0.2(typescript@7.0.2)
+      jiti: 2.7.0
+      postcss: 8.5.23
+      semver: 7.8.6
+    optionalDependencies:
+      '@rspack/core': 2.3.3
+      webpack: 5.113.0
+    transitivePeerDependencies:
+      - typescript
+
   postcss-scss@4.0.9(postcss@8.5.23):
     dependencies:
       postcss: 8.5.23
@@ -2809,6 +3116,11 @@ snapshots:
       '@rspack/core': 2.3.3
       webpack: 5.113.0(postcss@8.5.23)
 
+  sass-loader@17.0.0(@rspack/core@2.3.3)(webpack@5.113.0):
+    optionalDependencies:
+      '@rspack/core': 2.3.3
+      webpack: 5.113.0
+
   sax@1.6.1:
     optional: true
 
@@ -2820,6 +3132,15 @@ snapshots:
       ajv-keywords: 5.1.0(ajv@8.20.0)
     optionalDependencies:
       webpack: 5.113.0(postcss@8.5.23)
+
+  schema-utils@4.8.7(webpack@5.113.0):
+    dependencies:
+      '@types/json-schema': 7.0.15
+      ajv: 8.20.0
+      ajv-formats: 3.0.1(ajv@8.20.0)
+      ajv-keywords: 5.1.0(ajv@8.20.0)
+    optionalDependencies:
+      webpack: 5.113.0
 
   semver@6.3.2: {}
 
@@ -2951,6 +3272,26 @@ snapshots:
       '@vue/compiler-sfc': 3.5.43
       vue: 3.5.43(typescript@7.0.2)
 
+  vue-loader@17.4.2(@vue/compiler-sfc@3.5.43)(vue@3.5.43(typescript@7.0.2))(webpack@5.113.0):
+    dependencies:
+      chalk: 4.1.2
+      hash-sum: 2.0.0
+      watchpack: 2.8.0
+      webpack: 5.113.0
+    optionalDependencies:
+      '@vue/compiler-sfc': 3.5.43
+      vue: 3.5.43(typescript@7.0.2)
+
+  vue-loader@17.4.2(@vue/compiler-sfc@3.5.43)(vue@3.5.43)(webpack@5.113.0):
+    dependencies:
+      chalk: 4.1.2
+      hash-sum: 2.0.0
+      watchpack: 2.8.0
+      webpack: 5.113.0
+    optionalDependencies:
+      '@vue/compiler-sfc': 3.5.43
+      vue: 3.5.43(typescript@7.0.2)
+
   vue@3.5.43(typescript@7.0.2):
     dependencies:
       '@vue/compiler-dom': 3.5.43
@@ -2982,6 +3323,46 @@ snapshots:
   webpack-target-webextension@2.1.3(webpack@5.113.0(postcss@8.5.23)):
     dependencies:
       webpack: 5.113.0(postcss@8.5.23)
+
+  webpack-target-webextension@2.1.3(webpack@5.113.0):
+    dependencies:
+      webpack: 5.113.0
+
+  webpack@5.113.0:
+    dependencies:
+      '@types/estree': 1.0.11
+      '@types/json-schema': 7.0.15
+      '@webassemblyjs/ast': 1.14.1
+      '@webassemblyjs/wasm-edit': 1.14.1
+      '@webassemblyjs/wasm-parser': 1.14.1
+      browserslist: 4.29.6
+      chrome-trace-event: 1.0.4
+      enhanced-resolve: 5.27.2
+      events: 3.3.0
+      graceful-fs: 4.2.12
+      mime-db: 1.54.0
+      minimizer-webpack-plugin: 5.16.1(webpack@5.113.0)
+      schema-utils: 4.8.7(webpack@5.113.0)
+      tapable: 2.3.6
+      watchpack: 2.8.0
+      webpack-sources: 3.8.0
+    transitivePeerDependencies:
+      - '@minify-html/node'
+      - '@napi-rs/image'
+      - '@swc/core'
+      - '@swc/css'
+      - '@swc/html'
+      - clean-css
+      - cssnano
+      - csso
+      - esbuild
+      - html-minifier-terser
+      - imagemin
+      - lightningcss
+      - postcss
+      - sharp
+      - svgo
+      - uglify-js
 
   webpack@5.113.0(postcss@8.5.23):
     dependencies:
