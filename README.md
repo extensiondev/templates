@@ -13,8 +13,14 @@ extension.dev's own purpose templates and themes. Each template does one job wel
 | [clean-up-youtube](templates/clean-up-youtube) | purpose | Hides YouTube Shorts, the suggested videos sidebar and comments, with three switches in a popup. |
 | [clip-to-markdown](templates/clip-to-markdown) | purpose | Turns the selection or the whole article on a page into Markdown, then copies it or saves a .md file. |
 | [focus-gate](templates/focus-gate) | purpose | Puts a short countdown gate in front of the sites you list, with a popup switch to turn focus on or off. |
+| [form-replay](templates/form-replay) | purpose | Records the values of a form on the current page and fills them back later on the same site, from a popup. |
+| [gmail-quick-replies](templates/gmail-quick-replies) | purpose | Adds a Quick replies button to Gmail's reply box that inserts your saved snippets at the cursor. |
 | [hide-private-data](templates/hide-private-data) | purpose | Hides emails, phone numbers and card numbers on every page behind one switch in a popup. |
+| [license-check](templates/license-check) | purpose | Checks a license key against your own server and unlocks a paid feature in the popup, with a demo mode that needs no account. |
+| [linkedin-profile-notes](templates/linkedin-profile-notes) | purpose | Adds private notes and tags to LinkedIn profiles, kept in your browser and exportable as JSON. |
 | [pull-request-helper](templates/pull-request-helper) | purpose | Lists the changed files on a GitHub pull request and lets you mark each one as reviewed. |
+| [salesforce-record-notes](templates/salesforce-record-notes) | purpose | Keeps a private note for each Salesforce record in a side panel, saved only in your browser. |
+| [ticket-actions](templates/ticket-actions) | purpose | Adds an action bar to Jira and Zendesk tickets: copy a Markdown link or a short summary, or open the ticket in a new tab. |
 | [word-saver](templates/word-saver) | purpose | Saves a word you select on any page with its sentence, and lists your words in a popup with search, CSV export and delete. |
 | [youtube-notes](templates/youtube-notes) | purpose | Shows a YouTube video's transcript in a side panel and keeps timestamped notes for each video. |
 | [theme](templates/theme) | theme | Paints the browser frame, toolbar, tabs and new tab page in your colors on Chrome, Edge and Firefox. |
