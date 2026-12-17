@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Form Replay</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <img
+        class="logo"
+        src="../images/icon.png"
+        alt=""
+        width="40"
+        height="40"
+      />
+      <div>
+        <h1>Form Replay</h1>
+        <p class="lede" id="origin">Reading this tab.</p>
+      </div>
+    </header>
+    <button id="record" type="button" disabled>Record this page's form</button>
+    <p id="status" class="status" role="status"></p>
+    <p class="section">Recordings for this site</p>
+    <ul id="recordings"></ul>
+    <p class="hint" id="empty" hidden>
+      Nothing recorded on this site yet. Fill a form, then press Record.
+    </p>
+    <script src="./scripts.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Request a demo</title>
+    <style>
+      body {
+        margin: 0;
+        font: 15px/1.5 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+          Arial, sans-serif;
+        color: #1f2328;
+        background: #f6f8fa;
+      }
+      form {
+        display: grid;
+        gap: 16px;
+        max-width: 520px;
+        margin: 40px auto;
+        padding: 28px;
+        border: 1px solid #d0d7de;
+        border-radius: 12px;
+        background: #ffffff;
+      }
+      h1 {
+        margin: 0;
+        font-size: 24px;
+      }
+      label,
+      legend {
+        display: grid;
+        gap: 6px;
+        font-weight: 600;
+      }
+      input[type='text'],
+      input[type='email'],
+      input[type='tel'],
+      select,
+      textarea {
+        padding: 8px 10px;
+        border: 1px solid #d0d7de;
+        border-radius: 6px;
+        font: inherit;
+        font-weight: 400;
+      }
+      fieldset {
+        display: flex;
+        gap: 16px;
+        margin: 0;
+        padding: 0;
+        border: 0;
+      }
+      .choice {
+        display: flex;
+        gap: 6px;
+        align-items: center;
+        font-weight: 400;
+      }
+      button {
+        justify-self: start;
+        padding: 10px 20px;
+        border: 0;
+        border-radius: 6px;
+        color: #ffffff;
+        background: #1f883d;
+        font: inherit;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <form action="#" onsubmit="return false">
+      <h1>Request a demo</h1>
+      <label>
+        Full name
+        <input id="full-name" type="text" autocomplete="name" />
+      </label>
+      <label>
+        Work email
+        <input name="email" type="email" autocomplete="email" />
+      </label>
+      <label>
+        Phone
+        <input type="tel" autocomplete="tel" />
+      </label>
+      <label>
+        Company size
+        <select id="company-size">
+          <option value="">Choose one</option>
+          <option value="1-10">1 to 10</option>
+          <option value="11-50">11 to 50</option>
+          <option value="51-200">51 to 200</option>
+          <option value="200+">More than 200</option>
+        </select>
+      </label>
+      <fieldset>
+        <legend>Plan</legend>
+        <label class="choice">
+          <input type="radio" name="plan" value="starter" /> Starter
+        </label>
+        <label class="choice">
+          <input type="radio" name="plan" value="team" /> Team
+        </label>
+        <label class="choice">
+          <input type="radio" name="plan" value="enterprise" /> Enterprise
+        </label>
+      </fieldset>
+      <label>
+        What do you want to see?
+        <textarea name="message" rows="4"></textarea>
+      </label>
+      <label class="choice">
+        <input type="checkbox" name="newsletter" value="yes" /> Send me product
+        news
+      </label>
+      <label>
+        Password
+        <input id="password" type="password" autocomplete="new-password" />
+      </label>
+      <button type="submit">Request a demo</button>
+    </form>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "title": "Form Replay",
+  "tags": ["forms", "popup", "scripting", "typescript"],
+  "difficulty": "beginner",
+  "timeToFirstSuccessMinutes": 2,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Fill a form on any site, open the popup and press Record",
+    "Reload the page, open the popup again and press Replay on the recording"
+  ],
+  "useCases": [
+    "Fill the same test form again and again while you build a site",
+    "Starting point for a popup that reads and changes the current tab with activeTab",
+    "Keep per-site data in extension storage and list it with delete"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "Records the values of a form on the current page and fills them back later on the same site, from a popup.",
+  "makeItYours": [
+    "Let me rename a recording and pick one to replay with a keyboard shortcut.",
+    "Also record and replay fields inside iframes on the page.",
+    "Add an Export button that downloads all recordings for this site as a JSON file."
+  ],
+  "selectors": "src/selectors.ts",
+  "standIn": "stand-in/index.html",
+  "shelf": "purpose",
+  "builtWith": "mcp"
+}

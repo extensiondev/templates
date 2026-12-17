@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-16T23:41:22.819Z",
+  "generatedAt": "2026-12-17T13:07:44.022Z",
   "templates": [
     {
       "slug": "ai-chat-companion",
@@ -422,6 +422,205 @@
       "builtWith": "claude-app"
     },
     {
+      "slug": "form-replay",
+      "name": "form-replay",
+      "title": "Form Replay",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "Records the values of a form on the current page and fills them back later on the same site, from a popup.",
+      "uiContext": [
+        "action"
+      ],
+      "surfaces": [
+        "action"
+      ],
+      "entrypoints": [
+        "./action/index.html"
+      ],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "tsconfig.json",
+        "extension.config.js"
+      ],
+      "hasBackground": false,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [
+        "activeTab",
+        "scripting",
+        "storage"
+      ],
+      "host_permissions": [],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "forms",
+        "popup",
+        "scripting",
+        "typescript"
+      ],
+      "difficulty": "beginner",
+      "timeToFirstSuccessMinutes": 2,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the extension",
+        "Fill a form on any site, open the popup and press Record",
+        "Reload the page, open the popup again and press Replay on the recording"
+      ],
+      "useCases": [
+        "Fill the same test form again and again while you build a site",
+        "Starting point for a popup that reads and changes the current tab with activeTab",
+        "Keep per-site data in extension storage and list it with delete"
+      ],
+      "docsUrl": "https://docs.extension.dev/",
+      "files": [
+        "templates/form-replay/extension.config.js",
+        "templates/form-replay/src/action/index.html",
+        "templates/form-replay/src/action/scripts.ts",
+        "templates/form-replay/src/action/styles.css",
+        "templates/form-replay/src/images/icon-128.png",
+        "templates/form-replay/src/images/icon-16.png",
+        "templates/form-replay/src/images/icon-32.png",
+        "templates/form-replay/src/images/icon-48.png",
+        "templates/form-replay/src/images/icon-64.png",
+        "templates/form-replay/src/images/icon.png",
+        "templates/form-replay/src/manifest.json",
+        "templates/form-replay/src/page.ts",
+        "templates/form-replay/src/recordings.ts",
+        "templates/form-replay/src/selectors.ts"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": null,
+      "icon": "templates/form-replay/src/images/icon.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/form-replay",
+      "purpose": "Records the values of a form on the current page and fills them back later on the same site, from a popup.",
+      "makeItYours": [
+        "Let me rename a recording and pick one to replay with a keyboard shortcut.",
+        "Also record and replay fields inside iframes on the page.",
+        "Add an Export button that downloads all recordings for this site as a JSON file."
+      ],
+      "selectors": "templates/form-replay/src/selectors.ts",
+      "standIn": "templates/form-replay/stand-in/index.html",
+      "shelf": "purpose",
+      "builtWith": "mcp"
+    },
+    {
+      "slug": "gmail-quick-replies",
+      "name": "gmail-quick-replies",
+      "title": "Gmail Quick Replies",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "Adds a Quick replies button to Gmail's reply box that inserts your saved snippets at the cursor.",
+      "uiContext": [
+        "content",
+        "options",
+        "background"
+      ],
+      "surfaces": [
+        "content",
+        "options",
+        "background"
+      ],
+      "entrypoints": [
+        "options/index.html",
+        "background.ts",
+        "content/scripts.ts"
+      ],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "tsconfig.json",
+        "extension.config.js"
+      ],
+      "hasBackground": true,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [
+        "storage"
+      ],
+      "host_permissions": [],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "gmail",
+        "content-script",
+        "options",
+        "typescript"
+      ],
+      "difficulty": "beginner",
+      "timeToFirstSuccessMinutes": 2,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the extension",
+        "Open a Gmail conversation, click Reply and press the Quick replies button next to Send",
+        "Add your own snippets on the options page, or change the starters in src/snippets.ts"
+      ],
+      "useCases": [
+        "Answer the same kinds of email faster with saved text",
+        "Starting point for a button added to a busy web app's toolbar",
+        "A content script that inserts text at the cursor of a rich text editor"
+      ],
+      "docsUrl": "https://docs.extension.dev/",
+      "files": [
+        "templates/gmail-quick-replies/extension.config.js",
+        "templates/gmail-quick-replies/src/background.ts",
+        "templates/gmail-quick-replies/src/content/scripts.ts",
+        "templates/gmail-quick-replies/src/images/icon-128.png",
+        "templates/gmail-quick-replies/src/images/icon-16.png",
+        "templates/gmail-quick-replies/src/images/icon-32.png",
+        "templates/gmail-quick-replies/src/images/icon-48.png",
+        "templates/gmail-quick-replies/src/images/icon-64.png",
+        "templates/gmail-quick-replies/src/images/icon.png",
+        "templates/gmail-quick-replies/src/manifest.json",
+        "templates/gmail-quick-replies/src/options/index.html",
+        "templates/gmail-quick-replies/src/options/scripts.ts",
+        "templates/gmail-quick-replies/src/options/styles.css",
+        "templates/gmail-quick-replies/src/selectors.ts",
+        "templates/gmail-quick-replies/src/snippets.ts"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": null,
+      "icon": "templates/gmail-quick-replies/src/images/icon.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/gmail-quick-replies",
+      "purpose": "Adds a Quick replies button to Gmail's reply box that inserts your saved snippets at the cursor.",
+      "makeItYours": [
+        "Fill {name} in a snippet with the first name of the person I am replying to.",
+        "Add a keyboard shortcut that opens the Quick replies menu while I type a reply.",
+        "Group my snippets into folders such as Sales, Support and Personal in the menu."
+      ],
+      "selectors": "templates/gmail-quick-replies/src/selectors.ts",
+      "standIn": "templates/gmail-quick-replies/stand-in/index.html",
+      "shelf": "purpose",
+      "builtWith": "mcp"
+    },
+    {
       "slug": "hide-private-data",
       "name": "hide-private-data",
       "title": "Hide Private Data",
@@ -515,6 +714,113 @@
         "Blur the hidden values instead of drawing a solid bar, and start with the switch on."
       ],
       "selectors": "templates/hide-private-data/src/patterns.ts",
+      "standIn": null,
+      "shelf": "purpose",
+      "builtWith": "mcp"
+    },
+    {
+      "slug": "license-check",
+      "name": "license-check",
+      "title": "License Check",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "Checks a license key against your own server and unlocks a paid feature in the popup, with a demo mode that needs no account.",
+      "uiContext": [
+        "action",
+        "options",
+        "background"
+      ],
+      "surfaces": [
+        "action",
+        "options",
+        "background"
+      ],
+      "entrypoints": [
+        "./action/index.html",
+        "options/index.html",
+        "background.ts"
+      ],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "tsconfig.json",
+        "extension.config.js"
+      ],
+      "hasBackground": true,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [
+        "storage",
+        "alarms"
+      ],
+      "host_permissions": [],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "license",
+        "paid",
+        "options",
+        "background",
+        "popup",
+        "typescript"
+      ],
+      "difficulty": "intermediate",
+      "timeToFirstSuccessMinutes": 3,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the extension",
+        "Open the options page and paste DEMO-PRO-2026, then open the popup to see Licensed",
+        "Set LICENSE_ENDPOINT and turn DEMO_MODE off in src/license-config.ts to use your own server"
+      ],
+      "useCases": [
+        "Sell an extension with license keys from any payment provider",
+        "Starting point for a background worker that checks a server and caches the answer",
+        "A popup feature that unlocks only for paying users"
+      ],
+      "docsUrl": "https://docs.extension.dev/",
+      "files": [
+        "templates/license-check/extension.config.js",
+        "templates/license-check/src/action/index.html",
+        "templates/license-check/src/action/scripts.ts",
+        "templates/license-check/src/action/styles.css",
+        "templates/license-check/src/background.ts",
+        "templates/license-check/src/images/icon-128.png",
+        "templates/license-check/src/images/icon-16.png",
+        "templates/license-check/src/images/icon-32.png",
+        "templates/license-check/src/images/icon-48.png",
+        "templates/license-check/src/images/icon-64.png",
+        "templates/license-check/src/images/icon.png",
+        "templates/license-check/src/license-config.ts",
+        "templates/license-check/src/license.ts",
+        "templates/license-check/src/manifest.json",
+        "templates/license-check/src/options/index.html",
+        "templates/license-check/src/options/scripts.ts",
+        "templates/license-check/src/options/styles.css"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": null,
+      "icon": "templates/license-check/src/images/icon.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/license-check",
+      "purpose": "Checks a license key against your own server and unlocks a paid feature in the popup, with a demo mode that needs no account.",
+      "makeItYours": [
+        "Point it at my license server at https://api.mysite.com/license and turn demo mode off.",
+        "Give unlicensed users a 7 day free trial counted from the day they install.",
+        "Replace the password generator with my own paid feature and add a Buy a license link to the popup."
+      ],
+      "selectors": null,
       "standIn": null,
       "shelf": "purpose",
       "builtWith": "mcp"

@@ -1,0 +1,114 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue',
+    Arial, 'Noto Sans', sans-serif;
+  margin: 0;
+  color: #e8eaed;
+  background: #0a0c10;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+main {
+  max-width: 560px;
+  margin: 48px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+h2 {
+  margin: 32px 0 12px;
+  font-size: 17px;
+}
+
+.lede,
+.hint {
+  color: #a3a9b4;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 600;
+}
+
+input,
+textarea {
+  padding: 8px 10px;
+  border: 1px solid #2c323d;
+  border-radius: 8px;
+  color: inherit;
+  background: #11141a;
+  font: inherit;
+  font-weight: 400;
+  resize: vertical;
+}
+
+#snippets {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#snippets li {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid #1f242d;
+  border-radius: 10px;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+button {
+  padding: 8px 18px;
+  border: 0;
+  border-radius: 8px;
+  color: #ffffff;
+  background: #1a73e8;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button.secondary {
+  color: #e8eaed;
+  background: #262b35;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #8ab4f8;
+  outline-offset: 2px;
+}
+
+#status {
+  color: #a3a9b4;
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/chrome-manifest.json",
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Form Replay",
+  "description": "Records the values of a form on the current page and fills them back later on the same site, from a popup.",
+  "firefox:browser_specific_settings": {
+    "gecko": {
+      "id": "{b87bc0f9-7a9b-417c-8479-7a732f24f2e4}",
+      "strict_min_version": "109.0"
+    }
+  },
+  "icons": {
+    "16": "images/icon-16.png",
+    "32": "images/icon-32.png",
+    "48": "images/icon-48.png",
+    "64": "images/icon-64.png",
+    "128": "images/icon-128.png"
+  },
+  "action": {
+    "default_popup": "./action/index.html",
+    "default_title": "Form Replay",
+    "default_icon": {
+      "16": "images/icon-16.png",
+      "32": "images/icon-32.png",
+      "48": "images/icon-48.png",
+      "64": "images/icon-64.png",
+      "128": "images/icon-128.png"
+    }
+  },
+  "permissions": ["activeTab", "scripting", "storage"]
+}
