@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-17T13:07:44.022Z",
+  "generatedAt": "2026-12-17T13:08:08.962Z",
   "templates": [
     {
       "slug": "ai-chat-companion",
@@ -826,6 +826,107 @@
       "builtWith": "mcp"
     },
     {
+      "slug": "linkedin-profile-notes",
+      "name": "linkedin-profile-notes",
+      "title": "LinkedIn Profile Notes",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "Adds private notes and tags to LinkedIn profiles, kept in your browser and exportable as JSON.",
+      "uiContext": [
+        "content",
+        "options"
+      ],
+      "surfaces": [
+        "content",
+        "options"
+      ],
+      "entrypoints": [
+        "options/index.html",
+        "content/scripts.ts",
+        "content/styles.css"
+      ],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "tsconfig.json",
+        "extension.config.js"
+      ],
+      "hasBackground": false,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [
+        "storage"
+      ],
+      "host_permissions": [],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "linkedin",
+        "content-script",
+        "options",
+        "notes",
+        "typescript"
+      ],
+      "difficulty": "beginner",
+      "timeToFirstSuccessMinutes": 3,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the extension",
+        "Open a profile on linkedin.com and type a note and a few tags in the card in the bottom right corner",
+        "Open the extension's options page to see every note and export them as JSON"
+      ],
+      "useCases": [
+        "Remember how you met someone and what you talked about, next to their profile",
+        "Starting point for a content script that adds a card to a single-page app",
+        "An options page that lists local data and exports it as a JSON file"
+      ],
+      "docsUrl": "https://docs.extension.dev/",
+      "files": [
+        "templates/linkedin-profile-notes/extension.config.js",
+        "templates/linkedin-profile-notes/src/content/scripts.ts",
+        "templates/linkedin-profile-notes/src/content/styles.css",
+        "templates/linkedin-profile-notes/src/images/icon-128.png",
+        "templates/linkedin-profile-notes/src/images/icon-16.png",
+        "templates/linkedin-profile-notes/src/images/icon-32.png",
+        "templates/linkedin-profile-notes/src/images/icon-48.png",
+        "templates/linkedin-profile-notes/src/images/icon-64.png",
+        "templates/linkedin-profile-notes/src/images/icon.png",
+        "templates/linkedin-profile-notes/src/manifest.json",
+        "templates/linkedin-profile-notes/src/notes.ts",
+        "templates/linkedin-profile-notes/src/options/index.html",
+        "templates/linkedin-profile-notes/src/options/scripts.ts",
+        "templates/linkedin-profile-notes/src/options/styles.css",
+        "templates/linkedin-profile-notes/src/selectors.ts"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": null,
+      "icon": "templates/linkedin-profile-notes/src/images/icon.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/linkedin-profile-notes",
+      "purpose": "Adds private notes and tags to LinkedIn profiles, kept in your browser and exportable as JSON.",
+      "makeItYours": [
+        "Add an Import button to the options page that reads a JSON export back in.",
+        "Show a small badge next to the profile name when I already have a note for that person.",
+        "Add a follow-up date to each note and sort the options page by the next date due."
+      ],
+      "selectors": "templates/linkedin-profile-notes/src/selectors.ts",
+      "standIn": "templates/linkedin-profile-notes/stand-in/index.html",
+      "shelf": "purpose",
+      "builtWith": "mcp"
+    },
+    {
       "slug": "pull-request-helper",
       "name": "pull-request-helper",
       "title": "Pull Request Helper",
@@ -921,6 +1022,109 @@
       "builtWith": "claude-app"
     },
     {
+      "slug": "salesforce-record-notes",
+      "name": "salesforce-record-notes",
+      "title": "Salesforce Record Notes",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "Keeps a private note for each Salesforce record in a side panel, saved only in your browser.",
+      "uiContext": [
+        "sidebar",
+        "action",
+        "background"
+      ],
+      "surfaces": [
+        "action",
+        "sidebar",
+        "background"
+      ],
+      "entrypoints": [
+        "sidebar/index.html",
+        "background.ts"
+      ],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "tsconfig.json",
+        "extension.config.js"
+      ],
+      "hasBackground": true,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [
+        "storage",
+        "sidePanel"
+      ],
+      "host_permissions": [
+        "https://*.lightning.force.com/*"
+      ],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "salesforce",
+        "side-panel",
+        "notes",
+        "typescript"
+      ],
+      "difficulty": "beginner",
+      "timeToFirstSuccessMinutes": 3,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the extension",
+        "Open a Salesforce record and click the toolbar button to open the side panel",
+        "Type a note; it is saved for that record and comes back when you return to it"
+      ],
+      "useCases": [
+        "Keep private call notes and reminders next to each account, contact or deal",
+        "Starting point for a side panel that follows the active tab",
+        "Notes keyed by an ID read from the page address, kept in local extension storage"
+      ],
+      "docsUrl": "https://docs.extension.dev/",
+      "files": [
+        "templates/salesforce-record-notes/extension.config.js",
+        "templates/salesforce-record-notes/src/background.ts",
+        "templates/salesforce-record-notes/src/images/icon-128.png",
+        "templates/salesforce-record-notes/src/images/icon-16.png",
+        "templates/salesforce-record-notes/src/images/icon-32.png",
+        "templates/salesforce-record-notes/src/images/icon-48.png",
+        "templates/salesforce-record-notes/src/images/icon-64.png",
+        "templates/salesforce-record-notes/src/images/icon.png",
+        "templates/salesforce-record-notes/src/manifest.json",
+        "templates/salesforce-record-notes/src/notes.ts",
+        "templates/salesforce-record-notes/src/record.ts",
+        "templates/salesforce-record-notes/src/sidebar/index.html",
+        "templates/salesforce-record-notes/src/sidebar/scripts.ts",
+        "templates/salesforce-record-notes/src/sidebar/styles.css"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": null,
+      "icon": "templates/salesforce-record-notes/src/images/icon.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/salesforce-record-notes",
+      "purpose": "Keeps a private note for each Salesforce record in a side panel, saved only in your browser.",
+      "makeItYours": [
+        "Add a list of every saved note in the side panel, with a link back to each record.",
+        "Add a reminder date to each note and show the records that are due first.",
+        "Add an Export button that downloads all notes as a CSV file."
+      ],
+      "selectors": null,
+      "standIn": "templates/salesforce-record-notes/stand-in/index.html",
+      "shelf": "purpose",
+      "builtWith": "mcp"
+    },
+    {
       "slug": "theme",
       "name": "theme",
       "title": "Browser Theme",
@@ -996,6 +1200,108 @@
       "selectors": null,
       "standIn": null,
       "shelf": "theme",
+      "builtWith": "mcp"
+    },
+    {
+      "slug": "ticket-actions",
+      "name": "ticket-actions",
+      "title": "Ticket Actions",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "Adds an action bar to Jira and Zendesk tickets: copy a Markdown link or a short summary, or open the ticket in a new tab.",
+      "uiContext": [
+        "content",
+        "options"
+      ],
+      "surfaces": [
+        "content",
+        "options"
+      ],
+      "entrypoints": [
+        "options/index.html",
+        "content/scripts.ts",
+        "content/styles.css"
+      ],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "tsconfig.json",
+        "extension.config.js"
+      ],
+      "hasBackground": false,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [
+        "storage"
+      ],
+      "host_permissions": [],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "jira",
+        "zendesk",
+        "content-script",
+        "options",
+        "typescript"
+      ],
+      "difficulty": "beginner",
+      "timeToFirstSuccessMinutes": 3,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the extension",
+        "Open a Jira issue or a Zendesk ticket and use the action bar in the bottom right corner",
+        "Edit the lists in src/selectors.ts when a field reads empty on your site"
+      ],
+      "useCases": [
+        "Paste a ticket into chat, docs or a commit message as a Markdown link",
+        "Starting point for a content script that adds buttons to a web app you use at work",
+        "An options page with one switch per site"
+      ],
+      "docsUrl": "https://docs.extension.dev/",
+      "files": [
+        "templates/ticket-actions/extension.config.js",
+        "templates/ticket-actions/src/content/scripts.ts",
+        "templates/ticket-actions/src/content/styles.css",
+        "templates/ticket-actions/src/images/icon-128.png",
+        "templates/ticket-actions/src/images/icon-16.png",
+        "templates/ticket-actions/src/images/icon-32.png",
+        "templates/ticket-actions/src/images/icon-48.png",
+        "templates/ticket-actions/src/images/icon-64.png",
+        "templates/ticket-actions/src/images/icon.png",
+        "templates/ticket-actions/src/manifest.json",
+        "templates/ticket-actions/src/options/index.html",
+        "templates/ticket-actions/src/options/scripts.ts",
+        "templates/ticket-actions/src/options/styles.css",
+        "templates/ticket-actions/src/selectors.ts",
+        "templates/ticket-actions/src/settings.ts",
+        "templates/ticket-actions/src/ticket.ts"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": null,
+      "icon": "templates/ticket-actions/src/images/icon.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/ticket-actions",
+      "purpose": "Adds an action bar to Jira and Zendesk tickets: copy a Markdown link or a short summary, or open the ticket in a new tab.",
+      "makeItYours": [
+        "Add the priority and the reporter to the copied summary.",
+        "Add a button that copies just the ticket key, and a keyboard shortcut for Copy link.",
+        "Add GitHub issue pages as a third site with its own switch."
+      ],
+      "selectors": "templates/ticket-actions/src/selectors.ts",
+      "standIn": "templates/ticket-actions/stand-in/jira.html",
+      "shelf": "purpose",
       "builtWith": "mcp"
     },
     {

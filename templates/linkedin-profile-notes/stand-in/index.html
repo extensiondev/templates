@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jamie Rivera | LinkedIn</title>
+    <style>
+      body {
+        margin: 0;
+        font-family:
+          -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue',
+          Arial, sans-serif;
+        color: #1d1d1d;
+        background: #f4f2ee;
+        font-size: 14px;
+      }
+      .topbar {
+        height: 52px;
+        display: flex;
+        align-items: center;
+        padding: 0 24px;
+        background: #ffffff;
+        border-bottom: 1px solid #e0dfdc;
+        font-weight: 600;
+      }
+      main {
+        max-width: 800px;
+        margin: 24px auto;
+        padding: 0 16px;
+      }
+      section {
+        margin-bottom: 12px;
+        border-radius: 8px;
+        background: #ffffff;
+        box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08);
+        overflow: hidden;
+      }
+      .cover {
+        height: 120px;
+        background: linear-gradient(120deg, #a5b4fc, #c7d2fe);
+      }
+      .avatar {
+        width: 112px;
+        height: 112px;
+        margin: -64px 0 0 24px;
+        border: 4px solid #ffffff;
+        border-radius: 50%;
+        background: #6366f1;
+      }
+      .top {
+        padding: 8px 24px 24px;
+      }
+      h1 {
+        margin: 8px 0 4px;
+        font-size: 24px;
+      }
+      .headline {
+        margin: 0;
+        font-size: 16px;
+      }
+      .meta {
+        margin: 6px 0 0;
+        color: #666666;
+      }
+      .about {
+        padding: 20px 24px;
+      }
+      h2 {
+        margin: 0 0 8px;
+        font-size: 18px;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">LinkedIn stand-in</header>
+    <main>
+      <section>
+        <div class="cover"></div>
+        <div class="avatar"></div>
+        <div class="top">
+          <h1 class="text-heading-xlarge inline">Jamie Rivera</h1>
+          <p class="headline">Head of Platform Engineering at Example Co</p>
+          <p class="meta">Lisbon, Portugal · 500+ connections</p>
+        </div>
+      </section>
+      <section class="about">
+        <h2>About</h2>
+        <p>
+          Builds developer platforms and the teams that run them. Previously
+          led infrastructure at two startups.
+        </p>
+      </section>
+    </main>
+    <script>
+      if (!/^\/in\//.test(location.pathname)) {
+        try {
+          history.replaceState(null, '', '/in/jamie-rivera-stand-in/')
+        } catch {}
+      }
+    </script>
+  </body>
+</html>

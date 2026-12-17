@@ -1,0 +1,27 @@
+{
+  "title": "LinkedIn Profile Notes",
+  "tags": ["linkedin", "content-script", "options", "notes", "typescript"],
+  "difficulty": "beginner",
+  "timeToFirstSuccessMinutes": 3,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Open a profile on linkedin.com and type a note and a few tags in the card in the bottom right corner",
+    "Open the extension's options page to see every note and export them as JSON"
+  ],
+  "useCases": [
+    "Remember how you met someone and what you talked about, next to their profile",
+    "Starting point for a content script that adds a card to a single-page app",
+    "An options page that lists local data and exports it as a JSON file"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "Adds private notes and tags to LinkedIn profiles, kept in your browser and exportable as JSON.",
+  "makeItYours": [
+    "Add an Import button to the options page that reads a JSON export back in.",
+    "Show a small badge next to the profile name when I already have a note for that person.",
+    "Add a follow-up date to each note and sort the options page by the next date due."
+  ],
+  "selectors": "src/selectors.ts",
+  "standIn": "stand-in/index.html",
+  "shelf": "purpose",
+  "builtWith": "mcp"
+}

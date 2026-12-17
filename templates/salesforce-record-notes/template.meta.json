@@ -1,0 +1,27 @@
+{
+  "title": "Salesforce Record Notes",
+  "tags": ["salesforce", "side-panel", "notes", "typescript"],
+  "difficulty": "beginner",
+  "timeToFirstSuccessMinutes": 3,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Open a Salesforce record and click the toolbar button to open the side panel",
+    "Type a note; it is saved for that record and comes back when you return to it"
+  ],
+  "useCases": [
+    "Keep private call notes and reminders next to each account, contact or deal",
+    "Starting point for a side panel that follows the active tab",
+    "Notes keyed by an ID read from the page address, kept in local extension storage"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "Keeps a private note for each Salesforce record in a side panel, saved only in your browser.",
+  "makeItYours": [
+    "Add a list of every saved note in the side panel, with a link back to each record.",
+    "Add a reminder date to each note and show the records that are due first.",
+    "Add an Export button that downloads all notes as a CSV file."
+  ],
+  "selectors": null,
+  "standIn": "stand-in/index.html",
+  "shelf": "purpose",
+  "builtWith": "mcp"
+}

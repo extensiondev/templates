@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/chrome-manifest.json",
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "LinkedIn Profile Notes",
+  "description": "Adds private notes and tags to LinkedIn profiles, kept in your browser and exportable as JSON.",
+  "firefox:browser_specific_settings": {
+    "gecko": {
+      "id": "{cb7627aa-3966-424d-8e31-03cf7f7537d3}",
+      "strict_min_version": "109.0"
+    }
+  },
+  "icons": {
+    "16": "images/icon-16.png",
+    "32": "images/icon-32.png",
+    "48": "images/icon-48.png",
+    "64": "images/icon-64.png",
+    "128": "images/icon-128.png"
+  },
+  "options_ui": {
+    "page": "options/index.html",
+    "open_in_tab": true
+  },
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.linkedin.com/*"],
+      "js": ["content/scripts.ts"],
+      "css": ["content/styles.css"]
+    }
+  ]
+}

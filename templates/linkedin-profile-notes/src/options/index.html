@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LinkedIn Profile Notes</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <header class="header">
+        <img
+          class="logo"
+          src="../images/icon.png"
+          alt=""
+          width="40"
+          height="40"
+        />
+        <div>
+          <h1>LinkedIn Profile Notes</h1>
+          <p class="lede">
+            Every note you have written, kept in this browser only.
+          </p>
+        </div>
+      </header>
+      <div class="toolbar">
+        <input
+          id="filter"
+          type="search"
+          placeholder="Filter by name, tag or text"
+          aria-label="Filter notes"
+        />
+        <button id="export" type="button">Export JSON</button>
+      </div>
+      <p id="count" class="count" role="status"></p>
+      <ul id="notes"></ul>
+      <p id="empty" class="empty" hidden>
+        No notes yet. Open a profile on linkedin.com and type in the notes card.
+      </p>
+    </main>
+    <script src="./scripts.ts"></script>
+  </body>
+</html>
