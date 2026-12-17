@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-16T23:41:22.819Z",
+  "generatedAt": "2026-12-17T18:58:33.886Z",
   "templates": [
     {
       "slug": "ai-chat-companion",
@@ -210,7 +210,7 @@
         "Turn every switch off by default and give the popup my brand colors."
       ],
       "selectors": "templates/clean-up-youtube/src/selectors.ts",
-      "standIn": null,
+      "standIn": "templates/clean-up-youtube/stand-in/index.html",
       "shelf": "purpose",
       "builtWith": "mcp"
     },
@@ -610,7 +610,7 @@
         "Move the panel to the left side and give it my brand colors."
       ],
       "selectors": "templates/pull-request-helper/src/selectors.ts",
-      "standIn": null,
+      "standIn": "templates/pull-request-helper/stand-in/index.html",
       "shelf": "purpose",
       "builtWith": "claude-app"
     },
@@ -895,7 +895,7 @@
         "Give the side panel my brand colors and rename it to Study Notes."
       ],
       "selectors": "templates/youtube-notes/src/selectors.ts",
-      "standIn": null,
+      "standIn": "templates/youtube-notes/stand-in/index.html",
       "shelf": "purpose",
       "builtWith": "claude-app"
     }

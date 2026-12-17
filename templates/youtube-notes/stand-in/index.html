@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sourdough, start to finish | Video site</title>
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; background: #ffffff; color: #0f0f0f; font-family: Roboto, Arial, sans-serif; font-size: 14px; }
+      ytd-watch-metadata, ytd-video-description-transcript-section-renderer, ytd-transcript-segment-renderer, transcript-segment-view-model { display: block; }
+      header { height: 56px; display: flex; align-items: center; gap: 16px; padding: 0 16px; border-bottom: 1px solid #eeeeee; }
+      .logo { display: flex; align-items: center; gap: 6px; font-weight: 700; font-size: 18px; }
+      .logo i { width: 28px; height: 20px; border-radius: 6px; background: #2a7d6f; display: inline-block; }
+      .search { flex: 1; max-width: 600px; margin: 0 auto; height: 40px; border: 1px solid #cccccc; border-radius: 20px; padding: 0 16px; display: flex; align-items: center; color: #777777; }
+      .watch { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 24px; padding: 24px; max-width: 1480px; }
+      #movie_player { position: relative; border-radius: 12px; overflow: hidden; background: radial-gradient(circle at 50% 42%, transparent 0 128px, #e8c76b 129px 141px, transparent 142px), radial-gradient(circle at 40% 40%, #4f6d7a, #14202a 75%); }
+      .card { position: absolute; left: 0; right: 0; bottom: 18%; text-align: center; color: #ffffff; font-size: 30px; font-weight: 700; }
+      .bar { position: absolute; left: 12px; right: 12px; bottom: 14px; height: 4px; background: rgba(255,255,255,0.3); }
+      .bar span { display: block; width: 22%; height: 100%; background: #e0533d; }
+      #movie_player video { display: block; width: 100%; aspect-ratio: 16 / 9; }
+      h1 { font-size: 20px; margin: 12px 0 8px; }
+      .owner { display: flex; align-items: center; gap: 12px; }
+      .av { width: 40px; height: 40px; border-radius: 50%; background: #c9774a; flex: none; display: inline-block; }
+      .sub { background: #0f0f0f; color: #ffffff; border-radius: 18px; padding: 8px 16px; font-weight: 600; }
+      .desc { background: #f2f2f2; border-radius: 12px; padding: 12px; margin: 12px 0; line-height: 1.45; }
+      .desc h3 { margin: 12px 0 4px; font-size: 16px; }
+      .desc button { font: inherit; font-weight: 600; padding: 6px 14px; border-radius: 18px; border: 1px solid #cccccc; background: #ffffff; cursor: pointer; }
+      .panel { border: 1px solid #e5e5e5; border-radius: 12px; overflow: hidden; }
+      .panel h2 { margin: 0; padding: 14px 16px; font-size: 18px; border-bottom: 1px solid #e5e5e5; }
+      .seg { display: flex; gap: 14px; padding: 8px 16px; line-height: 1.4; }
+      .seg:hover { background: #f2f2f2; }
+      .segment-timestamp, .ytwTranscriptSegmentViewModelTimestamp { flex: none; width: 44px; padding: 1px 4px; border-radius: 4px; background: #ececec; font-size: 12px; font-weight: 600; text-align: center; height: 20px; }
+      .chapter { padding: 10px 16px 4px; font-weight: 700; color: #606060; font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+    </style>
+  </head>
+  <body>
+    <header><div class="logo"><i></i>Video site</div><div class="search">Search</div><span class="av" style="background:#c9a24a;width:32px;height:32px"></span></header>
+    <div class="watch">
+      <div>
+        <div id="movie_player"><video class="html5-main-video" muted playsinline></video><div class="card">Sourdough, start to finish</div><div class="bar"><span></span></div></div>
+        <ytd-watch-metadata>
+          <h1 class="title ytd-watch-metadata">Sourdough, start to finish</h1>
+          <div class="owner"><span class="av"></span><div><b>Crumb and Crust</b><br /><small>286K subscribers</small></div><span class="sub">Subscribe</span></div>
+          <div class="desc">
+            <b>612K views · 1 month ago</b><br />A complete walkthrough of one loaf, from feeding the starter to the first slice.
+            <ytd-video-description-transcript-section-renderer>
+              <h3>Transcript</h3>
+              <p>Follow along using the transcript.</p>
+              <button type="button" aria-label="Show transcript">Show transcript</button>
+            </ytd-video-description-transcript-section-renderer>
+          </div>
+        </ytd-watch-metadata>
+      </div>
+      <div class="panel">
+        <h2>Transcript</h2>
+        <div class="chapter">Starter and dough</div>
+              <ytd-transcript-segment-renderer class="seg"><div class="segment-timestamp">0:00</div><div class="segment-text">Welcome back to the kitchen. Today we bake a sourdough loaf from start to finish.</div></ytd-transcript-segment-renderer>
+              <ytd-transcript-segment-renderer class="seg"><div class="segment-timestamp">0:14</div><div class="segment-text">First, the starter. Feed it about eight hours before you plan to mix.</div></ytd-transcript-segment-renderer>
+              <ytd-transcript-segment-renderer class="seg"><div class="segment-timestamp">0:42</div><div class="segment-text">It is ready when it has doubled and a spoonful floats in water.</div></ytd-transcript-segment-renderer>
+              <ytd-transcript-segment-renderer class="seg"><div class="segment-timestamp">1:10</div><div class="segment-text">Mix 500 grams of flour with 350 grams of water and let it rest for an hour.</div></ytd-transcript-segment-renderer>
+              <ytd-transcript-segment-renderer class="seg"><div class="segment-timestamp">2:05</div><div class="segment-text">This rest is called the autolyse. It makes the dough easier to stretch.</div></ytd-transcript-segment-renderer>
+        <div class="chapter">Folding, shaping, baking</div>
+              <transcript-segment-view-model class="seg"><div class="ytwTranscriptSegmentViewModelTimestamp">2:48</div><span role="text">Now add 100 grams of starter and 10 grams of salt, and squeeze it all through.</span></transcript-segment-view-model>
+              <transcript-segment-view-model class="seg"><div class="ytwTranscriptSegmentViewModelTimestamp">3:30</div><span role="text">Over the next three hours, do a set of stretch and folds every 30 minutes.</span></transcript-segment-view-model>
+              <transcript-segment-view-model class="seg"><div class="ytwTranscriptSegmentViewModelTimestamp">5:12</div><span role="text">Shape the loaf, put it in a floured basket, and leave it in the fridge overnight.</span></transcript-segment-view-model>
+              <transcript-segment-view-model class="seg"><div class="ytwTranscriptSegmentViewModelTimestamp">6:40</div><span role="text">Bake at 250 degrees, lid on for 20 minutes, then lid off for 25 more.</span></transcript-segment-view-model>
+              <transcript-segment-view-model class="seg"><div class="ytwTranscriptSegmentViewModelTimestamp">8:05</div><span role="text">Let it cool for at least an hour before you cut it. I know, it is hard.</span></transcript-segment-view-model>
+      </div>
+    </div>
+  </body>
+</html>

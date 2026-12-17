@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How a quartz movement is assembled | Video site</title>
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; background: #ffffff; color: #0f0f0f; font-family: Roboto, Arial, sans-serif; font-size: 14px; }
+      ytd-guide-entry-renderer, ytd-mini-guide-entry-renderer, ytm-pivot-bar-item-renderer, yt-tab-shape, ytd-rich-section-renderer, ytd-rich-shelf-renderer, ytd-reel-shelf-renderer, grid-shelf-view-model, ytm-shorts-lockup-view-model, ytm-reel-shelf-renderer, ytd-rich-item-renderer, ytd-watch-flexy, ytd-watch-next-secondary-results-renderer, ytm-item-section-renderer, ytd-comments, ytd-item-section-renderer, ytd-engagement-panel-section-list-renderer, ytm-comments-entry-point-header-renderer { display: block; }
+      header { height: 56px; display: flex; align-items: center; gap: 16px; padding: 0 16px; border-bottom: 1px solid #eeeeee; }
+      .logo { display: flex; align-items: center; gap: 6px; font-weight: 700; font-size: 18px; }
+      .logo i { width: 28px; height: 20px; border-radius: 6px; background: #2a7d6f; display: inline-block; }
+      .search { flex: 1; max-width: 600px; margin: 0 auto; height: 40px; border: 1px solid #cccccc; border-radius: 20px; padding: 0 16px; display: flex; align-items: center; color: #777777; }
+      .page { display: grid; grid-template-columns: 72px minmax(0, 1fr); }
+      nav.guide { padding-top: 8px; }
+      .g { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 14px 0; font-size: 10px; border-radius: 10px; margin: 0 4px; }
+      .g i { width: 22px; height: 22px; border-radius: 6px; background: #d9d9d9; display: inline-block; }
+      .g.shorts i { background: #e0533d; }
+      .g a { color: inherit; text-decoration: none; text-align: center; }
+      ytd-watch-flexy { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 24px; padding: 24px; max-width: 1480px; }
+      .player { aspect-ratio: 16 / 9; border-radius: 12px; background: radial-gradient(circle at 40% 40%, #5c6b73, #1d2428 70%); position: relative; }
+      .player::after { content: ''; position: absolute; left: 50%; top: 50%; margin: -28px 0 0 -20px; border-left: 48px solid rgba(255,255,255,0.85); border-top: 28px solid transparent; border-bottom: 28px solid transparent; }
+      .progress { position: absolute; left: 12px; right: 12px; bottom: 14px; height: 4px; background: rgba(255,255,255,0.3); }
+      .progress span { display: block; width: 38%; height: 100%; background: #e0533d; }
+      h1 { font-size: 20px; margin: 12px 0 8px; }
+      .owner { display: flex; align-items: center; gap: 12px; }
+      .av { width: 40px; height: 40px; border-radius: 50%; flex: none; display: inline-block; }
+      .sub { background: #0f0f0f; color: #ffffff; border-radius: 18px; padding: 8px 16px; font-weight: 600; }
+      .desc { background: #f2f2f2; border-radius: 12px; padding: 12px; margin: 12px 0; line-height: 1.45; }
+      .tabs { display: flex; gap: 8px; margin: 16px 0 8px; }
+      yt-tab-shape, .tab { padding: 6px 12px; border-radius: 8px; background: #f2f2f2; font-weight: 600; }
+      .shelf-title { display: flex; align-items: center; gap: 8px; font-size: 18px; font-weight: 700; margin: 20px 0 12px; }
+      .shelf-title i { width: 22px; height: 22px; border-radius: 6px; background: #e0533d; display: inline-block; }
+      .shorts-row { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+      .short b { display: block; margin-top: 6px; font-size: 13px; }
+      .short small { color: #606060; }
+      .short-art { aspect-ratio: 9 / 16; border-radius: 10px; }
+      ytd-comments { margin-top: 24px; }
+      ytd-comments h2 { font-size: 20px; margin: 0 0 16px; }
+      .comment { display: flex; gap: 12px; margin-bottom: 18px; }
+      .comment p { margin: 4px 0; }
+      .comment small { color: #606060; }
+      ytd-engagement-panel-section-list-renderer { margin-top: 12px; padding: 10px 12px; border: 1px solid #e5e5e5; border-radius: 12px; color: #606060; }
+      .rel { display: flex; gap: 8px; margin-bottom: 10px; }
+      .rel b { display: block; font-size: 14px; margin-bottom: 4px; }
+      .rel small { display: block; color: #606060; font-size: 12px; }
+      .thumb { width: 168px; height: 94px; border-radius: 8px; flex: none; position: relative; }
+      .thumb span { position: absolute; right: 4px; bottom: 4px; background: rgba(0,0,0,0.8); color: #ffffff; font-size: 12px; padding: 1px 4px; border-radius: 4px; }
+      .chips { display: flex; gap: 8px; margin-bottom: 12px; }
+    </style>
+  </head>
+  <body>
+    <header><div class="logo"><i></i>Video site</div><div class="search">Search</div><span class="av" style="background:#c9a24a;width:32px;height:32px"></span></header>
+    <div class="page">
+      <nav class="guide">
+        <ytd-guide-entry-renderer class="g"><i></i><a href="#home" title="Home">Home</a></ytd-guide-entry-renderer>
+        <ytd-mini-guide-entry-renderer class="g shorts" aria-label="Shorts"><i></i><a href="#shorts" title="Shorts">Shorts</a></ytd-mini-guide-entry-renderer>
+        <ytd-guide-entry-renderer class="g shorts"><i></i><a href="#shorts" title="Shorts">Shorts</a></ytd-guide-entry-renderer>
+        <ytm-pivot-bar-item-renderer class="g shorts"><i class="pivot-shorts"></i>Shorts</ytm-pivot-bar-item-renderer>
+        <ytd-guide-entry-renderer class="g"><i></i><a href="#subs" title="Subscriptions">Subs</a></ytd-guide-entry-renderer>
+        <ytd-guide-entry-renderer class="g"><i></i><a href="#you" title="You">You</a></ytd-guide-entry-renderer>
+      </nav>
+      <ytd-watch-flexy>
+        <div id="primary">
+          <div class="player"><div class="progress"><span></span></div></div>
+          <h1>How a quartz movement is assembled, piece by piece</h1>
+          <div class="owner"><span class="av" style="background:#2a7d6f"></span><div><b>Gearwise Studio</b><br /><small>412K subscribers</small></div><span class="sub">Subscribe</span></div>
+          <div class="desc"><b>1.4M views · 3 weeks ago</b><br />We take a quartz movement apart on the bench and put it back together under the microscope, explaining what every part does.</div>
+          <div class="tabs"><span class="tab">Videos</span><yt-tab-shape tab-title="Shorts">Shorts</yt-tab-shape><span class="tab">Live</span><span class="tab">Playlists</span></div>
+          <ytd-rich-section-renderer>
+            <ytd-rich-shelf-renderer is-shorts>
+              <div class="shelf-title"><i></i>Shorts</div>
+              <div class="shorts-row">
+                <ytd-rich-item-renderer class="short"><div class="short-art" style="background:#c9774a"></div><b>One-pan pasta in 60 seconds</b><small>330k views</small></ytd-rich-item-renderer><ytd-rich-item-renderer class="short"><div class="short-art" style="background:#4a8ac9"></div><b>Cat vs. cardboard box</b><small>440k views</small></ytd-rich-item-renderer><ytd-rich-item-renderer class="short"><div class="short-art" style="background:#5aa36b"></div><b>Tiny house tour</b><small>550k views</small></ytd-rich-item-renderer><ytd-rich-item-renderer class="short"><div class="short-art" style="background:#9a5ac9"></div><b>Bike trick fail</b><small>660k views</small></ytd-rich-item-renderer><ytd-rich-item-renderer class="short"><div class="short-art" style="background:#c94a6e"></div><b>Latte art, attempt 40</b><small>770k views</small></ytd-rich-item-renderer><ytd-rich-item-renderer class="short"><div class="short-art" style="background:#c9a24a"></div><b>Sunset timelapse</b><small>880k views</small></ytd-rich-item-renderer>
+              </div>
+            </ytd-rich-shelf-renderer>
+          </ytd-rich-section-renderer>
+          <ytd-reel-shelf-renderer>
+            <div class="shelf-title"><i></i>More Shorts from this channel</div>
+            <grid-shelf-view-model>
+              <ytm-reel-shelf-renderer>
+                <div class="shorts-row">
+                  <ytm-shorts-lockup-view-model><div class="short"><div class="short-art" style="background:#5aa36b"></div><b>Oiling a balance wheel</b><small>550k views</small></div></ytm-shorts-lockup-view-model><ytm-shorts-lockup-view-model><div class="short"><div class="short-art" style="background:#9a5ac9"></div><b>Bench setup tour</b><small>660k views</small></div></ytm-shorts-lockup-view-model><ytm-shorts-lockup-view-model><div class="short"><div class="short-art" style="background:#c94a6e"></div><b>Loupe or microscope?</b><small>770k views</small></div></ytm-shorts-lockup-view-model><ytm-shorts-lockup-view-model><div class="short"><div class="short-art" style="background:#c9a24a"></div><b>Unboxing a 1972 movement</b><small>880k views</small></div></ytm-shorts-lockup-view-model><ytm-shorts-lockup-view-model><div class="short"><div class="short-art" style="background:#4ab0a8"></div><b>Hairspring in slow motion</b><small>990k views</small></div></ytm-shorts-lockup-view-model><ytm-shorts-lockup-view-model><div class="short"><div class="short-art" style="background:#6b6bc9"></div><b>Tool roll reveal</b><small>1100k views</small></div></ytm-shorts-lockup-view-model>
+                </div>
+              </ytm-reel-shelf-renderer>
+            </grid-shelf-view-model>
+          </ytd-reel-shelf-renderer>
+          <ytd-comments id="comments">
+            <ytd-item-section-renderer section-identifier="comment-item-section">
+              <ytm-item-section-renderer section-identifier="comments-entry-point">
+                <ytm-comments-entry-point-header-renderer><h2>1,284 Comments</h2></ytm-comments-entry-point-header-renderer>
+              </ytm-item-section-renderer>
+              <div class="comment"><span class="av" style="background:#9a5ac9"></span><div><b>@marisol_t</b> <small>2 days ago</small><p>I have watched a dozen of these and this is the first one where the escapement finally clicked for me.</p><small>&#128077; 2.1K</small></div></div>
+              <div class="comment"><span class="av" style="background:#c94a6e"></span><div><b>@owen.r</b> <small>2 days ago</small><p>The slow-motion shot at 6:40 is unreal.</p><small>&#128077; 840</small></div></div>
+              <div class="comment"><span class="av" style="background:#c9a24a"></span><div><b>@hanna_builds</b> <small>2 days ago</small><p>Would love a follow-up on how the hairspring is made.</p><small>&#128077; 312</small></div></div>
+            </ytd-item-section-renderer>
+          </ytd-comments>
+          <ytd-engagement-panel-section-list-renderer target-id="engagement-panel-comments-section">Comments panel · Top comments first</ytd-engagement-panel-section-list-renderer>
+        </div>
+        <div id="related">
+          <ytd-watch-next-secondary-results-renderer>
+            <div class="chips"><span class="tab">All</span><span class="tab">From Gearwise Studio</span><span class="tab">Related</span></div>
+            <ytm-item-section-renderer section-identifier="related-items">
+              <div class="rel"><div class="thumb" style="background:#c9774a"><span>14:22</span></div><div><b>How a mechanical watch keeps time</b><small>Gearwise Studio</small><small>1.2M views</small></div></div>
+              <div class="rel"><div class="thumb" style="background:#4a8ac9"><span>31:05</span></div><div><b>Restoring a 1960s radio, part 2</b><small>Bench and Solder</small><small>480K views</small></div></div>
+              <div class="rel"><div class="thumb" style="background:#5aa36b"><span>9:47</span></div><div><b>The physics of a perfect skipping stone</b><small>Pebble Lab</small><small>2.9M views</small></div></div>
+              <div class="rel"><div class="thumb" style="background:#9a5ac9"><span>18:10</span></div><div><b>Why old bridges hum in the wind</b><small>Span Talks</small><small>860K views</small></div></div>
+              <div class="rel"><div class="thumb" style="background:#c94a6e"><span>22:41</span></div><div><b>Building a loom from scrap wood</b><small>Weft and Warp</small><small>210K views</small></div></div>
+              <div class="rel"><div class="thumb" style="background:#c9a24a"><span>12:03</span></div><div><b>A day inside a lighthouse</b><small>Coastline Diaries</small><small>1.7M views</small></div></div>
+            </ytm-item-section-renderer>
+          </ytd-watch-next-secondary-results-renderer>
+        </div>
+      </ytd-watch-flexy>
+    </div>
+  </body>
+</html>

@@ -27,7 +27,7 @@
     "Give the side panel my brand colors and rename it to Study Notes."
   ],
   "selectors": "src/selectors.ts",
-  "standIn": null,
+  "standIn": "stand-in/index.html",
   "shelf": "purpose",
   "builtWith": "claude-app"
 }

@@ -27,7 +27,7 @@
     "Move the panel to the left side and give it my brand colors."
   ],
   "selectors": "src/selectors.ts",
-  "standIn": null,
+  "standIn": "stand-in/index.html",
   "shelf": "purpose",
   "builtWith": "claude-app"
 }

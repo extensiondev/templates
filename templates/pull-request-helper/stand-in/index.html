@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Multiply line totals by quantity #42 | Code host</title>
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; background: #ffffff; color: #1f2328; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; font-size: 14px; }
+      copilot-diff-entry { display: block; }
+      header { height: 60px; display: flex; align-items: center; gap: 12px; padding: 0 24px; background: #f6f8fa; border-bottom: 1px solid #d1d9e0; }
+      .mark { width: 30px; height: 30px; border-radius: 8px; background: #3d6b8a; display: inline-block; }
+      .crumb b { font-weight: 600; }
+      .wrap { max-width: 1280px; margin: 0 auto; padding: 20px 24px 80px; }
+      h1 { font-size: 28px; font-weight: 400; margin: 0 0 8px; }
+      h1 span { color: #59636e; }
+      .state { display: flex; align-items: center; gap: 8px; padding-bottom: 16px; border-bottom: 1px solid #d1d9e0; color: #59636e; }
+      .open { background: #2f8a4e; color: #ffffff; border-radius: 16px; padding: 5px 12px; font-weight: 600; }
+      .tabs { display: flex; gap: 4px; margin: 16px 0; border-bottom: 1px solid #d1d9e0; }
+      .tabs span { padding: 8px 14px; color: #59636e; }
+      .tabs .on { color: #1f2328; font-weight: 600; border-bottom: 2px solid #c25b3a; }
+      .layout { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 20px; }
+      .tree { list-style: none; margin: 0; padding: 8px; border: 1px solid #d1d9e0; border-radius: 6px; font-size: 13px; align-self: start; }
+      .tree li { padding: 5px 8px; border-radius: 4px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+      .file { border: 1px solid #d1d9e0; border-radius: 6px; margin-bottom: 16px; overflow: hidden; }
+      .file-head { display: flex; align-items: center; gap: 10px; padding: 8px 14px; background: #f6f8fa; border-bottom: 1px solid #d1d9e0; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+      .fname { flex: 1; }
+      .plus { color: #1a7f37; }
+      .minus { color: #d1242f; }
+      .viewed { border: 1px solid #d1d9e0; border-radius: 6px; padding: 2px 8px; font-family: inherit; }
+      .diff { width: 100%; border-collapse: collapse; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+      .diff td { padding: 2px 10px; white-space: pre; }
+      .num { width: 50px; color: #59636e; text-align: right; }
+      .sign { width: 16px; }
+      .add { background: #dafbe1; }
+      .del { background: #ffebe9; }
+    </style>
+  </head>
+  <body>
+    <header><span class="mark"></span><span class="crumb">northwind-labs / <b>ledgerly</b></span></header>
+    <div class="wrap">
+      <h1>Multiply line totals by quantity <span>#42</span></h1>
+      <div class="state"><span class="open">Open</span><b>priya-n</b> wants to merge 3 commits into <code>main</code> from <code>fix/line-quantity</code></div>
+      <div class="tabs"><span>Conversation 4</span><span>Commits 3</span><span>Checks 2</span><span class="on">Files changed 4</span></div>
+      <div class="layout">
+        <ul class="tree">
+<li>src/billing/invoice.ts</li>
+<li>src/billing/invoice.spec.ts</li>
+<li>src/ui/receipt-card.tsx</li>
+<li>docs/billing.md</li>
+        </ul>
+        <div>
+<div class="file" data-tagsearch-path="src/billing/invoice.ts"><div class="file-head"><span class="stat"><span class="plus">+1</span> <span class="minus">-1</span></span> <b class="fname">src/billing/invoice.ts</b><span class="viewed"><input type="checkbox" aria-label="Viewed" /> Viewed</span></div><table class="diff"><tr class="ln "><td class="num">12</td><td class="sign"></td><td class="code">export function totalOf(lines: Line[]) {</td></tr>
+<tr class="ln del"><td class="num">13</td><td class="sign">-</td><td class="code">  return lines.reduce((sum, l) =&gt; sum + l.amount, 0)</td></tr>
+<tr class="ln add"><td class="num">13</td><td class="sign">+</td><td class="code">  return lines.reduce((sum, line) =&gt; sum + line.amount * line.quantity, 0)</td></tr>
+<tr class="ln "><td class="num">14</td><td class="sign"></td><td class="code">}</td></tr></table></div>
+<div class="file"><div class="file-header file-head" data-path="src/billing/invoice.spec.ts"><span class="stat"><span class="plus">+1</span> <span class="minus">-0</span></span> <b class="fname">src/billing/invoice.spec.ts</b><span class="viewed"><input type="checkbox" aria-label="Viewed" /> Viewed</span></div><table class="diff"><tr class="ln "><td class="num">30</td><td class="sign"></td><td class="code">  it(&#x27;sums every line&#x27;, () =&gt; {</td></tr>
+<tr class="ln add"><td class="num">31</td><td class="sign">+</td><td class="code">    expect(totalOf([{amount: 5, quantity: 3}])).toBe(15)</td></tr>
+<tr class="ln "><td class="num">32</td><td class="sign"></td><td class="code">  })</td></tr></table></div>
+<div class="file" data-file-path="src/ui/receipt-card.tsx"><div class="file-head"><span class="stat"><span class="plus">+1</span> <span class="minus">-1</span></span> <b class="fname">src/ui/receipt-card.tsx</b><span class="viewed"><input type="checkbox" aria-label="Viewed" /> Viewed</span></div><table class="diff"><tr class="ln "><td class="num">8</td><td class="sign"></td><td class="code">export function ReceiptCard({invoice}: Props) {</td></tr>
+<tr class="ln del"><td class="num">9</td><td class="sign">-</td><td class="code">  const total = invoice.total</td></tr>
+<tr class="ln add"><td class="num">9</td><td class="sign">+</td><td class="code">  const total = formatMoney(totalOf(invoice.lines))</td></tr>
+<tr class="ln "><td class="num">10</td><td class="sign"></td><td class="code">  return &lt;Card title=&quot;Receipt&quot;&gt;{total}&lt;/Card&gt;</td></tr></table></div>
+<copilot-diff-entry class="file" data-file-path="docs/billing.md"><div class="file-head"><span class="stat"><span class="plus">+2</span> <span class="minus">-0</span></span> <b class="fname">docs/billing.md</b><span class="viewed"><input type="checkbox" aria-label="Viewed" /> Viewed</span></div><table class="diff"><tr class="ln add"><td class="num">41</td><td class="sign">+</td><td class="code">Totals now multiply each line amount by its quantity.</td></tr>
+<tr class="ln add"><td class="num">42</td><td class="sign">+</td><td class="code">Older invoices are recomputed on the next read.</td></tr></table></copilot-diff-entry>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

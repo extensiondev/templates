@@ -21,7 +21,7 @@
     "Turn every switch off by default and give the popup my brand colors."
   ],
   "selectors": "src/selectors.ts",
-  "standIn": null,
+  "standIn": "stand-in/index.html",
   "shelf": "purpose",
   "builtWith": "mcp"
 }
