@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Front page | Link board</title>
+    <style>
+      body { margin: 0; padding: 8px 0; background: #ffffff; font-family: Verdana, Geneva, sans-serif; font-size: 10pt; color: #222222; }
+      #board { width: 85%; min-width: 760px; margin: 0 auto; background: #f4f4ee; border-collapse: collapse; }
+      #board > tbody > tr > td { padding: 0; }
+      .bar { background: #4f7a6a; padding: 4px 6px; color: #ffffff; }
+      .bar b { margin-right: 12px; }
+      .bar a { color: #eef3f0; text-decoration: none; margin-right: 6px; }
+      .logo { display: inline-block; width: 16px; height: 16px; border: 1px solid #ffffff; margin-right: 6px; vertical-align: -3px; }
+      table.list, table.fatitem, table.comment-tree { border-collapse: collapse; margin: 6px 4px; }
+      td { vertical-align: top; }
+      .rank { color: #828282; text-align: right; padding-right: 4px; }
+      .vote { color: #9a9a9a; font-size: 8pt; padding: 0 4px; }
+      .titleline > a { color: #111111; text-decoration: none; }
+      .sitebit, .sitebit a { color: #828282; font-size: 8pt; text-decoration: none; }
+      .subtext { color: #828282; font-size: 7pt; }
+      .subtext a { color: #828282; text-decoration: none; }
+      .spacer td { height: 5px; }
+      .section { margin: 14px 8px 2px; padding-top: 10px; border-top: 2px solid #4f7a6a; color: #4f7a6a; font-weight: bold; }
+      .comhead { color: #828282; font-size: 8pt; }
+      .comhead a { color: #828282; text-decoration: none; }
+      .comment { font-size: 9pt; line-height: 1.35; margin: 3px 0 12px; max-width: 760px; }
+      .reply a { color: #222222; font-size: 7pt; text-decoration: underline; }
+      .addcomment { margin: 6px 0 10px 28px; }
+      .addcomment textarea { width: 480px; height: 60px; display: block; margin-bottom: 4px; }
+      .footer { text-align: center; color: #828282; font-size: 8pt; padding: 12px; border-top: 2px solid #4f7a6a; }
+    </style>
+  </head>
+  <body>
+    <table id="board">
+      <tr><td class="bar"><span class="logo"></span><b>Link board</b><a href="#new">new</a>| <a href="#past">past</a>| <a href="#ask">ask</a>| <a href="#show">show</a>| <a href="#submit">submit</a></td></tr>
+      <tr><td>
+        <table class="list">
+        <tr class="athing" id="s1">
+          <td class="rank">1.</td>
+          <td class="votelinks"><span class="vote">&#9650;</span></td>
+          <td class="title"><span class="titleline"><a href="#story-1">Show: A tiny static site generator in 400 lines</a> <span class="sitebit comhead">(<a href="#from-1"><span class="sitestr">quillpress.example</span></a>)</span></span></td>
+        </tr>
+        <tr>
+          <td colspan="2"></td>
+          <td class="subtext">312 points by <a href="#user-1">marlow_k</a> 3 hours ago | <a href="#hide-1">hide</a> | <a href="#item-1">148&nbsp;comments</a></td>
+        </tr>
+        <tr class="spacer"><td colspan="3"></td></tr>
+        <tr class="athing" id="s2">
+          <td class="rank">2.</td>
+          <td class="votelinks"><span class="vote">&#9650;</span></td>
+          <td class="title"><span class="titleline"><a href="#story-2">Why our team moved every cron job to a queue</a> <span class="sitebit comhead">(<a href="#from-2"><span class="sitestr">tidewater.example</span></a>)</span></span></td>
+        </tr>
+        <tr>
+          <td colspan="2"></td>
+          <td class="subtext">201 points by <a href="#user-2">osei_dev</a> 5 hours ago | <a href="#hide-2">hide</a> | <a href="#item-2">96&nbsp;comments</a></td>
+        </tr>
+        <tr class="spacer"><td colspan="3"></td></tr>
+        <tr class="athing" id="s3">
+          <td class="rank">3.</td>
+          <td class="votelinks"><span class="vote">&#9650;</span></td>
+          <td class="title"><span class="titleline"><a href="#story-3">The quiet return of the paper notebook</a> <span class="sitebit comhead">(<a href="#from-3"><span class="sitestr">lanternmag.example</span></a>)</span></span></td>
+        </tr>
+        <tr>
+          <td colspan="2"></td>
+          <td class="subtext">177 points by <a href="#user-3">ines_p</a> 2 hours ago | <a href="#hide-3">hide</a> | <a href="#item-3">83&nbsp;comments</a></td>
+        </tr>
+        <tr class="spacer"><td colspan="3"></td></tr>
+        <tr class="athing" id="s4">
+          <td class="rank">4.</td>
+          <td class="votelinks"><span class="vote">&#9650;</span></td>
+          <td class="title"><span class="titleline"><a href="#story-4">A visual guide to how browsers lay out text</a> <span class="sitebit comhead">(<a href="#from-4"><span class="sitestr">glyphworks.example</span></a>)</span></span></td>
+        </tr>
+        <tr>
+          <td colspan="2"></td>
+          <td class="subtext">455 points by <a href="#user-4">pkarlsson</a> 7 hours ago | <a href="#hide-4">hide</a> | <a href="#item-4">210&nbsp;comments</a></td>
+        </tr>
+        <tr class="spacer"><td colspan="3"></td></tr>
+        <tr class="athing" id="s5">
+          <td class="rank">5.</td>
+          <td class="votelinks"><span class="vote">&#9650;</span></td>
+          <td class="title"><span class="titleline"><a href="#story-5">Crypto token launches another chain nobody asked for</a> <span class="sitebit comhead">(<a href="#from-5"><span class="sitestr">coinwire.example</span></a>)</span></span></td>
+        </tr>
+        <tr>
+          <td colspan="2"></td>
+          <td class="subtext">64 points by <a href="#user-5">vend0r</a> 1 hour ago | <a href="#hide-5">hide</a> | <a href="#item-5">41&nbsp;comments</a></td>
+        </tr>
+        <tr class="spacer"><td colspan="3"></td></tr>
+        <tr class="athing" id="s6">
+          <td class="rank">6.</td>
+          <td class="votelinks"><span class="vote">&#9650;</span></td>
+          <td class="title"><span class="titleline"><a href="#story-6">Rewriting a 20-year-old CAD tool in Rust</a> <span class="sitebit comhead">(<a href="#from-6"><span class="sitestr">fernhollow.example</span></a>)</span></span></td>
+        </tr>
+        <tr>
+          <td colspan="2"></td>
+          <td class="subtext">389 points by <a href="#user-6">ada_m</a> 6 hours ago | <a href="#hide-6">hide</a> | <a href="#item-6">174&nbsp;comments</a></td>
+        </tr>
+        <tr class="spacer"><td colspan="3"></td></tr>
+        <tr class="athing" id="s7">
+          <td class="rank">7.</td>
+          <td class="votelinks"><span class="vote">&#9650;</span></td>
+          <td class="title"><span class="titleline"><a href="#story-7">Ask: What is your favorite small, boring database?</a></span></td>
+        </tr>
+        <tr>
+          <td colspan="2"></td>
+          <td class="subtext">122 points by <a href="#user-7">tbrennan</a> 4 hours ago | <a href="#hide-7">hide</a> | <a href="#item-7">230&nbsp;comments</a></td>
+        </tr>
+        <tr class="spacer"><td colspan="3"></td></tr>
+        <tr class="athing" id="s8">
+          <td class="rank">8.</td>
+          <td class="votelinks"><span class="vote">&#9650;</span></td>
+          <td class="title"><span class="titleline"><a href="#story-8">Ten more AI startups raised seed rounds this week</a> <span class="sitebit comhead">(<a href="#from-8"><span class="sitestr">seedround.example</span></a>)</span></span></td>
+        </tr>
+        <tr>
+          <td colspan="2"></td>
+          <td class="subtext">58 points by <a href="#user-8">growthloop</a> 1 hour ago | <a href="#hide-8">hide</a> | <a href="#item-8">29&nbsp;comments</a></td>
+        </tr>
+        <tr class="spacer"><td colspan="3"></td></tr>
+        <tr class="athing" id="s9">
+          <td class="rank">9.</td>
+          <td class="votelinks"><span class="vote">&#9650;</span></td>
+          <td class="title"><span class="titleline"><a href="#story-9">Notes on building a keyboard firmware from scratch</a> <span class="sitebit comhead">(<a href="#from-9"><span class="sitestr">keysmith.example</span></a>)</span></span></td>
+        </tr>
+        <tr>
+          <td colspan="2"></td>
+          <td class="subtext">143 points by <a href="#user-9">r_oduya</a> 8 hours ago | <a href="#hide-9">hide</a> | <a href="#item-9">52&nbsp;comments</a></td>
+        </tr>
+        <tr class="spacer"><td colspan="3"></td></tr>
+        <tr class="athing" id="s10">
+          <td class="rank">10.</td>
+          <td class="votelinks"><span class="vote">&#9650;</span></td>
+          <td class="title"><span class="titleline"><a href="#story-10">Mapping every tram line in a city that tore them out</a> <span class="sitebit comhead">(<a href="#from-10"><span class="sitestr">cartofolk.example</span></a>)</span></span></td>
+        </tr>
+        <tr>
+          <td colspan="2"></td>
+          <td class="subtext">268 points by <a href="#user-10">lindqvist</a> 9 hours ago | <a href="#hide-10">hide</a> | <a href="#item-10">61&nbsp;comments</a></td>
+        </tr>
+        <tr class="spacer"><td colspan="3"></td></tr>
+        </table>
+        <div class="section">Discussion: Rewriting a 20-year-old CAD tool in Rust</div>
+        <table class="fatitem">
+          <tr class="athing" id="item-6">
+            <td class="votelinks"><span class="vote">&#9650;</span></td>
+            <td class="title"><span class="titleline"><a href="#story-6">Rewriting a 20-year-old CAD tool in Rust</a> <span class="sitebit comhead">(<a href="#from-6"><span class="sitestr">fernhollow.example</span></a>)</span></span></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td class="subtext">389 points by <a href="#user-6">ada_m</a> 6 hours ago | <a href="#hide-6">hide</a> | 174&nbsp;comments</td>
+          </tr>
+          <tr><td></td><td><div class="addcomment"><textarea aria-label="Add a comment"></textarea><button type="button">add comment</button></div></td></tr>
+        </table>
+        <table class="comment-tree">
+          <tr class="athing comtr" id="c1">
+            <td class="ind" indent="0"><span style="display:inline-block;width:0px"></span></td>
+            <td class="votelinks"><span class="vote">&#9650;</span></td>
+            <td class="default">
+              <div><span class="comhead"><a href="#u-c1" class="hnuser">ada_m</a> <span class="age">5 hours ago</span> <a href="#c1">[link]</a></span></div>
+              <div class="comment"><div class="commtext">The hardest part was not the geometry kernel, it was matching the old file format byte for byte. We kept a corpus of 9,000 drawings and diffed every export.</div><div class="reply"><a href="#reply-1">reply</a></div></div>
+            </td>
+          </tr>
+          <tr class="athing comtr" id="c2">
+            <td class="ind" indent="1"><span style="display:inline-block;width:40px"></span></td>
+            <td class="votelinks"><span class="vote">&#9650;</span></td>
+            <td class="default">
+              <div><span class="comhead"><a href="#u-c2" class="hnuser">pkarlsson</a> <span class="age">5 hours ago</span> <a href="#c2">[link]</a></span></div>
+              <div class="comment"><div class="commtext">Did you find places where the old tool was wrong but users depended on the wrong output?</div><div class="reply"><a href="#reply-2">reply</a></div></div>
+            </td>
+          </tr>
+          <tr class="athing comtr" id="c3">
+            <td class="ind" indent="2"><span style="display:inline-block;width:80px"></span></td>
+            <td class="votelinks"><span class="vote">&#9650;</span></td>
+            <td class="default">
+              <div><span class="comhead"><a href="#u-c3" class="hnuser">ada_m</a> <span class="age">4 hours ago</span> <a href="#c3">[link]</a></span></div>
+              <div class="comment"><div class="commtext">Constantly. We ended up with a compatibility flag per quirk, about forty of them.</div><div class="reply"><a href="#reply-3">reply</a></div></div>
+            </td>
+          </tr>
+          <tr class="athing comtr" id="c4">
+            <td class="ind" indent="1"><span style="display:inline-block;width:40px"></span></td>
+            <td class="votelinks"><span class="vote">&#9650;</span></td>
+            <td class="default">
+              <div><span class="comhead"><a href="#u-c4" class="hnuser">juniper_w</a> <span class="age">4 hours ago</span> <a href="#c4">[link]</a></span></div>
+              <div class="comment"><div class="commtext">A corpus that size is the real asset here. Is any of it public?</div><div class="reply"><a href="#reply-4">reply</a></div></div>
+            </td>
+          </tr>
+          <tr class="athing comtr" id="c5">
+            <td class="ind" indent="0"><span style="display:inline-block;width:0px"></span></td>
+            <td class="votelinks"><span class="vote">&#9650;</span></td>
+            <td class="default">
+              <div><span class="comhead"><a href="#u-c5" class="hnuser">tbrennan</a> <span class="age">4 hours ago</span> <a href="#c5">[link]</a></span></div>
+              <div class="comment"><div class="commtext">How did you handle the plugin API? That is usually what keeps these rewrites from ever shipping.</div><div class="reply"><a href="#reply-5">reply</a></div></div>
+            </td>
+          </tr>
+          <tr class="athing comtr" id="c6">
+            <td class="ind" indent="1"><span style="display:inline-block;width:40px"></span></td>
+            <td class="votelinks"><span class="vote">&#9650;</span></td>
+            <td class="default">
+              <div><span class="comhead"><a href="#u-c6" class="hnuser">ada_m</a> <span class="age">3 hours ago</span> <a href="#c6">[link]</a></span></div>
+              <div class="comment"><div class="commtext">We shimmed the old C ABI and run legacy plugins in a separate process. Slower, but nobody had to rewrite anything.</div><div class="reply"><a href="#reply-6">reply</a></div></div>
+            </td>
+          </tr>
+          <tr class="athing comtr" id="c7">
+            <td class="ind" indent="0"><span style="display:inline-block;width:0px"></span></td>
+            <td class="votelinks"><span class="vote">&#9650;</span></td>
+            <td class="default">
+              <div><span class="comhead"><a href="#u-c7" class="hnuser">marlow_k</a> <span class="age">3 hours ago</span> <a href="#c7">[link]</a></span></div>
+              <div class="comment"><div class="commtext">Lovely write-up. The section on undo history alone is worth the read.</div><div class="reply"><a href="#reply-7">reply</a></div></div>
+            </td>
+          </tr>
+          <tr class="athing comtr" id="c8">
+            <td class="ind" indent="0"><span style="display:inline-block;width:0px"></span></td>
+            <td class="votelinks"><span class="vote">&#9650;</span></td>
+            <td class="default">
+              <div><span class="comhead"><a href="#u-c8" class="hnuser">osei_dev</a> <span class="age">2 hours ago</span> <a href="#c8">[link]</a></span></div>
+              <div class="comment"><div class="commtext">Curious how long the parallel run lasted before you turned the old build off.</div><div class="reply"><a href="#reply-8">reply</a></div></div>
+            </td>
+          </tr>
+          <tr class="athing comtr" id="c9">
+            <td class="ind" indent="1"><span style="display:inline-block;width:40px"></span></td>
+            <td class="votelinks"><span class="vote">&#9650;</span></td>
+            <td class="default">
+              <div><span class="comhead"><a href="#u-c9" class="hnuser">lindqvist</a> <span class="age">2 hours ago</span> <a href="#c9">[link]</a></span></div>
+              <div class="comment"><div class="commtext">Same question. We ran ours side by side for a full year.</div><div class="reply"><a href="#reply-9">reply</a></div></div>
+            </td>
+          </tr>
+        </table>
+        <div class="footer">Guidelines | FAQ | Lists | Contact</div>
+      </td></tr>
+    </table>
+  </body>
+</html>

@@ -27,7 +27,7 @@
     "Show a small count of hidden promoted posts in the popup."
   ],
   "selectors": "src/selectors.ts",
-  "standIn": null,
+  "standIn": "stand-in/index.html",
   "shelf": "purpose",
   "builtWith": "mcp"
 }

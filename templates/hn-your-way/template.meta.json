@@ -21,7 +21,7 @@
     "Add a Mute this site link under every story that adds its domain to my list."
   ],
   "selectors": "src/selectors.ts",
-  "standIn": null,
+  "standIn": "stand-in/index.html",
   "shelf": "purpose",
   "builtWith": "mcp"
 }

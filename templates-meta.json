@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-17T10:54:26.225Z",
+  "generatedAt": "2026-12-17T18:58:31.408Z",
   "templates": [
     {
       "slug": "ai-chat-companion",
@@ -528,7 +528,7 @@
         "Show a small count of hidden promoted posts in the popup."
       ],
       "selectors": "templates/declutter-reddit/src/selectors.ts",
-      "standIn": null,
+      "standIn": "templates/declutter-reddit/stand-in/index.html",
       "shelf": "purpose",
       "builtWith": "mcp"
     },
@@ -844,7 +844,7 @@
         "Add a Mute this site link under every story that adds its domain to my list."
       ],
       "selectors": "templates/hn-your-way/src/selectors.ts",
-      "standIn": null,
+      "standIn": "templates/hn-your-way/stand-in/index.html",
       "shelf": "purpose",
       "builtWith": "mcp"
     },
