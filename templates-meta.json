@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-16T23:41:22.819Z",
+  "generatedAt": "2026-12-17T10:54:26.225Z",
   "templates": [
     {
       "slug": "ai-chat-companion",
@@ -115,6 +115,116 @@
       "standIn": null,
       "shelf": "purpose",
       "builtWith": "claude-app"
+    },
+    {
+      "slug": "ask-this-page",
+      "name": "ask-this-page",
+      "title": "Ask this page",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "A side panel that summarizes the page you are on or answers your questions about it, using your own Anthropic API key.",
+      "uiContext": [
+        "sidebar",
+        "action",
+        "options",
+        "background"
+      ],
+      "surfaces": [
+        "action",
+        "sidebar",
+        "options",
+        "background"
+      ],
+      "entrypoints": [
+        "sidebar/index.html",
+        "options/index.html",
+        "background.ts"
+      ],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "tsconfig.json",
+        "extension.config.js"
+      ],
+      "hasBackground": true,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [
+        "storage",
+        "activeTab",
+        "scripting",
+        "sidePanel"
+      ],
+      "host_permissions": [
+        "https://api.anthropic.com/*"
+      ],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "ai",
+        "side-panel",
+        "options",
+        "typescript"
+      ],
+      "difficulty": "beginner",
+      "timeToFirstSuccessMinutes": 3,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the extension",
+        "Open Settings from the side panel and paste your Anthropic API key",
+        "Open any article, click the toolbar button and press Summarize"
+      ],
+      "useCases": [
+        "Get a short summary of a long article without leaving the page",
+        "Ask a question about the page you are reading with your own Anthropic key",
+        "Starting point for a side panel that reads the active tab only on a button press"
+      ],
+      "docsUrl": "https://docs.extension.dev/",
+      "files": [
+        "templates/ask-this-page/extension.config.js",
+        "templates/ask-this-page/src/anthropic.ts",
+        "templates/ask-this-page/src/background.ts",
+        "templates/ask-this-page/src/images/icon-128.png",
+        "templates/ask-this-page/src/images/icon-16.png",
+        "templates/ask-this-page/src/images/icon-32.png",
+        "templates/ask-this-page/src/images/icon-48.png",
+        "templates/ask-this-page/src/manifest.json",
+        "templates/ask-this-page/src/options/index.html",
+        "templates/ask-this-page/src/options/scripts.ts",
+        "templates/ask-this-page/src/options/styles.css",
+        "templates/ask-this-page/src/page.ts",
+        "templates/ask-this-page/src/settings.ts",
+        "templates/ask-this-page/src/sidebar/index.html",
+        "templates/ask-this-page/src/sidebar/scripts.ts",
+        "templates/ask-this-page/src/sidebar/styles.css"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": null,
+      "icon": "templates/ask-this-page/src/images/icon-128.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/ask-this-page",
+      "purpose": "A side panel that summarizes the page you are on or answers your questions about it, using your own Anthropic API key.",
+      "makeItYours": [
+        "Add a Translate button that rewrites the page summary in the language I pick in Settings.",
+        "Send only the text I have selected on the page when there is a selection, and the whole page otherwise.",
+        "Keep the last ten answers per site in local storage and show them under the answer."
+      ],
+      "selectors": null,
+      "standIn": null,
+      "shelf": "purpose",
+      "builtWith": "mcp"
     },
     {
       "slug": "clean-up-youtube",
@@ -313,6 +423,114 @@
       "standIn": null,
       "shelf": "purpose",
       "builtWith": "claude-app"
+    },
+    {
+      "slug": "declutter-reddit",
+      "name": "declutter-reddit",
+      "title": "Declutter Reddit",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "Hides promoted posts, the sidebar, Recommended, Popular and chat on Reddit, each behind its own switch.",
+      "uiContext": [
+        "content",
+        "action",
+        "options"
+      ],
+      "surfaces": [
+        "content",
+        "action",
+        "options"
+      ],
+      "entrypoints": [
+        "./action/index.html",
+        "./options/index.html",
+        "content/scripts.ts"
+      ],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "tsconfig.json",
+        "extension.config.js"
+      ],
+      "hasBackground": false,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [
+        "storage"
+      ],
+      "host_permissions": [
+        "https://www.reddit.com/*"
+      ],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "reddit",
+        "content-script",
+        "options-page",
+        "popup",
+        "typescript"
+      ],
+      "difficulty": "beginner",
+      "timeToFirstSuccessMinutes": 2,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the extension",
+        "Open www.reddit.com and flip the switches in the popup",
+        "Add a subreddit where the extension stays off on the options page"
+      ],
+      "useCases": [
+        "Read Reddit without promoted posts, suggestions and the chat button",
+        "Starting point for hiding parts of a site with switches synced across devices",
+        "One stylesheet toggled by classes, so content loaded by infinite scroll is covered too"
+      ],
+      "docsUrl": "https://docs.extension.dev/",
+      "files": [
+        "templates/declutter-reddit/extension.config.js",
+        "templates/declutter-reddit/src/action/index.html",
+        "templates/declutter-reddit/src/action/scripts.ts",
+        "templates/declutter-reddit/src/action/styles.css",
+        "templates/declutter-reddit/src/content/scripts.ts",
+        "templates/declutter-reddit/src/images/icon-128.png",
+        "templates/declutter-reddit/src/images/icon-16.png",
+        "templates/declutter-reddit/src/images/icon-32.png",
+        "templates/declutter-reddit/src/images/icon-48.png",
+        "templates/declutter-reddit/src/images/icon-64.png",
+        "templates/declutter-reddit/src/images/icon.png",
+        "templates/declutter-reddit/src/manifest.json",
+        "templates/declutter-reddit/src/options/index.html",
+        "templates/declutter-reddit/src/options/scripts.ts",
+        "templates/declutter-reddit/src/options/styles.css",
+        "templates/declutter-reddit/src/selectors.ts",
+        "templates/declutter-reddit/src/settings.ts",
+        "templates/declutter-reddit/src/switch-list.ts"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": null,
+      "icon": "templates/declutter-reddit/src/images/icon.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/declutter-reddit",
+      "purpose": "Hides promoted posts, the sidebar, Recommended, Popular and chat on Reddit, each behind its own switch.",
+      "makeItYours": [
+        "Also hide the left navigation menu and the trending searches.",
+        "Hide posts from subreddits I list, everywhere on Reddit.",
+        "Show a small count of hidden promoted posts in the popup."
+      ],
+      "selectors": "templates/declutter-reddit/src/selectors.ts",
+      "standIn": null,
+      "shelf": "purpose",
+      "builtWith": "mcp"
     },
     {
       "slug": "focus-gate",
@@ -520,6 +738,117 @@
       "builtWith": "mcp"
     },
     {
+      "slug": "hn-your-way",
+      "name": "hn-your-way",
+      "title": "Hacker News, your way",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "Mutes Hacker News stories by keyword or domain, highlights the ones you watch, and lets you collapse any top level comment thread.",
+      "uiContext": [
+        "content",
+        "action",
+        "options"
+      ],
+      "surfaces": [
+        "content",
+        "action",
+        "options"
+      ],
+      "entrypoints": [
+        "./action/index.html",
+        "./options/index.html",
+        "content/scripts.ts",
+        "content/styles.css"
+      ],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "tsconfig.json",
+        "extension.config.js"
+      ],
+      "hasBackground": false,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [
+        "storage"
+      ],
+      "host_permissions": [
+        "https://news.ycombinator.com/*"
+      ],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "news",
+        "content-script",
+        "popup",
+        "options-page",
+        "typescript"
+      ],
+      "difficulty": "beginner",
+      "timeToFirstSuccessMinutes": 3,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the extension",
+        "Open the options page and add a muted keyword, a muted domain and a watched keyword",
+        "Open news.ycombinator.com and use the popup to see how many stories were hidden and show them again"
+      ],
+      "useCases": [
+        "Read the Hacker News front page without the topics and sites you are tired of",
+        "Starting point for a content script that filters and highlights a list on one site",
+        "An options page over chrome.storage.sync that updates open pages live"
+      ],
+      "docsUrl": "https://docs.extension.dev/",
+      "files": [
+        "templates/hn-your-way/extension.config.js",
+        "templates/hn-your-way/src/action/index.html",
+        "templates/hn-your-way/src/action/scripts.ts",
+        "templates/hn-your-way/src/action/styles.css",
+        "templates/hn-your-way/src/content/scripts.ts",
+        "templates/hn-your-way/src/content/styles.css",
+        "templates/hn-your-way/src/images/icon-128.png",
+        "templates/hn-your-way/src/images/icon-16.png",
+        "templates/hn-your-way/src/images/icon-32.png",
+        "templates/hn-your-way/src/images/icon-48.png",
+        "templates/hn-your-way/src/images/icon-64.png",
+        "templates/hn-your-way/src/images/icon.png",
+        "templates/hn-your-way/src/manifest.json",
+        "templates/hn-your-way/src/match.ts",
+        "templates/hn-your-way/src/messages.ts",
+        "templates/hn-your-way/src/options/index.html",
+        "templates/hn-your-way/src/options/scripts.ts",
+        "templates/hn-your-way/src/options/styles.css",
+        "templates/hn-your-way/src/selectors.ts",
+        "templates/hn-your-way/src/settings.ts"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": null,
+      "icon": "templates/hn-your-way/src/images/icon.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/hn-your-way",
+      "purpose": "Mutes Hacker News stories by keyword or domain, highlights the ones you watch, and lets you collapse any top level comment thread.",
+      "makeItYours": [
+        "Also mute stories from users I list, and show their comments collapsed.",
+        "Highlight watched stories in a different color for each keyword.",
+        "Add a Mute this site link under every story that adds its domain to my list."
+      ],
+      "selectors": "templates/hn-your-way/src/selectors.ts",
+      "standIn": null,
+      "shelf": "purpose",
+      "builtWith": "mcp"
+    },
+    {
       "slug": "pull-request-helper",
       "name": "pull-request-helper",
       "title": "Pull Request Helper",
@@ -613,6 +942,101 @@
       "standIn": null,
       "shelf": "purpose",
       "builtWith": "claude-app"
+    },
+    {
+      "slug": "tab-tidy",
+      "name": "tab-tidy",
+      "title": "Tab tidy",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "Lists the current window's tabs by site, closes duplicate and unused tabs, and groups tabs by site into tab groups.",
+      "uiContext": [
+        "action"
+      ],
+      "surfaces": [
+        "action"
+      ],
+      "entrypoints": [
+        "./action/index.html"
+      ],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "tsconfig.json",
+        "extension.config.js"
+      ],
+      "hasBackground": false,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [
+        "tabs",
+        "tabGroups"
+      ],
+      "host_permissions": [],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "tabs",
+        "tab-groups",
+        "popup",
+        "typescript"
+      ],
+      "difficulty": "beginner",
+      "timeToFirstSuccessMinutes": 2,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the extension",
+        "Open a few tabs, two of them on the same page, and click the toolbar button",
+        "Press Close duplicates, then Group by site, and watch the tab strip change"
+      ],
+      "useCases": [
+        "Clear out duplicate and forgotten tabs in one click",
+        "Starting point for a popup that reads and changes the open tabs",
+        "Sort tabs into Chrome tab groups with the tabGroups API"
+      ],
+      "docsUrl": "https://docs.extension.dev/",
+      "files": [
+        "templates/tab-tidy/extension.config.js",
+        "templates/tab-tidy/src/action/index.html",
+        "templates/tab-tidy/src/action/scripts.ts",
+        "templates/tab-tidy/src/action/styles.css",
+        "templates/tab-tidy/src/images/icon-128.png",
+        "templates/tab-tidy/src/images/icon-16.png",
+        "templates/tab-tidy/src/images/icon-32.png",
+        "templates/tab-tidy/src/images/icon-48.png",
+        "templates/tab-tidy/src/images/icon-64.png",
+        "templates/tab-tidy/src/images/icon.png",
+        "templates/tab-tidy/src/manifest.json",
+        "templates/tab-tidy/src/sites.ts",
+        "templates/tab-tidy/src/tabs.ts"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": null,
+      "icon": "templates/tab-tidy/src/images/icon.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/tab-tidy",
+      "purpose": "Lists the current window's tabs by site, closes duplicate and unused tabs, and groups tabs by site into tab groups.",
+      "makeItYours": [
+        "Add a 1 month choice to the Close tabs older than select.",
+        "Group mail.google.com and docs.google.com together under google.com.",
+        "Also list and tidy the tabs of every open window, not only the current one."
+      ],
+      "selectors": null,
+      "standIn": null,
+      "shelf": "purpose",
+      "builtWith": "mcp"
     },
     {
       "slug": "theme",

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ask this page</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <img class="logo" src="../images/icon-48.png" alt="" width="28" height="28" />
+      <h1>Ask this page</h1>
+      <button id="settings" class="link" type="button">Settings</button>
+    </header>
+    <p id="setup" class="notice" hidden>
+      No API key yet. Add your Anthropic API key in
+      <button id="open-options" class="link" type="button">Settings</button>
+      to start.
+    </p>
+    <main class="controls">
+      <button id="summarize" class="primary" type="button">Summarize</button>
+      <form id="question-form">
+        <label for="question">Ask a question about this page</label>
+        <textarea id="question" rows="3" placeholder="What does this page say about..." required></textarea>
+        <button id="ask" class="primary" type="submit">Ask</button>
+      </form>
+      <p id="status" role="status"></p>
+    </main>
+    <section id="answer-section" aria-live="polite" hidden>
+      <p id="source" class="source"></p>
+      <div id="answer" class="answer"></div>
+    </section>
+    <script src="./scripts.ts"></script>
+  </body>
+</html>

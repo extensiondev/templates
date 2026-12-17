@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json.schemastore.org/chrome-manifest.json",
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Tab tidy",
+  "description": "Lists the current window's tabs by site, closes duplicate and unused tabs, and groups tabs by site into tab groups.",
+  "firefox:browser_specific_settings": {
+    "gecko": {
+      "id": "{f86743b5-5dd5-4e0b-8ad9-590cecb1610b}",
+      "strict_min_version": "109.0"
+    }
+  },
+  "icons": {
+    "16": "images/icon-16.png",
+    "32": "images/icon-32.png",
+    "48": "images/icon-48.png",
+    "64": "images/icon-64.png",
+    "128": "images/icon-128.png"
+  },
+  "action": {
+    "default_popup": "./action/index.html",
+    "default_title": "Tab tidy",
+    "default_icon": {
+      "16": "images/icon-16.png",
+      "32": "images/icon-32.png",
+      "48": "images/icon-48.png",
+      "64": "images/icon-64.png",
+      "128": "images/icon-128.png"
+    }
+  },
+  "chromium:permissions": ["tabs", "tabGroups"],
+  "firefox:permissions": ["tabs"]
+}

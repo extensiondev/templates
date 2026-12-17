@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Declutter Reddit settings</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Declutter Reddit</h1>
+      <p class="lede">
+        Each switch applies to open Reddit tabs at once and syncs with your
+        browser account.
+      </p>
+      <h2>What to hide</h2>
+      <ul id="switches"></ul>
+      <h2>Where to stay off</h2>
+      <form id="form">
+        <label for="subreddits">
+          Subreddits where Reddit shows as usual, one per line
+        </label>
+        <textarea
+          id="subreddits"
+          rows="6"
+          spellcheck="false"
+          placeholder="r/AskHistorians"
+        ></textarea>
+        <div class="actions">
+          <button type="submit">Save</button>
+          <span id="saved" role="status"></span>
+        </div>
+      </form>
+    </main>
+    <script src="./scripts.ts"></script>
+  </body>
+</html>
