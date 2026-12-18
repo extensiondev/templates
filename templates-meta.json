@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-17T18:58:31.408Z",
+  "generatedAt": "2026-12-18T02:13:08.683Z",
   "templates": [
     {
       "slug": "ai-chat-companion",
@@ -212,7 +212,7 @@
         "edge",
         "firefox"
       ],
-      "screenshot": null,
+      "screenshot": "templates/ask-this-page/screenshot.png",
       "icon": "templates/ask-this-page/src/images/icon-128.png",
       "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/ask-this-page",
       "purpose": "A side panel that summarizes the page you are on or answers your questions about it, using your own Anthropic API key.",
@@ -518,7 +518,7 @@
         "edge",
         "firefox"
       ],
-      "screenshot": null,
+      "screenshot": "templates/declutter-reddit/screenshot.png",
       "icon": "templates/declutter-reddit/src/images/icon.png",
       "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/declutter-reddit",
       "purpose": "Hides promoted posts, the sidebar, Recommended, Popular and chat on Reddit, each behind its own switch.",
@@ -834,7 +834,7 @@
         "edge",
         "firefox"
       ],
-      "screenshot": null,
+      "screenshot": "templates/hn-your-way/screenshot.png",
       "icon": "templates/hn-your-way/src/images/icon.png",
       "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/hn-your-way",
       "purpose": "Mutes Hacker News stories by keyword or domain, highlights the ones you watch, and lets you collapse any top level comment thread.",
@@ -1024,7 +1024,7 @@
         "edge",
         "firefox"
       ],
-      "screenshot": null,
+      "screenshot": "templates/tab-tidy/screenshot.png",
       "icon": "templates/tab-tidy/src/images/icon.png",
       "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/tab-tidy",
       "purpose": "Lists the current window's tabs by site, closes duplicate and unused tabs, and groups tabs by site into tab groups.",
