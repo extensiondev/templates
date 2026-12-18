@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-17T13:08:08.962Z",
+  "generatedAt": "2026-12-18T02:13:11.526Z",
   "templates": [
     {
       "slug": "ai-chat-companion",
@@ -504,7 +504,7 @@
         "edge",
         "firefox"
       ],
-      "screenshot": null,
+      "screenshot": "templates/form-replay/screenshot.png",
       "icon": "templates/form-replay/src/images/icon.png",
       "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/form-replay",
       "purpose": "Records the values of a form on the current page and fills them back later on the same site, from a popup.",
@@ -606,7 +606,7 @@
         "edge",
         "firefox"
       ],
-      "screenshot": null,
+      "screenshot": "templates/gmail-quick-replies/screenshot.png",
       "icon": "templates/gmail-quick-replies/src/images/icon.png",
       "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/gmail-quick-replies",
       "purpose": "Adds a Quick replies button to Gmail's reply box that inserts your saved snippets at the cursor.",
@@ -811,7 +811,7 @@
         "edge",
         "firefox"
       ],
-      "screenshot": null,
+      "screenshot": "templates/license-check/screenshot.png",
       "icon": "templates/license-check/src/images/icon.png",
       "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/license-check",
       "purpose": "Checks a license key against your own server and unlocks a paid feature in the popup, with a demo mode that needs no account.",
@@ -912,7 +912,7 @@
         "edge",
         "firefox"
       ],
-      "screenshot": null,
+      "screenshot": "templates/linkedin-profile-notes/screenshot.png",
       "icon": "templates/linkedin-profile-notes/src/images/icon.png",
       "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/linkedin-profile-notes",
       "purpose": "Adds private notes and tags to LinkedIn profiles, kept in your browser and exportable as JSON.",
@@ -1110,7 +1110,7 @@
         "edge",
         "firefox"
       ],
-      "screenshot": null,
+      "screenshot": "templates/salesforce-record-notes/screenshot.png",
       "icon": "templates/salesforce-record-notes/src/images/icon.png",
       "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/salesforce-record-notes",
       "purpose": "Keeps a private note for each Salesforce record in a side panel, saved only in your browser.",
@@ -1290,7 +1290,7 @@
         "edge",
         "firefox"
       ],
-      "screenshot": null,
+      "screenshot": "templates/ticket-actions/screenshot.png",
       "icon": "templates/ticket-actions/src/images/icon.png",
       "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/ticket-actions",
       "purpose": "Adds an action bar to Jira and Zendesk tickets: copy a Markdown link or a short summary, or open the ticket in a new tab.",
