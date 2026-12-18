@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gmail Quick Replies snippets</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Quick replies</h1>
+      <p class="lede">
+        Snippets show in the Quick replies menu of every Gmail reply box. They
+        sync to the browsers where you are signed in.
+      </p>
+      <form id="add">
+        <label>
+          Title
+          <input id="title" type="text" maxlength="80" required />
+        </label>
+        <label>
+          Text
+          <textarea id="body" rows="5" required></textarea>
+        </label>
+        <div class="row">
+          <button type="submit">Add snippet</button>
+          <span id="status" role="status"></span>
+        </div>
+      </form>
+      <h2>Saved snippets</h2>
+      <ul id="snippets"></ul>
+      <p class="hint" id="empty" hidden>No snippets yet.</p>
+    </main>
+    <script src="./scripts.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>[DEMO-42] Checkout button does nothing on Safari</title>
+    <style>
+      body {
+        margin: 0;
+        font-family:
+          -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue',
+          Arial, sans-serif;
+        color: #172b4d;
+        background: #ffffff;
+        font-size: 14px;
+      }
+      .topbar {
+        height: 56px;
+        display: flex;
+        align-items: center;
+        padding: 0 20px;
+        border-bottom: 1px solid #dfe1e6;
+        font-weight: 600;
+      }
+      .page {
+        display: grid;
+        grid-template-columns: 1fr 320px;
+        gap: 32px;
+        max-width: 1100px;
+        margin: 24px auto;
+        padding: 0 24px;
+      }
+      nav {
+        color: #626f86;
+        margin-bottom: 12px;
+      }
+      nav a {
+        color: inherit;
+      }
+      h1 {
+        margin: 0 0 16px;
+        font-size: 24px;
+      }
+      .description {
+        line-height: 1.6;
+      }
+      aside {
+        border: 1px solid #dfe1e6;
+        border-radius: 6px;
+        padding: 16px;
+      }
+      aside button {
+        padding: 6px 12px;
+        border: 0;
+        border-radius: 4px;
+        background: #e9f2ff;
+        color: #0c66e4;
+        font: inherit;
+        font-weight: 600;
+      }
+      dl {
+        display: grid;
+        grid-template-columns: 96px 1fr;
+        gap: 12px;
+        margin: 16px 0 0;
+      }
+      dt {
+        color: #626f86;
+      }
+      dd {
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">Tracker stand-in</header>
+    <div class="page">
+      <main>
+        <nav aria-label="Breadcrumbs">
+          <span>Projects</span> / <span>Demo</span> /
+          <a
+            href="#"
+            data-testid="issue.views.issue-base.foundation.breadcrumbs.current-issue.item"
+            >DEMO-42</a
+          >
+        </nav>
+        <h1 data-testid="issue.views.issue-base.foundation.summary.heading">
+          Checkout button does nothing on Safari
+        </h1>
+        <section class="description">
+          <p>
+            On Safari 18 the checkout button on the cart page shows its pressed
+            state but the order is never sent. Chrome and Firefox work.
+          </p>
+          <p>Steps: add any item, open the cart, press Checkout.</p>
+        </section>
+      </main>
+      <aside>
+        <div
+          data-testid="issue.views.issue-base.foundation.status.status-field-wrapper"
+        >
+          <button type="button">In Progress</button>
+        </div>
+        <dl>
+          <dt>Assignee</dt>
+          <dd data-testid="issue.views.field.user.assignee">
+            <span data-testid="issue.views.field.user.assignee.name"
+              >Sam Rivera</span
+            >
+          </dd>
+          <dt>Reporter</dt>
+          <dd>Alex Chen</dd>
+          <dt>Priority</dt>
+          <dd>High</dd>
+        </dl>
+      </aside>
+    </div>
+  </body>
+</html>

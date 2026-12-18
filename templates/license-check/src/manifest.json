@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json.schemastore.org/chrome-manifest.json",
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "License Check",
+  "description": "Checks a license key against your own server and unlocks a paid feature in the popup, with a demo mode that needs no account.",
+  "firefox:browser_specific_settings": {
+    "gecko": {
+      "id": "{13563478-d2e3-43e5-b316-6607b4ee92de}",
+      "strict_min_version": "109.0"
+    }
+  },
+  "icons": {
+    "16": "images/icon-16.png",
+    "32": "images/icon-32.png",
+    "48": "images/icon-48.png",
+    "64": "images/icon-64.png",
+    "128": "images/icon-128.png"
+  },
+  "action": {
+    "default_popup": "./action/index.html",
+    "default_title": "License Check",
+    "default_icon": {
+      "16": "images/icon-16.png",
+      "32": "images/icon-32.png",
+      "48": "images/icon-48.png",
+      "64": "images/icon-64.png",
+      "128": "images/icon-128.png"
+    }
+  },
+  "options_ui": {
+    "page": "options/index.html",
+    "open_in_tab": true
+  },
+  "chromium:background": {
+    "service_worker": "background.ts"
+  },
+  "firefox:background": {
+    "scripts": ["background.ts"]
+  },
+  "permissions": ["storage", "alarms"]
+}

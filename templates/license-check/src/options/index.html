@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>License Check settings</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>License</h1>
+      <p class="lede">
+        Paste the license key you received after your purchase. It is kept in
+        this browser's extension storage.
+      </p>
+      <aside class="demo" id="demo" hidden>
+        <strong>Demo mode, not for release.</strong>
+        Keys are checked inside the extension against a fixed list, and no
+        server is called. Try <code id="demo-keys"></code>. Set
+        <code>DEMO_MODE</code> to <code>false</code> in
+        <code>src/license-config.ts</code> before you ship.
+      </aside>
+      <form id="license">
+        <label>
+          License key
+          <input
+            id="key"
+            type="text"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="XXXX-XXXX-XXXX"
+            required
+          />
+        </label>
+        <div class="row">
+          <button type="submit">Save and check</button>
+          <button id="remove" type="button" class="secondary">Remove key</button>
+        </div>
+        <p id="status" role="status"></p>
+      </form>
+      <p class="hint" id="endpoint"></p>
+    </main>
+    <script src="./scripts.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,117 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue',
+    Arial, 'Noto Sans', sans-serif;
+  margin: 0;
+  color: #e8eaed;
+  background: #0a0c10;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+main {
+  max-width: 520px;
+  margin: 48px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.lede,
+.hint {
+  color: #a3a9b4;
+}
+
+.hint {
+  font-size: 13px;
+}
+
+.demo {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border: 1px solid #6b4a12;
+  border-radius: 8px;
+  color: #f5d48a;
+  background: #2a1f0a;
+  font-size: 14px;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 600;
+}
+
+input {
+  padding: 8px 10px;
+  border: 1px solid #2c323d;
+  border-radius: 8px;
+  color: inherit;
+  background: #11141a;
+  font: inherit;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-weight: 400;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+button {
+  padding: 8px 18px;
+  border: 0;
+  border-radius: 8px;
+  color: #ffffff;
+  background: #0e9f6e;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button.secondary {
+  color: #e8eaed;
+  background: #262b35;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #8ab4f8;
+  outline-offset: 2px;
+}
+
+#status {
+  margin: 0;
+  min-height: 1.45em;
+}
+
+#status[data-state='licensed'] {
+  color: #5ee0a0;
+}
+
+#status[data-state='unlicensed'] {
+  color: #ffb27a;
+}

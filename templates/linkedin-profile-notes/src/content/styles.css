@@ -1,0 +1,109 @@
+#linkedin-profile-notes {
+  box-sizing: border-box;
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2147483646;
+  width: 300px;
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue',
+    Arial, 'Noto Sans', sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #e8eaed;
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(3, 7, 18, 0.35);
+  overflow: hidden;
+}
+
+#linkedin-profile-notes .head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-bottom: 1px solid #1f2937;
+}
+
+#linkedin-profile-notes.collapsed .head {
+  border-bottom: 0;
+}
+
+#linkedin-profile-notes.collapsed .body {
+  display: none;
+}
+
+#linkedin-profile-notes .title {
+  flex: 1;
+  font-weight: 600;
+}
+
+#linkedin-profile-notes button {
+  padding: 2px 10px;
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 1px solid #374151;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#linkedin-profile-notes .body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+}
+
+#linkedin-profile-notes textarea,
+#linkedin-profile-notes input {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  padding: 8px 10px;
+  font: inherit;
+  color: inherit;
+  background: #0b0f17;
+  border: 1px solid #374151;
+  border-radius: 8px;
+}
+
+#linkedin-profile-notes textarea {
+  resize: vertical;
+}
+
+#linkedin-profile-notes .chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#linkedin-profile-notes .chips:empty {
+  display: none;
+}
+
+#linkedin-profile-notes .chips li {
+  padding: 2px 8px;
+  border-radius: 999px;
+  color: #c7d2fe;
+  background: #312e81;
+}
+
+#linkedin-profile-notes .status {
+  margin: 0;
+  color: #9ca3af;
+  font-size: 12px;
+}
+
+#linkedin-profile-notes .status:empty {
+  display: none;
+}
+
+#linkedin-profile-notes :focus-visible {
+  outline: 2px solid #a5b4fc;
+  outline-offset: 2px;
+}

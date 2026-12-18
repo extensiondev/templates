@@ -1,0 +1,27 @@
+{
+  "title": "Gmail Quick Replies",
+  "tags": ["gmail", "content-script", "options", "typescript"],
+  "difficulty": "beginner",
+  "timeToFirstSuccessMinutes": 2,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Open a Gmail conversation, click Reply and press the Quick replies button next to Send",
+    "Add your own snippets on the options page, or change the starters in src/snippets.ts"
+  ],
+  "useCases": [
+    "Answer the same kinds of email faster with saved text",
+    "Starting point for a button added to a busy web app's toolbar",
+    "A content script that inserts text at the cursor of a rich text editor"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "Adds a Quick replies button to Gmail's reply box that inserts your saved snippets at the cursor.",
+  "makeItYours": [
+    "Fill {name} in a snippet with the first name of the person I am replying to.",
+    "Add a keyboard shortcut that opens the Quick replies menu while I type a reply.",
+    "Group my snippets into folders such as Sales, Support and Personal in the menu."
+  ],
+  "selectors": "src/selectors.ts",
+  "standIn": "stand-in/index.html",
+  "shelf": "purpose",
+  "builtWith": "mcp"
+}

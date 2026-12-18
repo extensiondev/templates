@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Inbox</title>
+    <style>
+      body {
+        margin: 0;
+        font: 14px/1.5 Roboto, Arial, sans-serif;
+        color: #1f1f1f;
+        background: #f6f8fc;
+      }
+      .stand-in-note {
+        margin: 0;
+        padding: 8px 16px;
+        color: #5e5e5e;
+        background: #e9eef6;
+        font-size: 12px;
+      }
+      .thread {
+        max-width: 760px;
+        margin: 24px auto;
+        padding: 24px;
+        border-radius: 16px;
+        background: #ffffff;
+      }
+      .thread h1 {
+        margin: 0 0 16px;
+        font-size: 22px;
+        font-weight: 400;
+      }
+      .message {
+        padding-bottom: 16px;
+        border-bottom: 1px solid #e3e3e3;
+      }
+      .sender {
+        font-weight: 600;
+      }
+      .ip {
+        margin-top: 16px;
+        border-radius: 8px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+      }
+      .Am.Al.editable {
+        min-height: 120px;
+        padding: 12px 16px;
+        outline: none;
+      }
+      table.IZ {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      tr.btC td {
+        padding: 8px 4px 12px;
+      }
+      tr.btC td:first-child {
+        padding-left: 16px;
+      }
+      .T-I.aoO {
+        display: inline-block;
+        padding: 0 24px;
+        line-height: 36px;
+        border-radius: 18px;
+        color: #ffffff;
+        background: #0b57d0;
+        font-weight: 500;
+        cursor: pointer;
+      }
+      td.wG {
+        width: 100%;
+        color: #5e5e5e;
+      }
+    </style>
+  </head>
+  <body>
+    <p class="stand-in-note">
+      Stand-in page: a copy of the parts of a webmail reply box that
+      src/selectors.ts matches. It is not a real mail service and sends nothing.
+    </p>
+    <div class="thread">
+      <h1>Project kickoff next week</h1>
+      <div class="message">
+        <p class="sender">Sam Rivera</p>
+        <p>
+          Hi, could you send me a few times that work for a 30 minute kickoff
+          call next week?
+        </p>
+      </div>
+      <div class="ip" role="region" aria-label="Reply">
+        <div
+          class="Am Al editable"
+          contenteditable="true"
+          role="textbox"
+          aria-label="Message Body"
+          aria-multiline="true"
+          g_editable="true"
+        ></div>
+        <table class="IZ" role="presentation">
+          <tbody>
+            <tr class="btC">
+              <td class="gU Up">
+                <div class="T-I J-J5-Ji aoO" role="button" tabindex="0">
+                  Send
+                </div>
+              </td>
+              <td class="wG">Formatting options</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </body>
+</html>

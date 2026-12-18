@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>License Check</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <img
+        class="logo"
+        src="../images/icon.png"
+        alt=""
+        width="40"
+        height="40"
+      />
+      <div>
+        <h1>License Check</h1>
+        <p class="lede" id="detail">Checking your license.</p>
+      </div>
+      <span class="badge" id="badge" data-state="checking">Checking</span>
+    </header>
+    <section class="feature" id="feature" aria-labelledby="feature-title">
+      <h2 id="feature-title">Strong password</h2>
+      <p class="hint">
+        The sample paid feature. Generates a 20 character password and copies
+        it.
+      </p>
+      <output id="password" class="password"></output>
+      <button id="generate" type="button" disabled>Generate and copy</button>
+    </section>
+    <button id="manage" type="button" class="link">Enter a license key</button>
+    <script src="./scripts.ts"></script>
+  </body>
+</html>

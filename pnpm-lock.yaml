@@ -31,7 +31,7 @@ importers:
         version: 0.0.287
       extension:
         specifier: 4.4.5
-        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0(postcss@8.5.23))
+        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0)
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -84,6 +84,30 @@ importers:
         specifier: 7.0.2
         version: 7.0.2
 
+  templates/form-replay:
+    devDependencies:
+      '@types/chrome':
+        specifier: 0.0.287
+        version: 0.0.287
+      extension:
+        specifier: 4.4.5
+        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0)
+      typescript:
+        specifier: 7.0.2
+        version: 7.0.2
+
+  templates/gmail-quick-replies:
+    devDependencies:
+      '@types/chrome':
+        specifier: 0.0.287
+        version: 0.0.287
+      extension:
+        specifier: 4.4.5
+        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0(postcss@8.5.23))
+      typescript:
+        specifier: 7.0.2
+        version: 7.0.2
+
   templates/hide-private-data:
     devDependencies:
       '@types/chrome':
@@ -108,7 +132,43 @@ importers:
         specifier: 7.0.2
         version: 7.0.2
 
+  templates/license-check:
+    devDependencies:
+      '@types/chrome':
+        specifier: 0.0.287
+        version: 0.0.287
+      extension:
+        specifier: 4.4.5
+        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0)
+      typescript:
+        specifier: 7.0.2
+        version: 7.0.2
+
+  templates/linkedin-profile-notes:
+    devDependencies:
+      '@types/chrome':
+        specifier: 0.0.287
+        version: 0.0.287
+      extension:
+        specifier: 4.4.5
+        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0)
+      typescript:
+        specifier: 7.0.2
+        version: 7.0.2
+
   templates/pull-request-helper:
+    devDependencies:
+      '@types/chrome':
+        specifier: 0.0.287
+        version: 0.0.287
+      extension:
+        specifier: 4.4.5
+        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0)
+      typescript:
+        specifier: 7.0.2
+        version: 7.0.2
+
+  templates/salesforce-record-notes:
     devDependencies:
       '@types/chrome':
         specifier: 0.0.287
@@ -137,6 +197,18 @@ importers:
       extension:
         specifier: 4.4.5
         version: 4.4.5(svelte@5.61.0)(webpack@5.113.0)
+
+  templates/ticket-actions:
+    devDependencies:
+      '@types/chrome':
+        specifier: 0.0.287
+        version: 0.0.287
+      extension:
+        specifier: 4.4.5
+        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0)
+      typescript:
+        specifier: 7.0.2
+        version: 7.0.2
 
   templates/word-saver:
     devDependencies:

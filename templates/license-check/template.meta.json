@@ -1,0 +1,27 @@
+{
+  "title": "License Check",
+  "tags": ["license", "paid", "options", "background", "popup", "typescript"],
+  "difficulty": "intermediate",
+  "timeToFirstSuccessMinutes": 3,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Open the options page and paste DEMO-PRO-2026, then open the popup to see Licensed",
+    "Set LICENSE_ENDPOINT and turn DEMO_MODE off in src/license-config.ts to use your own server"
+  ],
+  "useCases": [
+    "Sell an extension with license keys from any payment provider",
+    "Starting point for a background worker that checks a server and caches the answer",
+    "A popup feature that unlocks only for paying users"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "Checks a license key against your own server and unlocks a paid feature in the popup, with a demo mode that needs no account.",
+  "makeItYours": [
+    "Point it at my license server at https://api.mysite.com/license and turn demo mode off.",
+    "Give unlicensed users a 7 day free trial counted from the day they install.",
+    "Replace the password generator with my own paid feature and add a Buy a license link to the popup."
+  ],
+  "selectors": null,
+  "standIn": null,
+  "shelf": "purpose",
+  "builtWith": "mcp"
+}

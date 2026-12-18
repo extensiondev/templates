@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Salesforce Record Notes</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <img class="logo" src="../images/icon-48.png" alt="" width="28" height="28" />
+      <h1>Record notes</h1>
+    </header>
+    <p id="empty" class="notice">
+      Open a Salesforce record to see its note here.
+    </p>
+    <section id="record" hidden>
+      <p class="type" id="record-type"></p>
+      <h2 id="record-name"></h2>
+      <p class="id" id="record-id"></p>
+      <label for="note">Private note</label>
+      <textarea
+        id="note"
+        rows="12"
+        placeholder="Only you can see this note. It stays in this browser."
+      ></textarea>
+      <div class="row">
+        <span id="status" role="status"></span>
+        <button id="clear" type="button" class="secondary">Delete note</button>
+      </div>
+    </section>
+    <footer id="count" class="count"></footer>
+    <script src="./scripts.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "title": "Ticket Actions",
+  "tags": ["jira", "zendesk", "content-script", "options", "typescript"],
+  "difficulty": "beginner",
+  "timeToFirstSuccessMinutes": 3,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Open a Jira issue or a Zendesk ticket and use the action bar in the bottom right corner",
+    "Edit the lists in src/selectors.ts when a field reads empty on your site"
+  ],
+  "useCases": [
+    "Paste a ticket into chat, docs or a commit message as a Markdown link",
+    "Starting point for a content script that adds buttons to a web app you use at work",
+    "An options page with one switch per site"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "Adds an action bar to Jira and Zendesk tickets: copy a Markdown link or a short summary, or open the ticket in a new tab.",
+  "makeItYours": [
+    "Add the priority and the reporter to the copied summary.",
+    "Add a button that copies just the ticket key, and a keyboard shortcut for Copy link.",
+    "Add GitHub issue pages as a third site with its own switch."
+  ],
+  "selectors": "src/selectors.ts",
+  "standIn": "stand-in/jira.html",
+  "shelf": "purpose",
+  "builtWith": "mcp"
+}

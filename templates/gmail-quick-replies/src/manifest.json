@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json.schemastore.org/chrome-manifest.json",
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Gmail Quick Replies",
+  "description": "Adds a Quick replies button to Gmail's reply box that inserts your saved snippets at the cursor.",
+  "firefox:browser_specific_settings": {
+    "gecko": {
+      "id": "{99e648b8-bdeb-4454-ae06-599fb9311eb5}",
+      "strict_min_version": "109.0"
+    }
+  },
+  "icons": {
+    "16": "images/icon-16.png",
+    "32": "images/icon-32.png",
+    "48": "images/icon-48.png",
+    "64": "images/icon-64.png",
+    "128": "images/icon-128.png"
+  },
+  "options_ui": {
+    "page": "options/index.html",
+    "open_in_tab": true
+  },
+  "chromium:background": {
+    "service_worker": "background.ts"
+  },
+  "firefox:background": {
+    "scripts": ["background.ts"]
+  },
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://mail.google.com/*"],
+      "js": ["content/scripts.ts"],
+      "run_at": "document_idle"
+    }
+  ]
+}

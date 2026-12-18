@@ -1,0 +1,58 @@
+#ticket-actions {
+  box-sizing: border-box;
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2147483646;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue',
+    Arial, 'Noto Sans', sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #e8eaed;
+  background: #0f172a;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+  box-shadow: 0 10px 28px rgba(2, 6, 23, 0.35);
+}
+
+#ticket-actions .key {
+  padding: 0 6px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: #93c5fd;
+}
+
+#ticket-actions button {
+  padding: 4px 10px;
+  font: inherit;
+  color: inherit;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+#ticket-actions button:hover {
+  background: #2563eb;
+  border-color: #2563eb;
+}
+
+#ticket-actions button:focus-visible {
+  outline: 2px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+#ticket-actions .notice {
+  min-width: 0;
+  padding: 0 4px;
+  color: #a3a9b4;
+}
+
+#ticket-actions .notice:empty {
+  display: none;
+}
