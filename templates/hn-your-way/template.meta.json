@@ -1,0 +1,27 @@
+{
+  "title": "Hacker News, your way",
+  "tags": ["news", "content-script", "popup", "options-page", "typescript"],
+  "difficulty": "beginner",
+  "timeToFirstSuccessMinutes": 3,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Open the options page and add a muted keyword, a muted domain and a watched keyword",
+    "Open news.ycombinator.com and use the popup to see how many stories were hidden and show them again"
+  ],
+  "useCases": [
+    "Read the Hacker News front page without the topics and sites you are tired of",
+    "Starting point for a content script that filters and highlights a list on one site",
+    "An options page over chrome.storage.sync that updates open pages live"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "Mutes Hacker News stories by keyword or domain, highlights the ones you watch, and lets you collapse any top level comment thread.",
+  "makeItYours": [
+    "Also mute stories from users I list, and show their comments collapsed.",
+    "Highlight watched stories in a different color for each keyword.",
+    "Add a Mute this site link under every story that adds its domain to my list."
+  ],
+  "selectors": "src/selectors.ts",
+  "standIn": "stand-in/index.html",
+  "shelf": "purpose",
+  "builtWith": "mcp"
+}

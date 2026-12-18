@@ -1,0 +1,33 @@
+{
+  "title": "Declutter Reddit",
+  "tags": [
+    "reddit",
+    "content-script",
+    "options-page",
+    "popup",
+    "typescript"
+  ],
+  "difficulty": "beginner",
+  "timeToFirstSuccessMinutes": 2,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Open www.reddit.com and flip the switches in the popup",
+    "Add a subreddit where the extension stays off on the options page"
+  ],
+  "useCases": [
+    "Read Reddit without promoted posts, suggestions and the chat button",
+    "Starting point for hiding parts of a site with switches synced across devices",
+    "One stylesheet toggled by classes, so content loaded by infinite scroll is covered too"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "Hides promoted posts, the sidebar, Recommended, Popular and chat on Reddit, each behind its own switch.",
+  "makeItYours": [
+    "Also hide the left navigation menu and the trending searches.",
+    "Hide posts from subreddits I list, everywhere on Reddit.",
+    "Show a small count of hidden promoted posts in the popup."
+  ],
+  "selectors": "src/selectors.ts",
+  "standIn": "stand-in/index.html",
+  "shelf": "purpose",
+  "builtWith": "mcp"
+}

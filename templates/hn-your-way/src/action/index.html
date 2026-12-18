@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hacker News, your way</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <img
+        class="logo"
+        src="../images/icon.png"
+        alt=""
+        width="40"
+        height="40"
+      />
+      <div>
+        <h1>Hacker News, your way</h1>
+        <p class="lede">Your filters for news.ycombinator.com.</p>
+      </div>
+    </header>
+    <section class="count">
+      <p class="number" id="hidden">0</p>
+      <p class="hint" id="status" role="status">Checking this page.</p>
+    </section>
+    <button type="button" id="reveal" class="primary" disabled>
+      Show them again
+    </button>
+    <p class="section">Your lists</p>
+    <ul id="lists"></ul>
+    <button type="button" id="options" class="secondary">Edit lists</button>
+    <script src="./scripts.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tab tidy</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <img
+        class="logo"
+        src="../images/icon.png"
+        alt=""
+        width="40"
+        height="40"
+      />
+      <div>
+        <h1>Tab tidy</h1>
+        <p class="lede" id="count">Reading this window's tabs.</p>
+      </div>
+    </header>
+    <div class="actions">
+      <button type="button" id="duplicates" disabled>Close duplicates</button>
+      <button type="button" id="group" disabled>Group by site</button>
+    </div>
+    <div class="age">
+      <label for="age">Close tabs older than</label>
+      <select id="age"></select>
+      <button type="button" id="stale" disabled>Close</button>
+    </div>
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+    <p class="section">Open tabs by site</p>
+    <ul id="sites"></ul>
+    <script src="./scripts.ts"></script>
+  </body>
+</html>

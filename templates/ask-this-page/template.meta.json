@@ -1,0 +1,27 @@
+{
+  "title": "Ask this page",
+  "tags": ["ai", "side-panel", "options", "typescript"],
+  "difficulty": "beginner",
+  "timeToFirstSuccessMinutes": 3,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Open Settings from the side panel and paste your Anthropic API key",
+    "Open any article, click the toolbar button and press Summarize"
+  ],
+  "useCases": [
+    "Get a short summary of a long article without leaving the page",
+    "Ask a question about the page you are reading with your own Anthropic key",
+    "Starting point for a side panel that reads the active tab only on a button press"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "A side panel that summarizes the page you are on or answers your questions about it, using your own Anthropic API key.",
+  "makeItYours": [
+    "Add a Translate button that rewrites the page summary in the language I pick in Settings.",
+    "Send only the text I have selected on the page when there is a selection, and the whole page otherwise.",
+    "Keep the last ten answers per site in local storage and show them under the answer."
+  ],
+  "selectors": null,
+  "standIn": null,
+  "shelf": "purpose",
+  "builtWith": "mcp"
+}

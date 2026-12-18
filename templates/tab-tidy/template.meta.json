@@ -1,0 +1,27 @@
+{
+  "title": "Tab tidy",
+  "tags": ["tabs", "tab-groups", "popup", "typescript"],
+  "difficulty": "beginner",
+  "timeToFirstSuccessMinutes": 2,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Open a few tabs, two of them on the same page, and click the toolbar button",
+    "Press Close duplicates, then Group by site, and watch the tab strip change"
+  ],
+  "useCases": [
+    "Clear out duplicate and forgotten tabs in one click",
+    "Starting point for a popup that reads and changes the open tabs",
+    "Sort tabs into Chrome tab groups with the tabGroups API"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "Lists the current window's tabs by site, closes duplicate and unused tabs, and groups tabs by site into tab groups.",
+  "makeItYours": [
+    "Add a 1 month choice to the Close tabs older than select.",
+    "Group mail.google.com and docs.google.com together under google.com.",
+    "Also list and tidy the tabs of every open window, not only the current one."
+  ],
+  "selectors": null,
+  "standIn": null,
+  "shelf": "purpose",
+  "builtWith": "mcp"
+}

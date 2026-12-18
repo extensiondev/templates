@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>c/homebrewing | Community board</title>
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; background: #f2f4f5; color: #1a1a1b; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 14px; }
+      shreddit-post, shreddit-ad-post, shreddit-comments-page-ad, shreddit-sidebar-ad, shreddit-dynamic-ad-link, shreddit-gallery-carousel, community-recommendation, faceplate-tracker, reddit-chat-entry-point { display: block; }
+      header.top { position: sticky; top: 0; z-index: 2; height: 56px; display: flex; align-items: center; gap: 16px; padding: 0 20px; background: #ffffff; border-bottom: 1px solid #dfe1e3; }
+      .brand { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 18px; }
+      .brand i { width: 30px; height: 30px; border-radius: 50%; background: #3d8a7a; display: inline-block; }
+      .search { flex: 1; max-width: 560px; margin: 0 auto; height: 40px; border-radius: 20px; background: #eef1f3; display: flex; align-items: center; padding: 0 16px; color: #6a6d70; }
+      .header-actions { display: flex; gap: 10px; align-items: center; }
+      .icon-btn { display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 12px; border-radius: 18px; background: #eef1f3; font-weight: 600; font-size: 13px; }
+      reddit-chat-entry-point .icon-btn { background: #e3f1ee; color: #22604f; }
+      .badge { background: #d9462b; color: #ffffff; border-radius: 9px; padding: 0 6px; font-size: 11px; }
+      .avatar { width: 32px; height: 32px; border-radius: 50%; background: #c9b27a; }
+      .shell { display: grid; grid-template-columns: 240px minmax(0, 1fr); }
+      nav.left { padding: 16px 12px; border-right: 1px solid #dfe1e3; min-height: calc(100vh - 56px); background: #ffffff; }
+      nav.left ul { list-style: none; margin: 0 0 16px; padding: 0; }
+      nav.left li { padding: 9px 12px; border-radius: 8px; }
+      nav.left li.on { background: #eef1f3; font-weight: 600; }
+      nav.left h4 { margin: 12px 12px 6px; color: #6a6d70; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; }
+      .main-container { display: grid; grid-template-columns: minmax(0, 740px) 316px; gap: 24px; max-width: 1100px; margin: 0 auto; padding: 20px 24px; }
+      main.main { min-width: 0; }
+      .sub-head { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+      .sub-head .icon { width: 56px; height: 56px; border-radius: 50%; background: #e8a33d; border: 3px solid #ffffff; }
+      .sub-head h1 { margin: 0; font-size: 24px; }
+      .sort { display: flex; gap: 8px; margin-bottom: 12px; color: #6a6d70; font-weight: 600; font-size: 13px; }
+      .post { background: #ffffff; border: 1px solid #dfe1e3; border-radius: 12px; padding: 12px 16px; margin-bottom: 10px; }
+      .wrap { margin: 0; }
+      .post-meta { display: flex; align-items: center; gap: 6px; color: #6a6d70; font-size: 12px; }
+      .post-meta b { color: #1a1a1b; }
+      .dot { width: 20px; height: 20px; border-radius: 50%; background: #6aa9c9; display: inline-block; }
+      .ad-dot { background: #8a5cc9; }
+      .promoted { color: #8a5cc9; font-weight: 600; }
+      .post h3 { margin: 8px 0 6px; font-size: 18px; }
+      .post p { margin: 0 0 10px; color: #333333; line-height: 1.45; }
+      .why { display: inline-block; margin-top: 8px; padding: 2px 8px; border-radius: 10px; background: #fff3d6; color: #8a6200; font-size: 12px; font-weight: 600; }
+      .ad { border-color: #d9c8f0; }
+      .ad-art { height: 150px; border-radius: 10px; margin-bottom: 10px; display: flex; align-items: center; justify-content: center; font-size: 26px; font-weight: 800; color: #ffffff; background: linear-gradient(135deg, #8a5cc9, #d46fa8); }
+      .post-actions { display: flex; gap: 8px; }
+      .pill { padding: 6px 12px; border-radius: 16px; background: #eef1f3; font-size: 12px; font-weight: 600; }
+      .cta { padding: 6px 16px; border-radius: 16px; background: #8a5cc9; color: #ffffff; font-size: 12px; font-weight: 700; }
+      hr.sep { border: 0; border-top: 1px solid #dfe1e3; margin: 6px 0 10px; }
+      shreddit-gallery-carousel { background: #ffffff; border: 1px solid #dfe1e3; border-radius: 12px; padding: 12px 16px; margin-bottom: 10px; }
+      shreddit-gallery-carousel h4, community-recommendation h4, aside h4 { margin: 0 0 10px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: #6a6d70; }
+      .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+      .tile { height: 92px; border-radius: 8px; padding: 8px; color: #ffffff; font-weight: 700; font-size: 12px; display: flex; align-items: flex-end; }
+      .comments { background: #ffffff; border: 1px solid #dfe1e3; border-radius: 12px; padding: 12px 16px; }
+      .comment { border-left: 2px solid #dfe1e3; padding: 4px 0 4px 12px; margin: 8px 0; }
+      .comment b { font-size: 12px; }
+      .comment p { margin: 4px 0 0; }
+      shreddit-comments-page-ad { margin: 10px 0; padding: 10px 12px; border-radius: 10px; background: #f6f0fd; border: 1px solid #d9c8f0; }
+      aside { background: #ffffff; border: 1px solid #dfe1e3; border-radius: 12px; padding: 14px 16px; margin-bottom: 14px; }
+      aside ol, aside ul { list-style: none; margin: 0; padding: 0; }
+      aside li { display: flex; align-items: center; gap: 10px; padding: 7px 0; }
+      aside li small { display: block; color: #6a6d70; font-size: 12px; }
+      .join { margin-left: auto; padding: 4px 12px; border-radius: 14px; background: #1a5f50; color: #ffffff; font-size: 12px; font-weight: 700; }
+      .about h2 { margin: 0 0 6px; font-size: 16px; }
+      .about p { margin: 0 0 10px; line-height: 1.45; color: #333333; }
+      .stats { display: flex; gap: 24px; }
+      .stats b { display: block; font-size: 16px; }
+      shreddit-sidebar-ad { border-radius: 12px; padding: 14px 16px; margin-bottom: 14px; color: #ffffff; background: linear-gradient(135deg, #2f6fb0, #49a1c9); }
+      shreddit-sidebar-ad small { opacity: 0.8; }
+      shreddit-dynamic-ad-link { margin-top: 8px; font-weight: 700; text-decoration: underline; }
+      a { color: inherit; text-decoration: none; }
+    </style>
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand"><i></i>Community board</div>
+      <div class="search">Search c/homebrewing</div>
+      <div class="header-actions">
+        <span id="header-action-item-chat-button"><reddit-chat-entry-point><span class="icon-btn">&#9993; Chat <span class="badge">3</span></span></reddit-chat-entry-point></span>
+        <span class="icon-btn">+ Create</span>
+        <span class="avatar"></span>
+      </div>
+    </header>
+    <div class="shell">
+      <nav class="left">
+        <ul>
+          <li class="on"><a href="#home">Home</a></li>
+          <faceplate-tracker noun="popular"><li><a href="#popular">Popular</a></li></faceplate-tracker>
+          <li><a href="#explore">Explore</a></li>
+          <li><a href="#all">All</a></li>
+        </ul>
+        <h4>Your communities</h4>
+        <ul>
+          <li>c/homebrewing</li>
+          <li>c/bikecommuting</li>
+          <li>c/localhistory</li>
+        </ul>
+      </nav>
+      <div class="main-container">
+        <main class="main" id="main-content">
+          <div class="sub-head"><span class="icon"></span><div><h1>c/homebrewing</h1><small>Brewing at home, one batch at a time</small></div></div>
+          <div class="sort"><span>Best</span><span>Hot</span><span>New</span><span>Top</span></div>
+          <shreddit-post class="post">
+            <div class="post-meta"><span class="dot"></span><b>c/homebrewing</b> · 4h ago · u/kettle_jo</div>
+            <h3>First batch of cider came out cloudy. Is that a problem?</h3>
+            <p>Pressed from a mix of three apple varieties, fermented two weeks at room temperature. Smells great, looks like fog.</p>
+            <div class="post-actions"><span class="pill">&#9650; 1.2k &#9660;</span><span class="pill">184 comments</span><span class="pill">Share</span></div>
+          </shreddit-post>
+          <article class="wrap"><shreddit-ad-post class="post ad">
+            <div class="post-meta"><span class="dot ad-dot"></span><b>Brightloom Planners</b> · <span class="promoted">Promoted</span></div>
+            <h3>Plan your week in four minutes flat</h3>
+            <div class="ad-art">Brightloom Planners</div>
+            <p>Try the planner that 2 million people never put down. Free for 30 days.</p>
+            <div class="post-actions"><span class="cta">Learn more</span></div>
+          </shreddit-ad-post><hr class="sep" /></article>
+          <shreddit-gallery-carousel>
+            <h4>Recommended for you</h4>
+            <div class="tiles">
+              <div class="tile" style="background:#c9774a">Sourdough at altitude</div>
+              <div class="tile" style="background:#4a8ac9">Night sky over the dunes</div>
+              <div class="tile" style="background:#5aa36b">Moss terrarium week 6</div>
+              <div class="tile" style="background:#9a5ac9">Pottery wheel fails</div>
+            </div>
+          </shreddit-gallery-carousel>
+          <shreddit-post class="post">
+            <div class="post-meta"><span class="dot"></span><b>c/bikecommuting</b> · 6h ago · u/spoke_and_rain</div>
+            <h3>Two winters of commuting on a cargo bike, what I learned</h3>
+            <p>Studded tires are non-negotiable, rain pants are overrated, and a good light matters more than anything else.</p>
+            <div class="post-actions"><span class="pill">&#9650; 3.4k &#9660;</span><span class="pill">412 comments</span><span class="pill">Share</span></div>
+          </shreddit-post>
+          <article class="wrap"><shreddit-post class="post" recommendation-source="similar-communities">
+            <div class="post-meta"><span class="dot"></span><b>c/woodworking</b> · 2h ago · u/plane_jane</div>
+            <div class="why">Because you visited c/homebrewing</div><h3>Suggested for you: a walnut side table, start to finish</h3>
+            <p>Hand-cut dovetails, oil finish, about forty hours of evenings.</p>
+            <div class="post-actions"><span class="pill">&#9650; 5.8k &#9660;</span><span class="pill">301 comments</span><span class="pill">Share</span></div>
+          </shreddit-post></article>
+          <community-recommendation class="post">
+            <h4>Communities you might like</h4>
+            <div class="post-meta"><span class="dot" style="background:#c9a24a"></span><b>c/fermentation</b> · 410k members <span class="join">Join</span></div>
+          </community-recommendation>
+          <shreddit-post class="post">
+            <div class="post-meta"><span class="dot"></span><b>c/localhistory</b> · 8h ago · u/archive_owl</div>
+            <h3>Found my town's 1920s tram map in a library drawer</h3>
+            <p>Scanned it at high resolution. The route ran right past where the bakery is today.</p>
+            <div class="post-actions"><span class="pill">&#9650; 2.1k &#9660;</span><span class="pill">96 comments</span><span class="pill">Share</span></div>
+          </shreddit-post>
+          <shreddit-post class="post" recommendation-source="interest">
+            <div class="post-meta"><span class="dot"></span><b>c/gardening</b> · 1h ago · u/tomato_tess</div>
+            <h3>Recommended: why my tomatoes split after the heat wave</h3>
+            <p>Uneven watering, mostly. A thick mulch fixed it the next season.</p>
+            <div class="post-actions"><span class="pill">&#9650; 870 &#9660;</span><span class="pill">58 comments</span><span class="pill">Share</span></div>
+          </shreddit-post>
+          <section class="comments">
+            <div class="post-meta"><b>Top comments on "First batch of cider came out cloudy"</b></div>
+            <div class="comment"><b>yeast_whisperer</b><p>Totally normal for an unfiltered cider. Give it a few weeks cold and most of it will drop out.</p></div>
+            <shreddit-comments-page-ad><div class="post-meta"><span class="dot ad-dot"></span><b>Brightloom Planners</b> · <span class="promoted">Promoted</span></div><p>Never miss a racking day again.</p></shreddit-comments-page-ad>
+            <div class="comment"><b>kettle_jo</b><p>Good to know, thanks. I will move it to the garage.</p></div>
+          </section>
+        </main>
+        <div id="right-sidebar-container" slot="right-sidebar">
+          <aside class="about">
+            <h2>c/homebrewing</h2>
+            <p>Beer, cider, mead and everything else you can ferment in a kitchen.</p>
+            <div class="stats"><span><b>1.1m</b>members</span><span><b>842</b>online</span></div>
+          </aside>
+          <shreddit-sidebar-ad>
+            <small>Promoted</small>
+            <div><b>Fieldstone Coffee</b>, roasted this morning and at your door by Friday.</div>
+            <shreddit-dynamic-ad-link>Shop the roast</shreddit-dynamic-ad-link>
+          </shreddit-sidebar-ad>
+          <aside aria-label="Recommended">
+            <h4>Recommended</h4>
+            <ul>
+              <li><span class="dot" style="background:#5aa36b"></span><span>c/gardening<small>2.3m members</small></span></li>
+              <li><span class="dot" style="background:#c9774a"></span><span>c/baking<small>1.8m members</small></span></li>
+            </ul>
+          </aside>
+          <aside>
+            <h4>Popular communities</h4>
+            <ol id="popular-communities-list">
+              <li><span class="dot" style="background:#4a8ac9"></span><span>c/askanything<small>41m members</small></span><span class="join">Join</span></li>
+              <li><span class="dot" style="background:#c94a6e"></span><span>c/dailyfacts<small>38m members</small></span><span class="join">Join</span></li>
+              <li><span class="dot" style="background:#9a5ac9"></span><span>c/movies<small>33m members</small></span><span class="join">Join</span></li>
+              <li><span class="dot" style="background:#5aa36b"></span><span>c/science<small>31m members</small></span><span class="join">Join</span></li>
+            </ol>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

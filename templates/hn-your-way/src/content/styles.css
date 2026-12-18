@@ -1,0 +1,31 @@
+.hn-your-way-hidden,
+.hn-your-way-collapsed {
+  display: none !important;
+}
+
+.hn-your-way-revealed {
+  opacity: 0.45;
+}
+
+tr.hn-your-way-watched {
+  background: #fff1c2;
+}
+
+.hn-your-way-toggle {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.hn-your-way-toggle:hover {
+  text-decoration: underline;
+}
+
+.hn-your-way-toggle:focus-visible {
+  outline: 1px dotted currentColor;
+  outline-offset: 1px;
+}
