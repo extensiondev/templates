@@ -10,16 +10,20 @@ extension.dev's own purpose templates and themes. Each template does one job wel
 | Template | Shelf | Job |
 | --- | --- | --- |
 | [ai-chat-companion](templates/ai-chat-companion) | purpose | A side panel chat about the current page, using your own API key for the AI provider you pick. |
+| [ask-this-page](templates/ask-this-page) | purpose | A side panel that summarizes the page you are on or answers your questions about it, using your own Anthropic API key. |
 | [clean-up-youtube](templates/clean-up-youtube) | purpose | Hides YouTube Shorts, the suggested videos sidebar and comments, with three switches in a popup. |
 | [clip-to-markdown](templates/clip-to-markdown) | purpose | Turns the selection or the whole article on a page into Markdown, then copies it or saves a .md file. |
+| [declutter-reddit](templates/declutter-reddit) | purpose | Hides promoted posts, the sidebar, Recommended, Popular and chat on Reddit, each behind its own switch. |
 | [focus-gate](templates/focus-gate) | purpose | Puts a short countdown gate in front of the sites you list, with a popup switch to turn focus on or off. |
 | [form-replay](templates/form-replay) | purpose | Records the values of a form on the current page and fills them back later on the same site, from a popup. |
 | [gmail-quick-replies](templates/gmail-quick-replies) | purpose | Adds a Quick replies button to Gmail's reply box that inserts your saved snippets at the cursor. |
 | [hide-private-data](templates/hide-private-data) | purpose | Hides emails, phone numbers and card numbers on every page behind one switch in a popup. |
+| [hn-your-way](templates/hn-your-way) | purpose | Mutes Hacker News stories by keyword or domain, highlights the ones you watch, and lets you collapse any top level comment thread. |
 | [license-check](templates/license-check) | purpose | Checks a license key against your own server and unlocks a paid feature in the popup, with a demo mode that needs no account. |
 | [linkedin-profile-notes](templates/linkedin-profile-notes) | purpose | Adds private notes and tags to LinkedIn profiles, kept in your browser and exportable as JSON. |
 | [pull-request-helper](templates/pull-request-helper) | purpose | Lists the changed files on a GitHub pull request and lets you mark each one as reviewed. |
 | [salesforce-record-notes](templates/salesforce-record-notes) | purpose | Keeps a private note for each Salesforce record in a side panel, saved only in your browser. |
+| [tab-tidy](templates/tab-tidy) | purpose | Lists the current window's tabs by site, closes duplicate and unused tabs, and groups tabs by site into tab groups. |
 | [ticket-actions](templates/ticket-actions) | purpose | Adds an action bar to Jira and Zendesk tickets: copy a Markdown link or a short summary, or open the ticket in a new tab. |
 | [word-saver](templates/word-saver) | purpose | Saves a word you select on any page with its sentence, and lists your words in a popup with search, CSV export and delete. |
 | [youtube-notes](templates/youtube-notes) | purpose | Shows a YouTube video's transcript in a side panel and keeps timestamped notes for each video. |
