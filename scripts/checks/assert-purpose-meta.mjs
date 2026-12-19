@@ -34,5 +34,5 @@ if (problems.length) {
 }
 
 console.log(
-  `assert-purpose-meta: ${dirs.length} templates carry purpose, makeItYours, selectors, standIn, shelf and builtWith`
+  `assert-purpose-meta: ${dirs.length} templates carry purpose, makeItYours, selectors, standIn, target, shelf and builtWith`
 )

@@ -22,6 +22,7 @@
   ],
   "selectors": "src/selectors.ts",
   "standIn": "stand-in/index.html",
+  "target": "Hacker News",
   "shelf": "purpose",
   "builtWith": "mcp"
 }

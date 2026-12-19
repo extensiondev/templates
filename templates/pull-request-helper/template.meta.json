@@ -28,6 +28,7 @@
   ],
   "selectors": "src/selectors.ts",
   "standIn": "stand-in/index.html",
+  "target": "GitHub",
   "shelf": "purpose",
   "builtWith": "claude-app"
 }

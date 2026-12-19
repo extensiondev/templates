@@ -49,7 +49,7 @@ templates-meta.d.ts     its TypeScript types
 scripts/                the catalog generator, the checks and the build
 ```
 
-`templates-meta.json` uses the same version 2 schema as the Extension.js templates catalog, plus six fields read from each `template.meta.json`:
+`templates-meta.json` uses the same version 2 schema as the Extension.js templates catalog, plus seven fields read from each `template.meta.json`:
 
 | Field | Meaning |
 | --- | --- |
@@ -57,6 +57,7 @@ scripts/                the catalog generator, the checks and the build
 | `makeItYours` | Three prompts that change the template into your own extension. |
 | `selectors` | The file that holds the page selectors, or `null` (always `null` for a theme). |
 | `standIn` | The stand-in page the template runs against, or `null`. |
+| `target` | The site the template works on, such as `YouTube`, or `null` when it works on any page. |
 | `shelf` | `purpose` or `theme`. |
 | `builtWith` | The extension.dev product that made it: `mcp`, `code`, `claude-app` or `chatgpt-app`. |
 

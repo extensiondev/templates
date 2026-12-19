@@ -22,6 +22,7 @@
   ],
   "selectors": null,
   "standIn": "stand-in/index.html",
+  "target": "Salesforce",
   "shelf": "purpose",
   "builtWith": "mcp"
 }

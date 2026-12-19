@@ -28,6 +28,7 @@
   ],
   "selectors": "src/selectors.ts",
   "standIn": "stand-in/index.html",
+  "target": "Reddit",
   "shelf": "purpose",
   "builtWith": "mcp"
 }

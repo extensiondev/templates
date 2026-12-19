@@ -110,6 +110,12 @@ export function purposeMetaProblems(templateDir, meta) {
     }
   }
 
+  if (!('target' in meta)) {
+    problems.push('"target" must be present, as the site name or null')
+  } else if (meta.target !== null && !isNonEmptyString(meta.target)) {
+    problems.push(`"target" must be null or the site name (got ${JSON.stringify(meta.target)})`)
+  }
+
   if (meta.shelf === 'theme' && meta.selectors !== null) {
     problems.push('a theme has no selectors file, so "selectors" must be null')
   }

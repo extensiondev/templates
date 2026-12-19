@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-18T02:13:27.244Z",
+  "generatedAt": "2026-12-19T12:49:56.491Z",
   "templates": [
     {
       "slug": "ai-chat-companion",
@@ -113,6 +113,7 @@
       ],
       "selectors": null,
       "standIn": null,
+      "target": null,
       "shelf": "purpose",
       "builtWith": "claude-app"
     },
@@ -223,6 +224,7 @@
       ],
       "selectors": null,
       "standIn": null,
+      "target": null,
       "shelf": "purpose",
       "builtWith": "mcp"
     },
@@ -321,6 +323,7 @@
       ],
       "selectors": "templates/clean-up-youtube/src/selectors.ts",
       "standIn": "templates/clean-up-youtube/stand-in/index.html",
+      "target": "YouTube",
       "shelf": "purpose",
       "builtWith": "mcp"
     },
@@ -421,6 +424,7 @@
       ],
       "selectors": "templates/clip-to-markdown/src/selectors.ts",
       "standIn": null,
+      "target": null,
       "shelf": "purpose",
       "builtWith": "claude-app"
     },
@@ -529,6 +533,7 @@
       ],
       "selectors": "templates/declutter-reddit/src/selectors.ts",
       "standIn": "templates/declutter-reddit/stand-in/index.html",
+      "target": "Reddit",
       "shelf": "purpose",
       "builtWith": "mcp"
     },
@@ -636,6 +641,7 @@
       ],
       "selectors": null,
       "standIn": null,
+      "target": null,
       "shelf": "purpose",
       "builtWith": "claude-app"
     },
@@ -733,6 +739,7 @@
       ],
       "selectors": "templates/form-replay/src/selectors.ts",
       "standIn": "templates/form-replay/stand-in/index.html",
+      "target": null,
       "shelf": "purpose",
       "builtWith": "mcp"
     },
@@ -835,6 +842,7 @@
       ],
       "selectors": "templates/gmail-quick-replies/src/selectors.ts",
       "standIn": "templates/gmail-quick-replies/stand-in/index.html",
+      "target": "Gmail",
       "shelf": "purpose",
       "builtWith": "mcp"
     },
@@ -933,6 +941,7 @@
       ],
       "selectors": "templates/hide-private-data/src/patterns.ts",
       "standIn": null,
+      "target": null,
       "shelf": "purpose",
       "builtWith": "mcp"
     },
@@ -1044,6 +1053,7 @@
       ],
       "selectors": "templates/hn-your-way/src/selectors.ts",
       "standIn": "templates/hn-your-way/stand-in/index.html",
+      "target": "Hacker News",
       "shelf": "purpose",
       "builtWith": "mcp"
     },
@@ -1151,6 +1161,7 @@
       ],
       "selectors": null,
       "standIn": null,
+      "target": null,
       "shelf": "purpose",
       "builtWith": "mcp"
     },
@@ -1252,6 +1263,7 @@
       ],
       "selectors": "templates/linkedin-profile-notes/src/selectors.ts",
       "standIn": "templates/linkedin-profile-notes/stand-in/index.html",
+      "target": "LinkedIn",
       "shelf": "purpose",
       "builtWith": "mcp"
     },
@@ -1347,6 +1359,7 @@
       ],
       "selectors": "templates/pull-request-helper/src/selectors.ts",
       "standIn": "templates/pull-request-helper/stand-in/index.html",
+      "target": "GitHub",
       "shelf": "purpose",
       "builtWith": "claude-app"
     },
@@ -1450,6 +1463,7 @@
       ],
       "selectors": null,
       "standIn": "templates/salesforce-record-notes/stand-in/index.html",
+      "target": "Salesforce",
       "shelf": "purpose",
       "builtWith": "mcp"
     },
@@ -1545,6 +1559,7 @@
       ],
       "selectors": null,
       "standIn": null,
+      "target": null,
       "shelf": "purpose",
       "builtWith": "mcp"
     },
@@ -1623,6 +1638,7 @@
       ],
       "selectors": null,
       "standIn": null,
+      "target": null,
       "shelf": "theme",
       "builtWith": "mcp"
     },
@@ -1725,6 +1741,7 @@
       ],
       "selectors": "templates/ticket-actions/src/selectors.ts",
       "standIn": "templates/ticket-actions/stand-in/jira.html",
+      "target": "Jira and Zendesk",
       "shelf": "purpose",
       "builtWith": "mcp"
     },
@@ -1826,6 +1843,7 @@
       ],
       "selectors": null,
       "standIn": null,
+      "target": null,
       "shelf": "purpose",
       "builtWith": "claude-app"
     },
@@ -1932,6 +1950,7 @@
       ],
       "selectors": "templates/youtube-notes/src/selectors.ts",
       "standIn": "templates/youtube-notes/stand-in/index.html",
+      "target": "YouTube",
       "shelf": "purpose",
       "builtWith": "claude-app"
     }
