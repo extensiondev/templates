@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>r/homebrewing | Community board</title>
+    <title>I miss the frontend era of 2010-2017 : r/webdev</title>
     <style>
       * { box-sizing: border-box; }
       body { margin: 0; background: #f2f4f5; color: #1a1a1b; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 14px; }
@@ -66,13 +66,15 @@
       shreddit-sidebar-ad { border-radius: 12px; padding: 14px 16px; margin-bottom: 14px; color: #ffffff; background: linear-gradient(135deg, #2f6fb0, #49a1c9); }
       shreddit-sidebar-ad small { opacity: 0.8; }
       shreddit-dynamic-ad-link { margin-top: 8px; font-weight: 700; text-decoration: underline; }
+      .post-body p { margin: 0 0 10px; }
+      .comment .comment { margin-left: 8px; }
       a { color: inherit; text-decoration: none; }
     </style>
   </head>
   <body>
     <header class="top">
       <div class="brand"><i></i>Community board</div>
-      <div class="search">Search r/homebrewing</div>
+      <div class="search">Search r/webdev</div>
       <div class="header-actions">
         <span id="header-action-item-chat-button"><reddit-chat-entry-point><span class="icon-btn">&#9993; Chat <span class="badge">3</span></span></reddit-chat-entry-point></span>
         <span class="icon-btn">+ Create</span>
@@ -82,27 +84,29 @@
     <div class="shell">
       <nav class="left">
         <ul>
-          <li class="on"><a href="#home">Home</a></li>
+          <li><a href="#home">Home</a></li>
           <faceplate-tracker noun="popular"><li><a href="#popular">Popular</a></li></faceplate-tracker>
           <li><a href="#explore">Explore</a></li>
           <li><a href="#all">All</a></li>
         </ul>
         <h4>Your communities</h4>
         <ul>
-          <li>r/homebrewing</li>
-          <li>r/bikecommuting</li>
-          <li>r/localhistory</li>
+          <li class="on">r/webdev</li>
+          <li>r/javascript</li>
+          <li>r/css</li>
         </ul>
       </nav>
       <div class="main-container">
         <main class="main" id="main-content">
-          <div class="sub-head"><span class="icon"></span><div><h1>r/homebrewing</h1><small>Brewing at home, one batch at a time</small></div></div>
-          <div class="sort"><span>Best</span><span>Hot</span><span>New</span><span>Top</span></div>
+          <div class="sub-head"><span class="icon" style="background:#3d6fd9"></span><div><h1>r/webdev</h1><small>A community for web developers</small></div></div>
           <shreddit-post class="post">
-            <div class="post-meta"><span class="dot"></span><b>r/homebrewing</b> · 4h ago · u/kettle_jo</div>
-            <h3>First batch of cider came out cloudy. Is that a problem?</h3>
-            <p>Pressed from a mix of three apple varieties, fermented two weeks at room temperature. Smells great, looks like fog.</p>
-            <div class="post-actions"><span class="pill">&#9650; 1.2k &#9660;</span><span class="pill">184 comments</span><span class="pill">Share</span></div>
+            <div class="post-meta"><span class="dot"></span><b>r/webdev</b> · 9h ago · u/tablelayout_ted</div>
+            <h3>I miss the frontend era of 2010-2017</h3>
+            <div class="post-body">
+              <p>One script tag for jQuery, a stylesheet, maybe Grunt if you were fancy. You could open view source on any site and learn how it worked.</p>
+              <p>Now my side project has a lockfile longer than the app. Anyone else feel this, or is it just nostalgia?</p>
+            </div>
+            <div class="post-actions"><span class="pill">&#9650; 2.4k &#9660;</span><span class="pill">612 comments</span><span class="pill">Share</span></div>
           </shreddit-post>
           <article class="wrap"><shreddit-ad-post class="post ad">
             <div class="post-meta"><span class="dot ad-dot"></span><b>Brightloom Planners</b> · <span class="promoted">Promoted</span></div>
@@ -111,55 +115,40 @@
             <p>Try the planner that 2 million people never put down. Free for 30 days.</p>
             <div class="post-actions"><span class="cta">Learn more</span></div>
           </shreddit-ad-post><hr class="sep" /></article>
+          <section class="comments">
+            <div class="post-meta"><b>Sort by: Best</b></div>
+            <div class="comment"><b>floatclear_fan</b><p>I learned CSS by breaking other people's float layouts in the inspector. Clearfix was a rite of passage.</p>
+              <div class="comment"><b>tablelayout_ted</b><p>The clearfix hack is the most 2012 thing I have ever read. I miss it a little.</p></div>
+            </div>
+            <shreddit-comments-page-ad><div class="post-meta"><span class="dot ad-dot"></span><b>Brightloom Planners</b> · <span class="promoted">Promoted</span></div><p>Ship your side project on schedule this time.</p></shreddit-comments-page-ad>
+            <div class="comment"><b>ssr_again</b><p>Counterpoint: we shipped a lot of broken sites back then too. Server-rendered pages with a little script on top are back in fashion anyway.</p></div>
+            <div class="comment"><b>grid_gardener</b><p>Flexbox and grid alone make me glad to be here now. Vertically centering a div used to be a whole afternoon.</p></div>
+          </section>
           <shreddit-gallery-carousel>
-            <h4>Recommended for you</h4>
+            <h4>More posts you may like</h4>
             <div class="tiles">
-              <div class="tile" style="background:#c9774a">Sourdough at altitude</div>
-              <div class="tile" style="background:#4a8ac9">Night sky over the dunes</div>
-              <div class="tile" style="background:#5aa36b">Moss terrarium week 6</div>
-              <div class="tile" style="background:#9a5ac9">Pottery wheel fails</div>
+              <div class="tile" style="background:#c9774a">My first CodePen from 2013 still runs</div>
+              <div class="tile" style="background:#4a8ac9">Rebuilt my blog with zero build step</div>
+              <div class="tile" style="background:#5aa36b">What happened to Bower?</div>
+              <div class="tile" style="background:#9a5ac9">Favorite forgotten CSS hacks</div>
             </div>
           </shreddit-gallery-carousel>
-          <shreddit-post class="post">
-            <div class="post-meta"><span class="dot"></span><b>r/bikecommuting</b> · 6h ago · u/spoke_and_rain</div>
-            <h3>Two winters of commuting on a cargo bike, what I learned</h3>
-            <p>Studded tires are non-negotiable, rain pants are overrated, and a good light matters more than anything else.</p>
-            <div class="post-actions"><span class="pill">&#9650; 3.4k &#9660;</span><span class="pill">412 comments</span><span class="pill">Share</span></div>
-          </shreddit-post>
           <article class="wrap"><shreddit-post class="post" recommendation-source="similar-communities">
-            <div class="post-meta"><span class="dot"></span><b>r/woodworking</b> · 2h ago · u/plane_jane</div>
-            <div class="why">Because you visited r/homebrewing</div><h3>Suggested for you: a walnut side table, start to finish</h3>
-            <p>Hand-cut dovetails, oil finish, about forty hours of evenings.</p>
-            <div class="post-actions"><span class="pill">&#9650; 5.8k &#9660;</span><span class="pill">301 comments</span><span class="pill">Share</span></div>
+            <div class="post-meta"><span class="dot"></span><b>r/javascript</b> · 3h ago · u/promise_kept</div>
+            <div class="why">Because you visited r/webdev</div><h3>Suggested for you: a tour of the original Backbone.js source</h3>
+            <p>Two thousand lines, heavily commented, and still a good read on how models and views fit together.</p>
+            <div class="post-actions"><span class="pill">&#9650; 1.1k &#9660;</span><span class="pill">143 comments</span><span class="pill">Share</span></div>
           </shreddit-post></article>
           <community-recommendation class="post">
             <h4>Communities you might like</h4>
-            <div class="post-meta"><span class="dot" style="background:#c9a24a"></span><b>r/fermentation</b> · 410k members <span class="join">Join</span></div>
+            <div class="post-meta"><span class="dot" style="background:#c9a24a"></span><b>r/frontend</b> · 380k members <span class="join">Join</span></div>
           </community-recommendation>
-          <shreddit-post class="post">
-            <div class="post-meta"><span class="dot"></span><b>r/localhistory</b> · 8h ago · u/archive_owl</div>
-            <h3>Found my town's 1920s tram map in a library drawer</h3>
-            <p>Scanned it at high resolution. The route ran right past where the bakery is today.</p>
-            <div class="post-actions"><span class="pill">&#9650; 2.1k &#9660;</span><span class="pill">96 comments</span><span class="pill">Share</span></div>
-          </shreddit-post>
-          <shreddit-post class="post" recommendation-source="interest">
-            <div class="post-meta"><span class="dot"></span><b>r/gardening</b> · 1h ago · u/tomato_tess</div>
-            <h3>Recommended: why my tomatoes split after the heat wave</h3>
-            <p>Uneven watering, mostly. A thick mulch fixed it the next season.</p>
-            <div class="post-actions"><span class="pill">&#9650; 870 &#9660;</span><span class="pill">58 comments</span><span class="pill">Share</span></div>
-          </shreddit-post>
-          <section class="comments">
-            <div class="post-meta"><b>Top comments on "First batch of cider came out cloudy"</b></div>
-            <div class="comment"><b>yeast_whisperer</b><p>Totally normal for an unfiltered cider. Give it a few weeks cold and most of it will drop out.</p></div>
-            <shreddit-comments-page-ad><div class="post-meta"><span class="dot ad-dot"></span><b>Brightloom Planners</b> · <span class="promoted">Promoted</span></div><p>Never miss a racking day again.</p></shreddit-comments-page-ad>
-            <div class="comment"><b>kettle_jo</b><p>Good to know, thanks. I will move it to the garage.</p></div>
-          </section>
         </main>
         <div id="right-sidebar-container" slot="right-sidebar">
           <aside class="about">
-            <h2>r/homebrewing</h2>
-            <p>Beer, cider, mead and everything else you can ferment in a kitchen.</p>
-            <div class="stats"><span><b>1.1m</b>members</span><span><b>842</b>online</span></div>
+            <h2>r/webdev</h2>
+            <p>News, questions and discussion about building for the web.</p>
+            <div class="stats"><span><b>2.9m</b>members</span><span><b>1.4k</b>online</span></div>
           </aside>
           <shreddit-sidebar-ad>
             <small>Promoted</small>
@@ -169,8 +158,8 @@
           <aside aria-label="Recommended">
             <h4>Recommended</h4>
             <ul>
-              <li><span class="dot" style="background:#5aa36b"></span><span>r/gardening<small>2.3m members</small></span></li>
-              <li><span class="dot" style="background:#c9774a"></span><span>r/baking<small>1.8m members</small></span></li>
+              <li><span class="dot" style="background:#5aa36b"></span><span>r/css<small>620k members</small></span></li>
+              <li><span class="dot" style="background:#c9774a"></span><span>r/javascript<small>2.4m members</small></span></li>
             </ul>
           </aside>
           <aside>
