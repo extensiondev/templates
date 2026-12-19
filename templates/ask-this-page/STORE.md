@@ -67,7 +67,7 @@ language code and holding the same Name, Summary and Description lines. -->
   https address on this line, so leave no sample address here. -->
 - Data collected: TODO (owner). Declare what the extension collects.
   - Code facts, from the template's own source and not its npm packages:
-    Found storage.local (src/settings.ts), fetch to api.anthropic.com
+    Found storage.local (src/settings.ts, src/sidebar/scripts.ts), fetch to api.anthropic.com
     (src/anthropic.ts). Not found: XMLHttpRequest,
     WebSocket, sendBeacon, EventSource, storage.sync, storage.session.
   <!-- Every kind of data the extension collects, stores or sends, as its
@@ -78,7 +78,7 @@ language code and holding the same Name, Summary and Description lines. -->
   submitting to addons.mozilla.org, see
   https://extensionworkshop.com/documentation/develop/firefox-builtin-data-consent/
   - Code facts, from the template's own source and not its npm packages:
-    Found storage.local (src/settings.ts), fetch to api.anthropic.com
+    Found storage.local (src/settings.ts, src/sidebar/scripts.ts), fetch to api.anthropic.com
     (src/anthropic.ts). Not found: XMLHttpRequest,
     WebSocket, sendBeacon, EventSource, storage.sync, storage.session.
   <!-- Mirrors browser_specific_settings.gecko.data_collection_permissions
@@ -110,7 +110,8 @@ ask them. A reason that still starts with TODO is not sent. "Needed for
 the extension to work" fails review on every store. -->
 
 - storage: keeps the model and the API key the person pastes in
-  storage.local, on this device only.
+  storage.local, on this device only, and the last 10 answers, so they
+  survive closing the panel until the person presses "Clear".
 - activeTab: reads the current tab only when the person presses "Summarize"
   or "Ask".
 - scripting: runs the one function that reads that tab's title, address and

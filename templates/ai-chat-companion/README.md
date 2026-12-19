@@ -10,7 +10,7 @@ It is written in TypeScript on Manifest V3 and builds for Chrome, Firefox and Ed
 
 The extension reads a page only when you tick "Include this page" and send a message. Then it reads that tab's title, address and visible text (the first 12,000 characters), puts them in the prompt, and unticks the box. It never reads pages in the background and has no content script.
 
-Your API key, provider and model are saved in the browser's extension storage (`storage.local`, never synced) and the key is sent only to the provider you pick. The only network requests go to the provider endpoints listed in `host_permissions`: `api.openai.com` and `api.anthropic.com`. The chat itself is kept in memory and is gone when the panel closes.
+Your API key, provider and model are saved in the browser's extension storage (`storage.local`, never synced) and the key is sent only to the provider you pick. The only network requests go to the provider endpoints listed in `host_permissions`: `api.openai.com` and `api.anthropic.com`. The chat is kept in `storage.local` too, including the text of any page you chose to include, so it is still there when you reopen the panel; "Clear chat" removes it.
 
 ## How it works
 

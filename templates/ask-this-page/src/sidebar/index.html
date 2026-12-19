@@ -27,8 +27,11 @@
       <p id="status" role="status"></p>
     </main>
     <section id="answer-section" aria-live="polite" hidden>
-      <p id="source" class="source"></p>
-      <div id="answer" class="answer"></div>
+      <div class="answers-head">
+        <h2>Answers</h2>
+        <button id="clear" class="link" type="button">Clear</button>
+      </div>
+      <ol id="answers"></ol>
     </section>
     <script src="./scripts.ts"></script>
   </body>

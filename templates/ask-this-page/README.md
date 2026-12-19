@@ -10,7 +10,7 @@ It is written in TypeScript on Manifest V3, with no framework, and builds for Ch
 
 The extension reads a page only when you press "Summarize" or "Ask". Then it reads the active tab's title, address and visible text (the first 12,000 characters) through `activeTab` and `scripting`, and sends them with your request to the Anthropic Messages API. It has no access to your pages until you click its toolbar button, never reads pages in the background and has no content script.
 
-Your API key and model are saved in the browser's extension storage (`storage.local`, never synced) and the key is sent only to Anthropic. The only network requests go to the one origin in `host_permissions`: `api.anthropic.com`. The last answer is kept in the panel and is gone when the panel closes.
+Your API key and model are saved in the browser's extension storage (`storage.local`, never synced) and the key is sent only to Anthropic. The only network requests go to the one origin in `host_permissions`: `api.anthropic.com`. The last 10 answers are kept in `storage.local`, so they are still there when you reopen the panel; "Clear" removes them.
 
 ## How it works
 

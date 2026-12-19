@@ -123,6 +123,36 @@ textarea {
   overflow-wrap: anywhere;
 }
 
+.answers-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.answers-head h2 {
+  margin: 0;
+  font-size: 13px;
+}
+
+#answers {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#answers li + li {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #2a303b;
+}
+
+.request {
+  margin: 0 0 6px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
 :focus-visible {
   outline: 2px solid #a78bfa;
   outline-offset: 2px;

@@ -15,8 +15,49 @@ const askButton = document.querySelector<HTMLButtonElement>('#ask')!
 const status = document.querySelector<HTMLParagraphElement>('#status')!
 const setup = document.querySelector<HTMLParagraphElement>('#setup')!
 const answerSection = document.querySelector<HTMLElement>('#answer-section')!
-const source = document.querySelector<HTMLParagraphElement>('#source')!
-const answer = document.querySelector<HTMLDivElement>('#answer')!
+const answers = document.querySelector<HTMLOListElement>('#answers')!
+const clear = document.querySelector<HTMLButtonElement>('#clear')!
+
+type Answer = {source: string; request: string; text: string}
+
+const KEPT_ANSWERS = 10
+
+let kept: Answer[] = []
+
+function renderAnswers() {
+  answers.replaceChildren(
+    ...kept.map((entry) => {
+      const item = document.createElement('li')
+      const source = document.createElement('p')
+      const request = document.createElement('p')
+      const text = document.createElement('div')
+
+      source.className = 'source'
+      source.textContent = entry.source
+      request.className = 'request'
+      request.textContent = entry.request
+      text.className = 'answer'
+      text.textContent = entry.text
+      item.append(source, request, text)
+
+      return item
+    })
+  )
+  answerSection.hidden = kept.length === 0
+}
+
+async function loadAnswers() {
+  const stored = await chrome.storage.local.get('answers')
+
+  kept = Array.isArray(stored.answers) ? stored.answers : []
+  renderAnswers()
+}
+
+clear.addEventListener('click', async () => {
+  kept = []
+  renderAnswers()
+  await chrome.storage.local.remove('answers')
+})
 
 function openOptions() {
   void chrome.runtime.openOptionsPage()
@@ -34,7 +75,7 @@ function buildPrompt(page: PageText, request: string) {
   return `Page: ${page.title}\nURL: ${page.url}\n\n${page.text}\n\n${request}`
 }
 
-async function run(request: string) {
+async function run(request: string, label: string) {
   const settings = await readSettings()
 
   if (!settings.apiKey) {
@@ -57,9 +98,12 @@ async function run(request: string) {
       buildPrompt(page, request)
     )
 
-    source.textContent = page.title || page.url
-    answer.textContent = text
-    answerSection.hidden = false
+    kept = [{source: page.title || page.url, request: label, text}, ...kept].slice(
+      0,
+      KEPT_ANSWERS
+    )
+    renderAnswers()
+    await chrome.storage.local.set({answers: kept})
     status.textContent = ''
   } catch (error) {
     status.textContent = error instanceof Error ? error.message : String(error)
@@ -68,14 +112,14 @@ async function run(request: string) {
   }
 }
 
-summarize.addEventListener('click', () => void run(SUMMARIZE_PROMPT))
+summarize.addEventListener('click', () => void run(SUMMARIZE_PROMPT, 'Summary'))
 
 form.addEventListener('submit', (event) => {
   event.preventDefault()
 
   const text = question.value.trim()
 
-  if (text) void run(`Question: ${text}`)
+  if (text) void run(`Question: ${text}`, text)
 })
 
 question.addEventListener('keydown', (event) => {
@@ -91,5 +135,8 @@ async function refreshSetup() {
   setup.hidden = Boolean(settings.apiKey)
 }
 
-chrome.storage.onChanged.addListener(() => void refreshSetup())
+chrome.storage.onChanged.addListener((changes) => {
+  if ('settings' in changes) void refreshSetup()
+})
 void refreshSetup()
+void loadAnswers()
