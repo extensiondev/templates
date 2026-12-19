@@ -20,44 +20,44 @@
   "chromium:theme": {
     "colors": {
       "frame": [
-        228,
-        228,
-        231
+        30,
+        58,
+        138
       ],
       "frame_inactive": [
-        228,
-        228,
-        231
+        49,
+        72,
+        150
       ],
       "toolbar": [
-        250,
-        250,
-        250
+        239,
+        246,
+        255
       ],
       "toolbar_text": [
-        24,
-        24,
-        27
+        23,
+        37,
+        84
       ],
       "toolbar_button_icon": [
-        24,
-        24,
-        27
+        30,
+        58,
+        138
       ],
       "tab_text": [
-        24,
-        24,
-        27
+        23,
+        37,
+        84
       ],
       "tab_background_text": [
-        82,
-        82,
-        91
+        191,
+        219,
+        254
       ],
       "bookmark_text": [
-        24,
-        24,
-        27
+        23,
+        37,
+        84
       ],
       "omnibox_background": [
         255,
@@ -65,19 +65,19 @@
         255
       ],
       "omnibox_text": [
-        24,
-        24,
-        27
+        23,
+        37,
+        84
       ],
       "ntp_background": [
-        250,
-        250,
-        250
+        219,
+        234,
+        254
       ],
       "ntp_text": [
-        24,
-        24,
-        27
+        23,
+        37,
+        84
       ],
       "ntp_link": [
         37,
@@ -88,21 +88,21 @@
   },
   "firefox:theme": {
     "colors": {
-      "frame": "#e4e4e7",
-      "frame_inactive": "#e4e4e7",
-      "tab_background_text": "#52525b",
-      "tab_text": "#18181b",
-      "tab_selected": "#fafafa",
+      "frame": "#1e3a8a",
+      "frame_inactive": "#314896",
+      "tab_background_text": "#bfdbfe",
+      "tab_text": "#172554",
+      "tab_selected": "#eff6ff",
       "tab_line": "#2563eb",
-      "toolbar": "#fafafa",
-      "toolbar_text": "#18181b",
+      "toolbar": "#eff6ff",
+      "toolbar_text": "#172554",
       "toolbar_field": "#ffffff",
-      "toolbar_field_text": "#18181b",
+      "toolbar_field_text": "#172554",
       "toolbar_field_focus": "#ffffff",
-      "popup": "#fafafa",
-      "popup_text": "#18181b",
-      "ntp_background": "#fafafa",
-      "ntp_text": "#18181b"
+      "popup": "#eff6ff",
+      "popup_text": "#172554",
+      "ntp_background": "#dbeafe",
+      "ntp_text": "#172554"
     }
   }
 }

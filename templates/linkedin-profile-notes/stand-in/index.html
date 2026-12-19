@@ -18,15 +18,38 @@
         height: 52px;
         display: flex;
         align-items: center;
+        gap: 24px;
         padding: 0 24px;
         background: #ffffff;
         border-bottom: 1px solid #e0dfdc;
-        font-weight: 600;
+      }
+      .search {
+        width: 280px;
+        padding: 7px 12px;
+        border-radius: 4px;
+        background: #edf3f8;
+        color: #666666;
+      }
+      .nav {
+        display: flex;
+        gap: 28px;
+        margin-left: auto;
+        color: #666666;
+        font-size: 12px;
+      }
+      .nav b {
+        color: #1d1d1d;
+      }
+      .layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 300px;
+        gap: 24px;
+        max-width: 1128px;
+        margin: 24px auto;
+        padding: 0 24px;
       }
       main {
-        max-width: 800px;
-        margin: 24px auto;
-        padding: 0 16px;
+        min-width: 0;
       }
       section {
         margin-bottom: 12px;
@@ -69,27 +92,108 @@
         margin: 0 0 8px;
         font-size: 18px;
       }
+      .block {
+        padding: 20px 24px;
+      }
+      .item {
+        display: flex;
+        gap: 12px;
+        padding: 12px 0;
+        border-top: 1px solid #ebebeb;
+      }
+      .item:first-of-type {
+        border-top: 0;
+      }
+      .logo {
+        flex: none;
+        width: 48px;
+        height: 48px;
+        border-radius: 4px;
+        background: #dfe6ee;
+      }
+      .item h3 {
+        margin: 0;
+        font-size: 15px;
+      }
+      .item p {
+        margin: 2px 0 0;
+        color: #666666;
+      }
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .chips span {
+        padding: 4px 12px;
+        border: 1px solid #c8c8c8;
+        border-radius: 16px;
+      }
+      .person {
+        display: flex;
+        gap: 10px;
+        padding: 10px 0;
+      }
+      .person .face {
+        flex: none;
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background: #c7d2fe;
+      }
+      .person p {
+        margin: 2px 0 0;
+        color: #666666;
+        font-size: 12px;
+      }
     </style>
   </head>
   <body>
-    <header class="topbar">Profile stand-in</header>
-    <main>
-      <section>
-        <div class="cover"></div>
-        <div class="avatar"></div>
-        <div class="top">
-          <h1 class="text-heading-xlarge inline">Jamie Rivera</h1>
-          <p class="headline">Head of Platform Engineering at Example Co</p>
-          <p class="meta">Lisbon, Portugal · 500+ connections</p>
-        </div>
-      </section>
-      <section class="about">
-        <h2>About</h2>
-        <p>
-          Builds developer platforms and the teams that run them. Previously
-          led infrastructure at two startups.
-        </p>
-      </section>
-    </main>
+    <header class="topbar">
+      <div class="search">Search</div>
+      <nav class="nav"><b>Home</b><span>My Network</span><span>Jobs</span><span>Messaging</span><span>Notifications</span></nav>
+    </header>
+    <div class="layout">
+      <main>
+        <section>
+          <div class="cover"></div>
+          <div class="avatar"></div>
+          <div class="top">
+            <h1 class="text-heading-xlarge inline">Jamie Rivera</h1>
+            <p class="headline">Head of Platform Engineering at Example Co</p>
+            <p class="meta">Lisbon, Portugal · 500+ connections</p>
+          </div>
+        </section>
+        <section class="about">
+          <h2>About</h2>
+          <p>
+            Builds developer platforms and the teams that run them. Previously
+            led infrastructure at two startups.
+          </p>
+        </section>
+        <section class="block">
+          <h2>Experience</h2>
+          <div class="item"><div class="logo"></div><div><h3>Head of Platform Engineering</h3><p>Example Co · Full-time</p><p>2023 to now · Lisbon, Portugal</p></div></div>
+          <div class="item"><div class="logo"></div><div><h3>Infrastructure Lead</h3><p>Harbor Labs · Full-time</p><p>2019 to 2023 · Remote</p></div></div>
+          <div class="item"><div class="logo"></div><div><h3>Site Reliability Engineer</h3><p>Northwind Analytics · Full-time</p><p>2015 to 2019 · Porto, Portugal</p></div></div>
+        </section>
+        <section class="block">
+          <h2>Education</h2>
+          <div class="item"><div class="logo"></div><div><h3>University of Example</h3><p>MSc, Computer Engineering</p><p>2010 to 2015</p></div></div>
+        </section>
+        <section class="block">
+          <h2>Skills</h2>
+          <div class="chips"><span>Kubernetes</span><span>Platform engineering</span><span>Go</span><span>Incident response</span><span>Team leadership</span></div>
+        </section>
+      </main>
+      <aside>
+        <section class="block">
+          <h2>People also viewed</h2>
+          <div class="person"><div class="face"></div><div><b>Alex Moreau</b><p>Staff Engineer at Harbor Labs</p></div></div>
+          <div class="person"><div class="face"></div><div><b>Priya Natarajan</b><p>Engineering Manager at Example Co</p></div></div>
+          <div class="person"><div class="face"></div><div><b>Tomas Silva</b><p>Developer Advocate</p></div></div>
+        </section>
+      </aside>
+    </div>
   </body>
 </html>
