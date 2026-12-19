@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-19T12:49:56.491Z",
+  "generatedAt": "2026-12-19T18:02:45.798Z",
   "templates": [
     {
       "slug": "ai-chat-companion",
@@ -940,7 +940,7 @@
         "Blur the hidden values instead of drawing a solid bar, and start with the switch on."
       ],
       "selectors": "templates/hide-private-data/src/patterns.ts",
-      "standIn": null,
+      "standIn": "templates/hide-private-data/stand-in/index.html",
       "target": null,
       "shelf": "purpose",
       "builtWith": "mcp"

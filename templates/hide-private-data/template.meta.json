@@ -21,7 +21,7 @@
     "Blur the hidden values instead of drawing a solid bar, and start with the switch on."
   ],
   "selectors": "src/patterns.ts",
-  "standIn": null,
+  "standIn": "stand-in/index.html",
   "target": null,
   "shelf": "purpose",
   "builtWith": "mcp"
