@@ -1,0 +1,32 @@
+// The rules preview.extension.dev reads before it serves a stand-in page:
+// a stand-in loads nothing, so no script, no handler and no address but its
+// own fragments. Copied from preview, so a change there is copied here too.
+const STAND_IN_REFUSALS = [
+  [/<script\b[^>]*>?/i, "a script"],
+  [/\son[a-z]+\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]*)/i, "an event handler attribute"],
+  [/<(?:link|base|iframe|frame|object|embed|portal)\b[^>]*>?/i, "an element that loads another document"],
+  [/<meta\b[^>]*http-equiv[^>]*>?/i, "a meta http-equiv"],
+  [/\s(?:src|srcset|poster|action|formaction|background)\s*=\s*(?!["']?data:)(?:"[^"]*"|'[^']*'|[^\s>]*)/i, "an address outside the page"],
+  [/\s(?:xlink:)?href\s*=\s*(?!["']?#)(?:"[^"]*"|'[^']*'|[^\s>]*)/i, "a link to anything but a fragment"],
+  [/@import[^;]*;?/i, "a stylesheet import"],
+  [/url\(\s*(?!["']?(?:data:|#))[^)]*\)?/i, "a url() outside the page"],
+]
+
+const EXCERPT_MAX = 120
+
+export function standInRefusal(html) {
+  for (const [pattern, reason] of STAND_IN_REFUSALS) {
+    const found = pattern.exec(html)
+
+    if (!found) continue
+
+    const text = found[0].trim().replace(/\s+/g, ' ')
+    const excerpt =
+      text.length > EXCERPT_MAX ? `${text.slice(0, EXCERPT_MAX)}...` : text
+    const line = html.slice(0, found.index).split('\n').length
+
+    return `holds ${reason}: ${excerpt} on line ${line}`
+  }
+
+  return null
+}

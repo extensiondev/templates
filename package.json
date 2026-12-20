@@ -19,6 +19,7 @@
     "check:purpose-meta": "node scripts/checks/assert-purpose-meta.mjs",
     "check:no-data-declaration": "node scripts/checks/assert-no-data-declaration.mjs",
     "check:readme-sections": "node scripts/checks/assert-readme-sections.mjs",
+    "check:stand-ins": "node scripts/checks/assert-stand-ins.mjs",
     "check:templates-meta": "node scripts/catalog/generate-templates-meta.mjs --check"
   },
   "files": [

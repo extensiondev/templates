@@ -11,6 +11,7 @@ const CHECKS = [
   'scripts/checks/assert-purpose-meta.mjs',
   'scripts/checks/assert-no-data-declaration.mjs',
   'scripts/checks/assert-readme-sections.mjs',
+  'scripts/checks/assert-stand-ins.mjs',
   'scripts/catalog/generate-templates-meta.mjs'
 ]
 
