@@ -5,79 +5,348 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>[DEMO-42] Checkout button does nothing on Safari</title>
     <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
       body {
         margin: 0;
-        font-family:
-          -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue',
-          Arial, sans-serif;
-        color: #172b4d;
+        height: 100vh;
+        display: grid;
+        grid-template-rows: 52px minmax(0, 1fr);
+        overflow: hidden;
+        font:
+          14px/1.45 -apple-system,
+          BlinkMacSystemFont,
+          'Segoe UI',
+          Roboto,
+          'Helvetica Neue',
+          Arial,
+          sans-serif;
+        color: #292a2e;
         background: #ffffff;
-        font-size: 14px;
       }
-      .topbar {
-        height: 56px;
+      svg {
+        width: 16px;
+        height: 16px;
+        flex: none;
+        fill: none;
+        stroke: #505258;
+        stroke-width: 1.8;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .top {
         display: flex;
         align-items: center;
-        padding: 0 20px;
-        border-bottom: 1px solid #dfe1e6;
+        gap: 14px;
+        padding: 0 16px;
+        border-bottom: 1px solid #dddee1;
+      }
+      .space {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        width: 150px;
         font-weight: 600;
       }
-      .page {
+      .mark {
+        width: 22px;
+        height: 22px;
         display: grid;
-        grid-template-columns: 1fr 320px;
-        gap: 32px;
-        max-width: 1100px;
-        margin: 24px auto;
-        padding: 0 24px;
+        place-items: center;
+        flex: none;
+        border-radius: 5px;
+        color: #ffffff;
+        background: #3b7f5c;
+        font-size: 12px;
+        font-weight: 700;
       }
-      nav {
-        color: #626f86;
-        margin-bottom: 12px;
+      .search {
+        flex: 1;
+        max-width: 440px;
+        height: 32px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 0 10px;
+        border: 1px solid #8c8f97;
+        border-radius: 6px;
+        color: #6b6e76;
       }
-      nav a {
+      .create {
+        height: 32px;
+        display: flex;
+        align-items: center;
+        padding: 0 12px;
+        border-radius: 6px;
+        color: #ffffff;
+        background: #1868db;
+        font-weight: 500;
+      }
+      .tools {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        margin-left: auto;
+      }
+      .avatar {
+        width: 26px;
+        height: 26px;
+        display: grid;
+        place-items: center;
+        flex: none;
+        border-radius: 50%;
+        color: #ffffff;
+        background: #6e5dc6;
+        font-size: 11px;
+        font-weight: 700;
+      }
+      .avatar.b {
+        background: #227d9b;
+      }
+      .avatar.s {
+        width: 22px;
+        height: 22px;
+        font-size: 10px;
+      }
+      .shell {
+        display: grid;
+        grid-template-columns: 188px minmax(0, 1fr) 292px;
+        min-height: 0;
+      }
+      .side {
+        padding: 12px 8px;
+        border-right: 1px solid #dddee1;
+        color: #505258;
+      }
+      .side div {
+        height: 32px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 0 8px;
+        border-radius: 6px;
+      }
+      .side .sub {
+        padding-left: 24px;
+      }
+      .side .on {
+        color: #1868db;
+        background: #e9f2fe;
+        font-weight: 500;
+      }
+      .side .on svg {
+        stroke: #1868db;
+      }
+      .side small {
+        display: block;
+        padding: 12px 8px 4px;
+        font-size: 12px;
+        font-weight: 600;
+      }
+      main {
+        padding: 16px 24px;
+        overflow: hidden;
+      }
+      .crumbs {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: #505258;
+      }
+      .crumbs a {
         color: inherit;
+        text-decoration: none;
+      }
+      .kind {
+        width: 16px;
+        height: 16px;
+        display: grid;
+        place-items: center;
+        border-radius: 3px;
+        background: #e2483d;
+      }
+      .kind::after {
+        content: '';
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: #ffffff;
       }
       h1 {
-        margin: 0 0 16px;
-        font-size: 24px;
+        margin: 12px 0;
+        font-size: 23px;
+        line-height: 1.2;
       }
-      .description {
-        line-height: 1.6;
+      .quick {
+        display: flex;
+        gap: 8px;
+      }
+      .quick span {
+        height: 30px;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        padding: 0 10px;
+        border: 1px solid #dddee1;
+        border-radius: 6px;
+        font-weight: 500;
+      }
+      h2 {
+        margin: 18px 0 6px;
+        font-size: 14px;
+      }
+      p,
+      ol {
+        margin: 0 0 8px;
+      }
+      ol {
+        padding-left: 20px;
+      }
+      .filters {
+        display: flex;
+        gap: 4px;
+        margin-bottom: 12px;
+      }
+      .filters span {
+        padding: 3px 9px;
+        border: 1px solid #dddee1;
+        border-radius: 5px;
+      }
+      .filters .on {
+        border-color: #1868db;
+        color: #1868db;
+        background: #e9f2fe;
+      }
+      .comment {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 12px;
+      }
+      .comment small {
+        margin-left: 6px;
+        color: #6b6e76;
+      }
+      .comment p {
+        margin: 2px 0 0;
       }
       aside {
-        border: 1px solid #dfe1e6;
-        border-radius: 6px;
-        padding: 16px;
+        padding: 16px 20px 16px 0;
       }
-      aside button {
-        padding: 6px 12px;
+      .status {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 12px;
+      }
+      .status button {
+        height: 32px;
+        padding: 0 12px;
         border: 0;
-        border-radius: 4px;
-        background: #e9f2ff;
-        color: #0c66e4;
+        border-radius: 6px;
+        color: #1558bc;
+        background: #cfe1fd;
         font: inherit;
+        font-weight: 600;
+      }
+      .details {
+        border: 1px solid #dddee1;
+        border-radius: 8px;
+      }
+      .details header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 14px;
+        border-bottom: 1px solid #dddee1;
         font-weight: 600;
       }
       dl {
         display: grid;
-        grid-template-columns: 96px 1fr;
-        gap: 12px;
-        margin: 16px 0 0;
+        grid-template-columns: 88px minmax(0, 1fr);
+        align-items: center;
+        gap: 13px 10px;
+        margin: 0;
+        padding: 14px;
       }
       dt {
-        color: #626f86;
+        color: #505258;
+        font-weight: 500;
       }
       dd {
+        display: flex;
+        align-items: center;
+        gap: 8px;
         margin: 0;
+        min-height: 22px;
+      }
+      .tag {
+        padding: 0 6px;
+        border: 1px solid #b7b9be;
+        border-radius: 4px;
+        font-size: 12px;
+      }
+      .when {
+        margin: 12px 2px;
+        color: #6b6e76;
+        font-size: 12px;
+        line-height: 1.7;
+      }
+      @media (max-width: 860px) {
+        .shell {
+          grid-template-columns: minmax(0, 1fr) 280px;
+        }
+        .side {
+          display: none;
+        }
       }
     </style>
   </head>
   <body>
-    <header class="topbar">Tracker stand-in</header>
-    <div class="page">
+    <svg style="display: none" aria-hidden="true">
+      <symbol id="grid" viewBox="0 0 24 24"><path d="M5 5h.01M12 5h.01M19 5h.01M5 12h.01M12 12h.01M19 12h.01M5 19h.01M12 19h.01M19 19h.01" stroke-width="4" /></symbol>
+      <symbol id="search" viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="6" /><path d="m15 15 5 5" /></symbol>
+      <symbol id="bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.500 2h-15zM10 20.500h4" /></symbol>
+      <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M9.500 9.500a2.500 2.500 0 1 1 3.600 2.200c-.8.4-1.100.9-1.100 1.800M12 16.800v.1" /></symbol>
+      <symbol id="person" viewBox="0 0 24 24"><circle cx="12" cy="8.500" r="3.500" /><path d="M5 20a7 7 0 0 1 14 0" /></symbol>
+      <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" /><path d="M12 7.500V12l3 2" /></symbol>
+      <symbol id="star" viewBox="0 0 24 24"><path d="m12 4 2.500 5.200 5.500.7-4 3.900 1 5.600-5-2.700-5 2.700 1-5.600-4-3.900 5.500-.7z" /></symbol>
+      <symbol id="board" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" /><path d="M10 4v16M15 4v16" /></symbol>
+      <symbol id="rows" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" /></symbol>
+      <symbol id="chart" viewBox="0 0 24 24"><path d="M4 4v16h16M8 15l4-5 3 3 4-6" /></symbol>
+      <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" /></symbol>
+      <symbol id="clip" viewBox="0 0 24 24"><path d="m19 11-7.500 7.500a4.500 4.500 0 0 1-6.400-6.400L13 4.300a3 3 0 0 1 4.300 4.300l-7.700 7.600a1.500 1.500 0 0 1-2.100-2.100L14 7.500" /></symbol>
+      <symbol id="up" viewBox="0 0 24 24"><path d="m6 13 6-6 6 6M6 19l6-6 6 6" /></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5" /></symbol>
+    </svg>
+    <header class="top">
+      <svg><use href="#grid" /></svg>
+      <div class="space"><span class="mark">N</span>Northwind</div>
+      <div class="search"><svg><use href="#search" /></svg>Search</div>
+      <div class="create">Create</div>
+      <div class="tools">
+        <svg><use href="#bell" /></svg>
+        <svg><use href="#help" /></svg>
+        <span class="avatar b">JL</span>
+      </div>
+    </header>
+    <div class="shell">
+      <nav class="side" aria-label="Project">
+        <div><svg><use href="#person" /></svg>For you</div>
+        <div><svg><use href="#clock" /></svg>Recent</div>
+        <div><svg><use href="#star" /></svg>Starred</div>
+        <small>Projects</small>
+        <div><span class="mark">D</span>Demo Store</div>
+        <div class="sub"><svg><use href="#chart" /></svg>Summary</div>
+        <div class="sub on"><svg><use href="#board" /></svg>Board</div>
+        <div class="sub"><svg><use href="#rows" /></svg>Backlog</div>
+      </nav>
       <main>
-        <nav aria-label="Breadcrumbs">
-          <span>Projects</span> / <span>Demo</span> /
+        <nav class="crumbs" aria-label="Breadcrumbs">
+          <span>Projects</span> / <span>Demo Store</span> /
+          <span class="kind"></span>
           <a
             href="#"
             data-testid="issue.views.issue-base.foundation.breadcrumbs.current-issue.item"
@@ -87,32 +356,69 @@
         <h1 data-testid="issue.views.issue-base.foundation.summary.heading">
           Checkout button does nothing on Safari
         </h1>
-        <section class="description">
-          <p>
-            On Safari 18 the checkout button on the cart page shows its pressed
-            state but the order is never sent. Chrome and Firefox work.
-          </p>
-          <p>Steps: add any item, open the cart, press Checkout.</p>
-        </section>
+        <div class="quick">
+          <span><svg><use href="#plus" /></svg>Add</span>
+          <span><svg><use href="#clip" /></svg>Attach</span>
+        </div>
+        <h2>Description</h2>
+        <p>
+          On Safari 18 the checkout button shows its pressed state but the order
+          is never sent. Chrome and Firefox work.
+        </p>
+        <ol>
+          <li>Add any item and open the cart.</li>
+          <li>Press Checkout.</li>
+          <li>Nothing happens and no request is sent.</li>
+        </ol>
+        <h2>Activity</h2>
+        <div class="filters">
+          <span>All</span><span class="on">Comments</span><span>History</span>
+        </div>
+        <div class="comment">
+          <span class="avatar">SR</span>
+          <div>
+            <b>Sam Rivera</b><small>2 hours ago</small>
+            <p>Reproduced on 18.2. The click handler waits on an event Safari never sends.</p>
+          </div>
+        </div>
+        <div class="comment">
+          <span class="avatar b">AC</span>
+          <div>
+            <b>Alex Chen</b><small>Yesterday</small>
+            <p>Three customers wrote in about this today.</p>
+          </div>
+        </div>
       </main>
       <aside>
         <div
+          class="status"
           data-testid="issue.views.issue-base.foundation.status.status-field-wrapper"
         >
           <button type="button">In Progress</button>
         </div>
-        <dl>
-          <dt>Assignee</dt>
-          <dd data-testid="issue.views.field.user.assignee">
-            <span data-testid="issue.views.field.user.assignee.name"
-              >Sam Rivera</span
-            >
-          </dd>
-          <dt>Reporter</dt>
-          <dd>Alex Chen</dd>
-          <dt>Priority</dt>
-          <dd>High</dd>
-        </dl>
+        <section class="details">
+          <header>Details<svg><use href="#down" /></svg></header>
+          <dl>
+            <dt>Assignee</dt>
+            <dd data-testid="issue.views.field.user.assignee">
+              <span class="avatar s" aria-hidden="true">SR</span>
+              <span data-testid="issue.views.field.user.assignee.name"
+                >Sam Rivera</span
+              >
+            </dd>
+            <dt>Reporter</dt>
+            <dd><span class="avatar b s">AC</span>Alex Chen</dd>
+            <dt>Priority</dt>
+            <dd><svg style="stroke: #e2483d"><use href="#up" /></svg>High</dd>
+            <dt>Labels</dt>
+            <dd><span class="tag">checkout</span><span class="tag">safari</span></dd>
+            <dt>Sprint</dt>
+            <dd style="color: #1868db">Demo Sprint 14</dd>
+            <dt>Estimate</dt>
+            <dd>3</dd>
+          </dl>
+        </section>
+        <div class="when">Created yesterday at 4:12 PM<br />Updated 2 hours ago</div>
       </aside>
     </div>
   </body>

@@ -5,98 +5,326 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Northwind Supply | Account</title>
     <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
       body {
         margin: 0;
-        font-family:
-          -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue',
-          Arial, sans-serif;
+        min-height: 100vh;
+        font:
+          13px/1.5 -apple-system,
+          BlinkMacSystemFont,
+          'Segoe UI',
+          Roboto,
+          'Helvetica Neue',
+          Arial,
+          sans-serif;
         color: #181818;
-        background: #f3f3f3;
-        font-size: 14px;
+        background: linear-gradient(#0b5cab 0, #2f7fc9 150px, #f3f3f3 260px);
       }
-      .topbar {
+      svg {
+        width: 18px;
+        height: 18px;
+        flex: none;
+        fill: none;
+        stroke: #5c5c5c;
+        stroke-width: 1.8;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .link {
+        color: #0b5cab;
+      }
+      .global {
         height: 48px;
         display: flex;
         align-items: center;
-        padding: 0 20px;
+        gap: 14px;
+        padding: 0 14px;
         background: #ffffff;
-        border-bottom: 1px solid #e5e5e5;
-        font-weight: 600;
       }
-      .highlights {
-        margin: 16px;
-        padding: 16px 20px;
+      .search {
+        flex: 1;
+        max-width: 360px;
+        height: 32px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin: 0 auto;
+        padding: 0 10px;
+        border: 1px solid #aeaeae;
+        border-radius: 4px;
+        color: #5c5c5c;
+      }
+      .avatar {
+        width: 28px;
+        height: 28px;
+        display: grid;
+        place-items: center;
+        flex: none;
+        border-radius: 50%;
+        color: #ffffff;
+        background: #3a7c6f;
+        font-size: 11px;
+        font-weight: 700;
+      }
+      .appnav {
+        height: 40px;
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        padding: 0 14px;
+        overflow: hidden;
+        white-space: nowrap;
+        background: #ffffff;
+        border-bottom: 3px solid #0b5cab;
+      }
+      .appnav b {
+        font-size: 17px;
+        font-weight: 400;
+      }
+      .appnav span {
+        height: 37px;
+        display: flex;
+        align-items: center;
+      }
+      .appnav .on {
+        padding: 0 8px;
+        margin: 0 -8px;
+        border-top: 3px solid #0b5cab;
+        background: #eef4ff;
+      }
+      .card {
+        margin: 12px 12px 0;
+        border: 1px solid #d8d8d8;
         border-radius: 8px;
         background: #ffffff;
-        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
       }
-      .entity {
-        color: #747474;
-        font-size: 12px;
+      .record {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 14px 14px 10px;
+      }
+      .tile {
+        width: 34px;
+        height: 34px;
+        display: grid;
+        place-items: center;
+        flex: none;
+        border-radius: 6px;
+        background: #5867e8;
+      }
+      .tile svg {
+        stroke: #ffffff;
+      }
+      .tile.contact {
+        background: #9602c7;
+      }
+      .tile.deal {
+        background: #e4621f;
+      }
+      .tile.small {
+        width: 24px;
+        height: 24px;
+        border-radius: 4px;
+      }
+      .tile.small svg {
+        width: 15px;
+        height: 15px;
       }
       h1 {
-        margin: 4px 0 12px;
-        font-size: 22px;
+        margin: 0;
+        font-size: 18px;
+        line-height: 1.25;
+      }
+      .buttons {
+        display: flex;
+        margin-left: auto;
+      }
+      .buttons span {
+        height: 32px;
+        display: flex;
+        align-items: center;
+        padding: 0 12px;
+        border: 1px solid #747474;
+        border-left-width: 0;
+        color: #0b5cab;
+      }
+      .buttons span:first-child {
+        border-left-width: 1px;
+        border-radius: 4px 0 0 4px;
+      }
+      .buttons span:last-child {
+        padding: 0 7px;
+        border-radius: 0 4px 4px 0;
       }
       dl {
-        display: grid;
-        grid-template-columns: repeat(4, auto);
-        justify-content: start;
-        column-gap: 40px;
+        display: flex;
+        gap: 30px;
         margin: 0;
+        padding: 8px 14px 12px;
       }
       dt {
-        color: #747474;
+        color: #5c5c5c;
         font-size: 12px;
       }
       dd {
         margin: 0;
       }
-      .cards {
-        display: grid;
-        grid-template-columns: 2fr 1fr;
-        gap: 16px;
-        margin: 0 16px;
+      .tabs {
+        display: flex;
+        gap: 26px;
+        padding: 0 16px;
+        border-bottom: 1px solid #d8d8d8;
+        font-size: 14px;
       }
-      .card {
-        padding: 16px 20px;
-        border-radius: 8px;
+      .tabs span {
+        padding: 9px 2px 7px;
+      }
+      .tabs .on {
+        border-bottom: 3px solid #0b5cab;
+        font-weight: 700;
+      }
+      .list {
+        margin: 12px;
+        border: 1px solid #d8d8d8;
+        border-radius: 6px;
+      }
+      .list header {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 10px;
+        border-radius: 6px 6px 0 0;
+        background: #f3f3f3;
+        font-size: 14px;
+        font-weight: 700;
+      }
+      .list header span:last-child {
+        margin-left: auto;
+        padding: 2px 12px;
+        border: 1px solid #747474;
+        border-radius: 4px;
+        color: #0b5cab;
         background: #ffffff;
-        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+        font-size: 12px;
+        font-weight: 400;
       }
-      h2 {
-        margin: 0 0 12px;
-        font-size: 16px;
+      .rows {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4px 20px;
+        padding: 8px 12px 10px;
+      }
+      .rows p {
+        margin: 0;
+      }
+      .rows small {
+        display: block;
+        color: #5c5c5c;
+        font-size: 12px;
       }
     </style>
   </head>
   <body>
-    <header class="topbar">CRM stand-in</header>
-    <section class="highlights">
-      <div class="entity">Account</div>
-      <h1>Northwind Supply</h1>
+    <svg style="display: none" aria-hidden="true">
+      <symbol id="search" viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="6" /><path d="m15 15 5 5" /></symbol>
+      <symbol id="grid" viewBox="0 0 24 24"><path d="M5 5h.01M12 5h.01M19 5h.01M5 12h.01M12 12h.01M19 12h.01M5 19h.01M12 19h.01M19 19h.01" stroke-width="4" /></symbol>
+      <symbol id="plus" viewBox="0 0 24 24"><rect x="3.500" y="3.500" width="17" height="17" rx="3" /><path d="M12 8v8M8 12h8" /></symbol>
+      <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M9.500 9.500a2.500 2.500 0 1 1 3.600 2.200c-.8.4-1.100.9-1.100 1.800M12 16.800v.1" /></symbol>
+      <symbol id="bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.500 2h-15zM10 20.500h4" /></symbol>
+      <symbol id="building" viewBox="0 0 24 24"><path d="M5 20V4h9v16M14 9h5v11M3 20h18M8 8h3M8 12h3M8 16h3" /></symbol>
+      <symbol id="person" viewBox="0 0 24 24"><circle cx="12" cy="8.500" r="3.500" /><path d="M5 20a7 7 0 0 1 14 0" /></symbol>
+      <symbol id="flag" viewBox="0 0 24 24"><path d="M6 21V4h12l-3 4 3 4H6" /></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5" /></symbol>
+    </svg>
+    <header class="global">
+      <div class="search"><svg><use href="#search" /></svg>Search...</div>
+      <svg><use href="#plus" /></svg>
+      <svg><use href="#help" /></svg>
+      <svg><use href="#bell" /></svg>
+      <span class="avatar">DB</span>
+    </header>
+    <nav class="appnav" aria-label="App">
+      <svg><use href="#grid" /></svg>
+      <b>Sales</b>
+      <span>Home</span>
+      <span class="on">Accounts</span>
+      <span>Contacts</span>
+      <span>Opportunities</span>
+      <span>Leads</span>
+      <span>Reports</span>
+      <span>Dashboards</span>
+    </nav>
+    <section class="card">
+      <div class="record">
+        <span class="tile"><svg><use href="#building" /></svg></span>
+        <div>
+          Account
+          <h1>Northwind Supply</h1>
+        </div>
+        <div class="buttons">
+          <span>Follow</span>
+          <span>New Contact</span>
+          <span>Edit</span>
+          <span><svg><use href="#down" /></svg></span>
+        </div>
+      </div>
       <dl>
-        <dt>Type</dt>
-        <dt>Phone</dt>
-        <dt>Industry</dt>
-        <dt>Account Owner</dt>
-        <dd>Customer</dd>
-        <dd>(555) 010-0199</dd>
-        <dd>Manufacturing</dd>
-        <dd>Dana Brooks</dd>
+        <div><dt>Type</dt><dd>Customer</dd></div>
+        <div><dt>Phone</dt><dd class="link">(555) 010-0199</dd></div>
+        <div><dt>Website</dt><dd class="link">northwind.example</dd></div>
+        <div><dt>Account Owner</dt><dd class="link">Dana Brooks</dd></div>
       </dl>
     </section>
-    <div class="cards">
-      <section class="card">
-        <h2>Activity</h2>
-        <p>Call with procurement about the renewal, Tuesday.</p>
-        <p>Sent the updated quote for 40 seats.</p>
-      </section>
-      <section class="card">
-        <h2>Contacts (2)</h2>
-        <p>Riley Park, Head of Operations</p>
-        <p>Morgan Hale, Procurement</p>
-      </section>
-    </div>
+    <section class="card">
+      <div class="tabs">
+        <span class="on">Related</span>
+        <span>Details</span>
+        <span>Activity</span>
+        <span>News</span>
+      </div>
+      <div class="list">
+        <header>
+          <span class="tile small contact"><svg><use href="#person" /></svg></span>
+          <span>Contacts (2)</span>
+          <span>New</span>
+        </header>
+        <div class="rows">
+          <p>
+            <span class="link">Riley Park</span>
+            <small>Head of Operations</small>
+            <small>riley.park@northwind.example</small>
+          </p>
+          <p>
+            <span class="link">Morgan Hale</span>
+            <small>Procurement Manager</small>
+            <small>morgan.hale@northwind.example</small>
+          </p>
+        </div>
+      </div>
+      <div class="list">
+        <header>
+          <span class="tile small deal"><svg><use href="#flag" /></svg></span>
+          <span>Opportunities (2)</span>
+          <span>New</span>
+        </header>
+        <div class="rows">
+          <p>
+            <span class="link">Renewal, 40 seats</span>
+            <small>Stage: Negotiation</small>
+            <small>$19,200.00, closes 1/15/2027</small>
+          </p>
+          <p>
+            <span class="link">Warehouse add-on</span>
+            <small>Stage: Qualification</small>
+            <small>$6,400.00, closes 2/26/2027</small>
+          </p>
+        </div>
+      </div>
+    </section>
   </body>
 </html>
