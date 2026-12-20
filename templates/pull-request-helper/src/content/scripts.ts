@@ -87,7 +87,7 @@ export default function initial() {
         const item = el('li', reviewed.has(path) ? 'done' : '')
         const label = el('label')
         const box = el('input')
-        const name = el('span', 'path', path)
+        const name = el('span', 'path')
         const jump = el('button', 'jump', 'Go')
 
         box.type = 'checkbox'
@@ -100,6 +100,7 @@ export default function initial() {
           await writeReviewed(pull, reviewed)
           render()
         })
+        name.append(el('bdi', '', path))
         name.title = path
         jump.type = 'button'
         jump.setAttribute('aria-label', `Go to ${path}`)
