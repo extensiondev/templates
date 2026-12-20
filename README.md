@@ -49,7 +49,7 @@ templates-meta.d.ts     its TypeScript types
 scripts/                the catalog generator, the checks and the build
 ```
 
-`templates-meta.json` uses the same version 2 schema as the Extension.js templates catalog, plus seven fields read from each `template.meta.json`:
+`templates-meta.json` uses the same version 2 schema as the Extension.js templates catalog, plus the fields below, read from each `template.meta.json`:
 
 | Field | Meaning |
 | --- | --- |
@@ -57,6 +57,9 @@ scripts/                the catalog generator, the checks and the build
 | `makeItYours` | Three prompts that change the template into your own extension. |
 | `selectors` | The file that holds the page selectors, or `null` (always `null` for a theme). |
 | `standIn` | The stand-in page the template runs against, or `null`. |
+| `standInUrl` | The address the stand-in page is shown at, or `null` when there is no stand-in. |
+| `standInSha256` | The stand-in file's SHA-256, which the generator works out. |
+| `opensOnStandIn` | `true` when the template works only on a page, with no popup, side panel, new tab or devtools panel, so a preview opens on its stand-in. The generator works it out from the manifest. |
 | `target` | The site the template works on, such as `YouTube`, or `null` when it works on any page. |
 | `shelf` | `purpose` or `theme`. |
 | `builtWith` | The extension.dev product that made it: `mcp`, `code`, `claude-app` or `chatgpt-app`. |
@@ -81,8 +84,9 @@ To work on one template, run `pnpm exec extension dev` from its folder.
 - Every `.json` file is strict JSON.
 - Every dependency is pinned to an exact version, and each template pins the same Extension.js version as the root.
 - Every template ships a tracked `screenshot.png` of at least 640x400.
-- Every `template.meta.json` carries the six purpose fields above.
+- Every `template.meta.json` carries the purpose fields above.
 - No manifest declares `data_collection_permissions`: the owner declares it to Mozilla.
+- Every stand-in page loads nothing: no scripts, no outside addresses, and links only to fragments.
 - Every README has a "Make it yours" section, and every purpose template's README has a "What it can read" section.
 - `templates-meta.json` matches what the generator writes.
 

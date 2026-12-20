@@ -22,6 +22,7 @@
   ],
   "selectors": "src/selectors.ts",
   "standIn": "stand-in/index.html",
+  "standInUrl": "https://news.ycombinator.com/item?id=4242",
   "target": "Hacker News",
   "shelf": "purpose",
   "builtWith": "mcp"

@@ -22,6 +22,7 @@
   ],
   "selectors": "src/selectors.ts",
   "standIn": "stand-in/index.html",
+  "standInUrl": "https://forms.northwind.example/signup",
   "target": null,
   "shelf": "purpose",
   "builtWith": "mcp"

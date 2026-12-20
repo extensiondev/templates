@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 
+import {createHash} from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
 import {
@@ -31,6 +32,7 @@ const PURPOSE_KEYS = [
   'makeItYours',
   'selectors',
   'standIn',
+  'standInUrl',
   'target',
   'shelf',
   'builtWith'
@@ -474,6 +476,25 @@ function collectFiles(templateDir, slug) {
     .map((relative) => templatePath(slug, relative))
 }
 
+function standInFacts(templateDir, standIn, manifest) {
+  if (typeof standIn !== 'string') {
+    return {standInSha256: null, opensOnStandIn: false}
+  }
+
+  const page = fs.readFileSync(path.join(templateDir, standIn))
+  const hasOwnSurface = Boolean(
+    manifest.action ||
+      manifest.side_panel ||
+      manifest.devtools_page ||
+      Object.keys(manifest.chrome_url_overrides || {}).length
+  )
+
+  return {
+    standInSha256: createHash('sha256').update(page).digest('hex'),
+    opensOnStandIn: Boolean(manifest.content_scripts?.length) && !hasOwnSurface
+  }
+}
+
 function buildTemplateEntry(templateDir, problems) {
   const slug = path.basename(templateDir)
   const packageJson = readJsonSafe(path.join(templateDir, 'package.json')) || {}
@@ -534,7 +555,8 @@ function buildTemplateEntry(templateDir, problems) {
     screenshot: detectScreenshot(templateDir, slug),
     icon: detectTemplateIcon(templateDir, slug, manifest),
     repositoryUrl: `https://github.com/${REPO}/tree/main/templates/${slug}`,
-    ...purposeMeta
+    ...purposeMeta,
+    ...standInFacts(templateDir, rawMeta?.standIn, manifest)
   }
 }
 
@@ -604,6 +626,9 @@ export interface TemplateMeta {
   makeItYours: string[]
   selectors: string | null
   standIn: string | null
+  standInUrl: string | null
+  standInSha256: string | null
+  opensOnStandIn: boolean
   target: string | null
   shelf: TemplateShelf
   builtWith: TemplateBuiltWith

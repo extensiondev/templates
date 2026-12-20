@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-19T18:02:45.798Z",
+  "generatedAt": "2026-12-20T13:51:48.815Z",
   "templates": [
     {
       "slug": "ai-chat-companion",
@@ -113,9 +113,12 @@
       ],
       "selectors": null,
       "standIn": null,
+      "standInUrl": null,
       "target": null,
       "shelf": "purpose",
-      "builtWith": "claude-app"
+      "builtWith": "claude-app",
+      "standInSha256": null,
+      "opensOnStandIn": false
     },
     {
       "slug": "ask-this-page",
@@ -224,9 +227,12 @@
       ],
       "selectors": null,
       "standIn": null,
+      "standInUrl": null,
       "target": null,
       "shelf": "purpose",
-      "builtWith": "mcp"
+      "builtWith": "mcp",
+      "standInSha256": null,
+      "opensOnStandIn": false
     },
     {
       "slug": "clean-up-youtube",
@@ -323,9 +329,12 @@
       ],
       "selectors": "templates/clean-up-youtube/src/selectors.ts",
       "standIn": "templates/clean-up-youtube/stand-in/index.html",
+      "standInUrl": "https://www.youtube.com/watch?v=quartz-movement",
       "target": "YouTube",
       "shelf": "purpose",
-      "builtWith": "mcp"
+      "builtWith": "mcp",
+      "standInSha256": "42d32ff8e1604835799b40b58a7a64bed42d7b0abdcd9671412e51a7aae2f104",
+      "opensOnStandIn": false
     },
     {
       "slug": "clip-to-markdown",
@@ -424,9 +433,12 @@
       ],
       "selectors": "templates/clip-to-markdown/src/selectors.ts",
       "standIn": null,
+      "standInUrl": null,
       "target": null,
       "shelf": "purpose",
-      "builtWith": "claude-app"
+      "builtWith": "claude-app",
+      "standInSha256": null,
+      "opensOnStandIn": false
     },
     {
       "slug": "declutter-reddit",
@@ -533,9 +545,12 @@
       ],
       "selectors": "templates/declutter-reddit/src/selectors.ts",
       "standIn": "templates/declutter-reddit/stand-in/index.html",
+      "standInUrl": "https://www.reddit.com/r/webdev/comments/1yj72x2/i_miss_the_frontend_era_of_2010_2017/",
       "target": "Reddit",
       "shelf": "purpose",
-      "builtWith": "mcp"
+      "builtWith": "mcp",
+      "standInSha256": "290a247a01c58da03562412328dada44ae100389a088975dac7445f3681e2f71",
+      "opensOnStandIn": false
     },
     {
       "slug": "focus-gate",
@@ -641,9 +656,12 @@
       ],
       "selectors": null,
       "standIn": null,
+      "standInUrl": null,
       "target": null,
       "shelf": "purpose",
-      "builtWith": "claude-app"
+      "builtWith": "claude-app",
+      "standInSha256": null,
+      "opensOnStandIn": false
     },
     {
       "slug": "form-replay",
@@ -739,9 +757,12 @@
       ],
       "selectors": "templates/form-replay/src/selectors.ts",
       "standIn": "templates/form-replay/stand-in/index.html",
+      "standInUrl": "https://forms.northwind.example/signup",
       "target": null,
       "shelf": "purpose",
-      "builtWith": "mcp"
+      "builtWith": "mcp",
+      "standInSha256": "df45ad9b43560deff8861287d2471ebd0f25b3f003f7e99c713bab57a86ecad1",
+      "opensOnStandIn": false
     },
     {
       "slug": "gmail-quick-replies",
@@ -842,9 +863,12 @@
       ],
       "selectors": "templates/gmail-quick-replies/src/selectors.ts",
       "standIn": "templates/gmail-quick-replies/stand-in/index.html",
+      "standInUrl": "https://mail.google.com/mail/u/0/#inbox",
       "target": "Gmail",
       "shelf": "purpose",
-      "builtWith": "mcp"
+      "builtWith": "mcp",
+      "standInSha256": "3d0eb2b1bc71293976352bde352a3f29e76e3d146c976b899b570694aafc889d",
+      "opensOnStandIn": true
     },
     {
       "slug": "hide-private-data",
@@ -941,9 +965,12 @@
       ],
       "selectors": "templates/hide-private-data/src/patterns.ts",
       "standIn": "templates/hide-private-data/stand-in/index.html",
+      "standInUrl": "https://app.northwind.example/settings/account",
       "target": null,
       "shelf": "purpose",
-      "builtWith": "mcp"
+      "builtWith": "mcp",
+      "standInSha256": "ee9fd601d072e970ab4838fe22ea5c3836d402eef43b2c14363c8a803a191df5",
+      "opensOnStandIn": false
     },
     {
       "slug": "hn-your-way",
@@ -1053,9 +1080,12 @@
       ],
       "selectors": "templates/hn-your-way/src/selectors.ts",
       "standIn": "templates/hn-your-way/stand-in/index.html",
+      "standInUrl": "https://news.ycombinator.com/item?id=4242",
       "target": "Hacker News",
       "shelf": "purpose",
-      "builtWith": "mcp"
+      "builtWith": "mcp",
+      "standInSha256": "d349e3cd2d56ac67776d75a97053f7e71ffe85de2f11febd9b748fd4fd517c02",
+      "opensOnStandIn": false
     },
     {
       "slug": "license-check",
@@ -1161,9 +1191,12 @@
       ],
       "selectors": null,
       "standIn": null,
+      "standInUrl": null,
       "target": null,
       "shelf": "purpose",
-      "builtWith": "mcp"
+      "builtWith": "mcp",
+      "standInSha256": null,
+      "opensOnStandIn": false
     },
     {
       "slug": "linkedin-profile-notes",
@@ -1263,9 +1296,12 @@
       ],
       "selectors": "templates/linkedin-profile-notes/src/selectors.ts",
       "standIn": "templates/linkedin-profile-notes/stand-in/index.html",
+      "standInUrl": "https://www.linkedin.com/in/jamie-rivera/",
       "target": "LinkedIn",
       "shelf": "purpose",
-      "builtWith": "mcp"
+      "builtWith": "mcp",
+      "standInSha256": "55a02d20d41b3eb9a482ad876bd8600d28f758fe68bfad18da00789f8509aa40",
+      "opensOnStandIn": true
     },
     {
       "slug": "pull-request-helper",
@@ -1359,9 +1395,12 @@
       ],
       "selectors": "templates/pull-request-helper/src/selectors.ts",
       "standIn": "templates/pull-request-helper/stand-in/index.html",
+      "standInUrl": "https://github.com/northwind-labs/ledgerly/pull/42/files",
       "target": "GitHub",
       "shelf": "purpose",
-      "builtWith": "claude-app"
+      "builtWith": "claude-app",
+      "standInSha256": "11c417d991150119a56be9b4a0ce539a667e073d27b24026e329e80df10ec424",
+      "opensOnStandIn": true
     },
     {
       "slug": "salesforce-record-notes",
@@ -1463,9 +1502,12 @@
       ],
       "selectors": null,
       "standIn": "templates/salesforce-record-notes/stand-in/index.html",
+      "standInUrl": "https://demo-team.lightning.force.com/lightning/r/Account/001Dn00000Stnd1AAA/view",
       "target": "Salesforce",
       "shelf": "purpose",
-      "builtWith": "mcp"
+      "builtWith": "mcp",
+      "standInSha256": "d163bfc0f91042bb00c1369a831babe308e2eeb21f34de337ed7a5adaf3bd94c",
+      "opensOnStandIn": false
     },
     {
       "slug": "tab-tidy",
@@ -1559,9 +1601,12 @@
       ],
       "selectors": null,
       "standIn": null,
+      "standInUrl": null,
       "target": null,
       "shelf": "purpose",
-      "builtWith": "mcp"
+      "builtWith": "mcp",
+      "standInSha256": null,
+      "opensOnStandIn": false
     },
     {
       "slug": "theme",
@@ -1638,9 +1683,12 @@
       ],
       "selectors": null,
       "standIn": null,
+      "standInUrl": null,
       "target": null,
       "shelf": "theme",
-      "builtWith": "mcp"
+      "builtWith": "mcp",
+      "standInSha256": null,
+      "opensOnStandIn": false
     },
     {
       "slug": "ticket-actions",
@@ -1741,9 +1789,12 @@
       ],
       "selectors": "templates/ticket-actions/src/selectors.ts",
       "standIn": "templates/ticket-actions/stand-in/jira.html",
+      "standInUrl": "https://demo-team.atlassian.net/browse/DEMO-42",
       "target": "Jira and Zendesk",
       "shelf": "purpose",
-      "builtWith": "mcp"
+      "builtWith": "mcp",
+      "standInSha256": "21336935995fb4c18200498b107bfcc3067df4c2848ed1f503815049dd0c89e0",
+      "opensOnStandIn": true
     },
     {
       "slug": "word-saver",
@@ -1843,9 +1894,12 @@
       ],
       "selectors": null,
       "standIn": null,
+      "standInUrl": null,
       "target": null,
       "shelf": "purpose",
-      "builtWith": "claude-app"
+      "builtWith": "claude-app",
+      "standInSha256": null,
+      "opensOnStandIn": false
     },
     {
       "slug": "youtube-notes",
@@ -1950,9 +2004,12 @@
       ],
       "selectors": "templates/youtube-notes/src/selectors.ts",
       "standIn": "templates/youtube-notes/stand-in/index.html",
+      "standInUrl": "https://www.youtube.com/watch?v=sourdough-start",
       "target": "YouTube",
       "shelf": "purpose",
-      "builtWith": "claude-app"
+      "builtWith": "claude-app",
+      "standInSha256": "147d94b6972e9934e5d7e03df75372665da803c54e7bc72c62caf250cc200f00",
+      "opensOnStandIn": false
     }
   ]
 }

@@ -22,6 +22,7 @@
   ],
   "selectors": "src/selectors.ts",
   "standIn": null,
+  "standInUrl": null,
   "target": null,
   "shelf": "purpose",
   "builtWith": "claude-app"

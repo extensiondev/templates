@@ -64,6 +64,10 @@ function isNonEmptyString(value) {
   return typeof value === 'string' && value.trim().length > 0
 }
 
+function isHttpsUrl(value) {
+  return isNonEmptyString(value) && URL.canParse(value) && value.startsWith('https://')
+}
+
 function isOptionalPath(templateDir, value) {
   if (value === null) return true
   if (!isNonEmptyString(value)) return false
@@ -108,6 +112,14 @@ export function purposeMetaProblems(templateDir, meta) {
         `"${key}" must be null or a path that exists in the template (got ${JSON.stringify(meta[key])})`
       )
     }
+  }
+
+  if (!('standInUrl' in meta)) {
+    problems.push('"standInUrl" must be present, as an https address or null')
+  } else if (meta.standIn === null && meta.standInUrl !== null) {
+    problems.push('"standInUrl" must be null when there is no stand-in page')
+  } else if (meta.standIn !== null && !isHttpsUrl(meta.standInUrl)) {
+    problems.push('"standInUrl" must be the https address the stand-in page is shown at')
   }
 
   if (!('target' in meta)) {

@@ -28,6 +28,7 @@
   ],
   "selectors": "src/selectors.ts",
   "standIn": "stand-in/index.html",
+  "standInUrl": "https://www.youtube.com/watch?v=sourdough-start",
   "target": "YouTube",
   "shelf": "purpose",
   "builtWith": "claude-app"
