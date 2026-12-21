@@ -1,3 +1,8 @@
+// Signed out, Reddit marks every post on the front page and r/popular as
+// recommended. Hiding them all would leave an empty page, so recommended
+// posts are hidden only when the page also has a post without the mark.
+const MIXED_FEED = 'body:has(shreddit-post:not([recommendation-source]))'
+
 export const SELECTORS = {
   promoted: [
     'shreddit-ad-post',
@@ -11,8 +16,8 @@ export const SELECTORS = {
   recommended: [
     'shreddit-gallery-carousel',
     'community-recommendation',
-    'shreddit-post[recommendation-source]',
-    'article:has(> shreddit-post[recommendation-source])',
+    `${MIXED_FEED} shreddit-post[recommendation-source]`,
+    `${MIXED_FEED} article:has(> shreddit-post[recommendation-source])`,
     'aside[aria-label="Recommended"]'
   ],
   popular: [

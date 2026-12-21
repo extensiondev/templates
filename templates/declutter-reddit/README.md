@@ -36,7 +36,7 @@ The three things people most often change:
 ## Known limits
 
 - Reddit changes its markup often, and the selectors here will stop matching some day. When something reappears, inspect it and update `src/selectors.ts`, the one place every selector lives.
-- The "Recommended" and "Popular" selectors cover the modules seen today. Reddit renames and moves these often, so expect to adjust them first.
+- The "Recommended" and "Popular" selectors cover the modules seen today. Reddit renames and moves these often, so expect to adjust them first. Recommended posts are hidden only when the page also has ordinary posts, because signed-out Reddit marks every post on the front page and r/popular as recommended.
 - Parts of Reddit drawn inside closed shadow roots cannot be reached by a page stylesheet, so they stay visible.
 - Only `www.reddit.com` is covered. `old.reddit.com`, `new.reddit.com` and the mobile site use other markup and other hosts.
 - The selectors use CSS `:has()`, so Firefox 127 or later is required (set in `src/manifest.json`).
