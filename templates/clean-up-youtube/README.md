@@ -48,6 +48,18 @@ npm run build:firefox              # dist/firefox
 npm run build:edge                 # dist/edge
 ```
 
+## Load it in your browser
+
+1. Run `npm run build:chrome`. The finished extension is in `dist/chrome`.
+2. Open `chrome://extensions` in Chrome and turn on **Developer mode**.
+3. Press **Load unpacked** and choose the `dist/chrome` folder.
+
+In Edge, run `npm run build:edge`, open `edge://extensions` and choose `dist/edge`.
+
+## Share it or publish it
+
+[extension.dev](https://www.extension.dev) builds the extension for each browser, gives you a link to share and sends it to the stores. Press **Deploy** on [this template's page](https://templates.extension.dev/clean-up-youtube) to start.
+
 ## License
 
 MIT

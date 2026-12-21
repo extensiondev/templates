@@ -38,6 +38,18 @@ npm run preview
 
 The starter colors are a deep blue frame over a light blue toolbar and new tab, so you can see which key paints which part. Change the colors under `chromium:theme` and `firefox:theme` together, keeping the two in step. Set `toolbar_text` and `tab_text` yourself: when they are left out, Chrome derives them and the result can be hard to read. To preview the colors as you pick them, open the theme in https://themes.extension.dev.
 
+## Load it in your browser
+
+1. Run `npm run build -- --browser=chrome`. The finished theme is in `dist/chrome`.
+2. Open `chrome://extensions` in Chrome and turn on **Developer mode**.
+3. Press **Load unpacked** and choose the `dist/chrome` folder.
+
+In Edge, run `npm run build:edge`, open `edge://extensions` and choose `dist/edge`.
+
+## Share it or publish it
+
+[extension.dev](https://www.extension.dev) builds the theme for each browser, gives you a link to share and sends it to the stores. Press **Deploy** on [this template's page](https://templates.extension.dev/theme) to start.
+
 ## Learn more
 
 [Extension.js docs](https://extension.js.org).
