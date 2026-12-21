@@ -22,7 +22,7 @@ The extension reads a page only when you open the popup or pick one of its menu 
 
 The whole-article clip starts with the page title as a heading and a `Source:` line with the address.
 
-## Make it yours
+## What to change first
 
 The three things people most often change:
 

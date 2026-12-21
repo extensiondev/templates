@@ -24,7 +24,7 @@ Your notes, tags and those names are saved in the browser's extension storage (`
 
 LinkedIn moves between pages without a full load, so the content script matches the whole site and watches for the address to change. When it leaves a profile, the card is removed and any pending save is written first.
 
-## Make it yours
+## What to change first
 
 The three things people most often change:
 

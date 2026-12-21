@@ -24,7 +24,7 @@ Each note is saved in the browser's extension storage (`storage.local`, never sy
 
 The panel listens for tab switches and address changes and reloads the note for the record on screen. Typing saves after a short pause, and a pending save is written before the panel moves to the next record.
 
-## Make it yours
+## What to change first
 
 The three things people most often change:
 

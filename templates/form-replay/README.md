@@ -22,7 +22,7 @@ The extension has no content script and no host permissions. It reads a page onl
 
 Each field gets a selector that should still match after a reload: its `id` when that is unique, then its `name` (with the `value` for radio buttons and checkboxes), then a short CSS path from the nearest parent with an ID. Replay sets each value the way typing would and fires `input` and `change`, so pages built with React, Vue and similar libraries see the new values. It only fills a page whose origin matches the recording.
 
-## Make it yours
+## What to change first
 
 The three things people most often change:
 

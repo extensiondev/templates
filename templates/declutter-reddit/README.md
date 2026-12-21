@@ -25,7 +25,7 @@ Hiding is done in CSS, keyed off classes such as `declutter-reddit-hide-promoted
 
 Current Reddit (shreddit) is built from custom elements: promoted posts are `shreddit-ad-post`, posts are `shreddit-post`, the right rail is `#right-sidebar-container` or `[slot="right-sidebar"]`, and chat is `reddit-chat-entry-point` or a link to `/chat`.
 
-## Make it yours
+## What to change first
 
 The three things people most often change:
 

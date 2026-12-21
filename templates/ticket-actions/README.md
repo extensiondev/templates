@@ -23,7 +23,7 @@ The extension runs only on `*.atlassian.net` and `*.zendesk.com` pages. There it
 
 Jira and Zendesk change the page without a full load, so the content script watches the page and shows or hides the bar as you move between tickets and lists.
 
-## Make it yours
+## What to change first
 
 The three things people most often change:
 

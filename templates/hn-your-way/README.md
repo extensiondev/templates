@@ -23,7 +23,7 @@ The extension runs only on `https://news.ycombinator.com/*`. There it reads stor
 
 A muted entry wins over a watched one. Stories you show again from the popup stay faded so you can tell them apart, and they are hidden again on the next page load. A story's own page is never hidden, so a link from elsewhere still opens.
 
-## Make it yours
+## What to change first
 
 The three things people most often change:
 

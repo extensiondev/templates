@@ -34,7 +34,7 @@ Preview the production build in the browser:
 npm run preview
 ```
 
-## Make it yours
+## What to change first
 
 The starter colors are a deep blue frame over a light blue toolbar and new tab, so you can see which key paints which part. Change the colors under `chromium:theme` and `firefox:theme` together, keeping the two in step. Set `toolbar_text` and `tab_text` yourself: when they are left out, Chrome derives them and the result can be hard to read. To preview the colors as you pick them, open the theme in https://themes.extension.dev.
 

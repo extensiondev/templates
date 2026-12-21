@@ -23,7 +23,7 @@ Your API key and model are saved in the browser's extension storage (`storage.lo
 | `src/options/` | Settings: the API key and the model. |
 | `src/background.ts` | Opens the panel from the toolbar button: the side panel on Chrome and Edge, the sidebar on Firefox. |
 
-## Make it yours
+## What to change first
 
 The three things people most often change:
 

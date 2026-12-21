@@ -22,7 +22,7 @@ The content script loads on every http and https page, because the list of sites
 
 A listed site covers its subdomains, so `reddit.com` also gates `old.reddit.com`. The content script runs at `document_start`, so the gate covers the page before it paints.
 
-## Make it yours
+## What to change first
 
 The three things people most often change:
 

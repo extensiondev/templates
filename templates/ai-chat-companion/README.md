@@ -23,7 +23,7 @@ Your API key, provider and model are saved in the browser's extension storage (`
 | `src/options/` | Settings: provider, API key and model. |
 | `src/background.ts` | Opens the chat from the toolbar button: the side panel on Chrome and Edge, the sidebar on Firefox. |
 
-## Make it yours
+## What to change first
 
 The three things people most often change:
 

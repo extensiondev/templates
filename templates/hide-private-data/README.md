@@ -21,7 +21,7 @@ The extension reads the text of every page you open, in every frame, so it can f
 
 Card numbers must pass the Luhn checksum, and phone numbers must have 10 to 15 digits in a phone-like shape, so order numbers, dates, versions and IP addresses stay visible. When two patterns match the same text, the one listed first in `PATTERNS` wins. The hidden value stays in the page but is never painted and cannot be selected, so there is nothing to un-blur.
 
-## Make it yours
+## What to change first
 
 The three things people most often change:
 

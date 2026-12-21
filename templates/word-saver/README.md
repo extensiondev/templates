@@ -20,7 +20,7 @@ The extension runs a small script on every page so it can show the Save button. 
 | `src/background.ts` | The "Save to Word Saver" context menu item. |
 | `src/action/` | The popup: search, the word list with delete, and Export CSV. |
 
-## Make it yours
+## What to change first
 
 The three things people most often change:
 

@@ -25,7 +25,7 @@ Gmail loads views without a full page load, so a `MutationObserver` looks for ne
 
 The stand-in uses the same class names and attributes as `src/selectors.ts`. The content script only runs on `mail.google.com`, so to try the stand-in in your own dev browser, add the address you serve it from to `matches` in `src/manifest.json` while you work, and remove it before you ship.
 
-## Make it yours
+## What to change first
 
 The three things people most often change:
 

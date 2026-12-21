@@ -33,7 +33,7 @@ Content-Type: application/json
 
 It answers `{"valid": true}` or `{"valid": false}`, plus an optional `"expiresAt"` ISO 8601 time. A key past `expiresAt` reads as Unlicensed even before the next check. When the server cannot be reached, the last answer for that key is kept and the check runs again on the next popup open, so a short outage does not lock out a paying user.
 
-## Make it yours
+## What to change first
 
 The three things people most often change:
 

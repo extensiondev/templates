@@ -20,7 +20,7 @@ The popup reads the address, title, pinned state and last-used time of the tabs 
 
 A tab is a duplicate when another tab in the window has the exact same URL. Of each set it keeps the active tab, then a pinned one, then the most recently used, and closes the rest. The age rule reads `tab.lastAccessed`, so a tab the browser does not date is left open. Grouping skips pinned tabs and sites with fewer than two tabs, and adds to an existing group with the same title instead of making a second one. The group button is hidden when `chrome.tabGroups` is undefined, as in Firefox.
 
-## Make it yours
+## What to change first
 
 The three things people most often change:
 

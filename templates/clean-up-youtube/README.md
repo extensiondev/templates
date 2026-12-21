@@ -21,7 +21,7 @@ The extension runs only on `youtube.com` pages, where it adds a stylesheet and r
 
 Hiding is done in CSS, keyed off that one attribute. YouTube swaps page content without a full load, and a stylesheet keeps applying to whatever it renders next, so there is nothing to re-run on navigation. A switch writes to `chrome.storage.local`, the content script hears the change and updates the attribute.
 
-## Make it yours
+## What to change first
 
 The three things people most often change:
 

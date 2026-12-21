@@ -22,7 +22,7 @@ The content script runs only on `www.youtube.com`. On a watch page it reads the 
 
 The panel asks the active tab's content script for the video state with `chrome.tabs.sendMessage`, so the extension needs no `tabs` permission. The transcript comes from YouTube's own "Show transcript" panel: Load clicks that button, then reads the lines it draws. Notes live in `chrome.storage.local` under `notes:<videoId>`.
 
-## Make it yours
+## What to change first
 
 The three things people most often change:
 

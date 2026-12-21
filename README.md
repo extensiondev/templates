@@ -1,6 +1,6 @@
 # extension.dev templates
 
-extension.dev's own purpose templates and themes. Each template does one job well and is a very useful starting point for it, not a finished product: open it, make it yours, and ship your own version.
+extension.dev's own purpose templates and themes. Each template does one job well and is a very useful starting point for it, not a finished product: open it, change it, and ship your own version.
 
 ## Shelves
 
@@ -37,7 +37,7 @@ Start from a template on [code.extension.dev](https://code.extension.dev) or fro
 
 ```
 templates/<slug>/
-  README.md             what it does, what it can read, and how to make it yours
+  README.md             what it does, what it can read, and what to change first
   STORE.md              store listing material, with TODO lines the owner fills in
   template.meta.json    catalog fields, including the purpose fields below
   src/manifest.json     the extension's manifest
@@ -87,7 +87,7 @@ To work on one template, run `pnpm exec extension dev` from its folder.
 - Every `template.meta.json` carries the purpose fields above.
 - No manifest declares `data_collection_permissions`: the owner declares it to Mozilla.
 - Every stand-in page loads nothing: no scripts, no outside addresses, and links only to fragments.
-- Every README has a "Make it yours" section, and every purpose template's README has a "What it can read" section.
+- Every README has a "What to change first" section, and every purpose template's README has a "What it can read" section.
 - `templates-meta.json` matches what the generator writes.
 
 ## Add a template

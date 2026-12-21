@@ -21,7 +21,7 @@ The content script runs only on `github.com`, and shows the panel only on pull r
 
 GitHub moves between pages without a full load and draws long diffs in parts, so the content script watches the page and re-reads the file list at most twice a second. The list is stored under `reviewed:<owner>/<repo>#<number>`.
 
-## Make it yours
+## What to change first
 
 The three things people most often change:
 

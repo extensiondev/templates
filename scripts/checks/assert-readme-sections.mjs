@@ -24,8 +24,8 @@ for (const dir of dirs) {
   const metaPath = path.join(dir, 'template.meta.json')
   const shelf = fs.existsSync(metaPath) ? readJson(metaPath).shelf : null
 
-  if (!hasHeading(readme, 'Make it yours')) {
-    problems.push(`${slug}: README.md has no "Make it yours" section`)
+  if (!hasHeading(readme, 'What to change first')) {
+    problems.push(`${slug}: README.md has no "What to change first" section`)
   }
 
   if (shelf !== 'theme' && !hasHeading(readme, 'What it can read')) {
@@ -37,7 +37,7 @@ if (problems.length) {
   console.error(
     `assert-readme-sections: ${problems.length} problems:\n` +
       problems.map((p) => `  - ${p}`).join('\n') +
-      '\nEvery README says how to make the template yours, and every purpose template says what it can read.'
+      '\nEvery README says what to change first, and every purpose template says what it can read.'
   )
   process.exit(1)
 }
