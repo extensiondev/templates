@@ -28,7 +28,7 @@
   ],
   "selectors": "src/selectors.ts",
   "standIn": "stand-in/index.html",
-  "standInUrl": "https://www.reddit.com/r/webdev/comments/1yj72x2/i_miss_the_frontend_era_of_2010_2017/",
+  "standInUrl": "https://www.reddit.com/r/extension_dev_samples/comments/sample0/were_side_projects_simpler_with_one_script_tag/",
   "target": "Reddit",
   "shelf": "purpose",
   "builtWith": "mcp"

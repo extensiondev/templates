@@ -28,7 +28,7 @@
   ],
   "selectors": "src/selectors.ts",
   "standIn": "stand-in/index.html",
-  "standInUrl": "https://github.com/northwind-labs/ledgerly/pull/42/files",
+  "standInUrl": "https://github.com/extension-dev--sample/invoices/pull/42/files",
   "target": "GitHub",
   "shelf": "purpose",
   "builtWith": "claude-app"

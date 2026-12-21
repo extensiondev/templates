@@ -22,7 +22,7 @@
   ],
   "selectors": "src/selectors.ts",
   "standIn": "stand-in/jira.html",
-  "standInUrl": "https://demo-team.atlassian.net/browse/DEMO-42",
+  "standInUrl": "https://extension-dev-sample.atlassian.net/browse/DEMO-42",
   "target": "Jira and Zendesk",
   "shelf": "purpose",
   "builtWith": "mcp"

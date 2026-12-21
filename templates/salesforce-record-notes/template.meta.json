@@ -22,7 +22,7 @@
   ],
   "selectors": null,
   "standIn": "stand-in/index.html",
-  "standInUrl": "https://demo-team.lightning.force.com/lightning/r/Account/001Dn00000Stnd1AAA/view",
+  "standInUrl": "https://extension-dev-sample.lightning.force.com/lightning/r/Account/001Dn00000Stnd1AAA/view",
   "target": "Salesforce",
   "shelf": "purpose",
   "builtWith": "mcp"

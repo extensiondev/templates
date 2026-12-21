@@ -22,7 +22,7 @@
   ],
   "selectors": "src/selectors.ts",
   "standIn": "stand-in/index.html",
-  "standInUrl": "https://www.linkedin.com/in/jamie-rivera/",
+  "standInUrl": "https://www.linkedin.com/in/extension-dev-sample-profile/",
   "target": "LinkedIn",
   "shelf": "purpose",
   "builtWith": "mcp"
