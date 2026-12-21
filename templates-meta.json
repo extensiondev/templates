@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-20T13:51:48.815Z",
+  "generatedAt": "2026-12-21T15:39:04.643Z",
   "templates": [
     {
       "slug": "ai-chat-companion",
@@ -867,7 +867,7 @@
       "target": "Gmail",
       "shelf": "purpose",
       "builtWith": "mcp",
-      "standInSha256": "3d0eb2b1bc71293976352bde352a3f29e76e3d146c976b899b570694aafc889d",
+      "standInSha256": "3c88845a2482437b23f498dcd396bc7aae9516a122a72730f6afd49387383c41",
       "opensOnStandIn": true
     },
     {

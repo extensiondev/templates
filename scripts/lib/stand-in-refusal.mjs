@@ -30,3 +30,21 @@ export function standInRefusal(html) {
 
   return null
 }
+
+// Ours, on top of preview's rules: a stand-in is drawn under another site's
+// address, so it may never hold anything that could collect a sign-in.
+const SIGN_IN_REFUSALS = [
+  [/<form\b[^>]*>?/i, "a form"],
+  [/<input\b[^>]*\btype\s*=\s*["']?(?:password|email|tel)\b[^>]*>?/i, "a sign-in field"],
+  [/\bautocomplete\s*=\s*["']?[^"'>]*(?:username|password|one-time-code)/i, "a sign-in field"],
+]
+
+export function signInRefusal(html) {
+  for (const [pattern, reason] of SIGN_IN_REFUSALS) {
+    const found = pattern.exec(html)
+
+    if (found) return `holds ${reason} on line ${html.slice(0, found.index).split('\n').length}`
+  }
+
+  return null
+}

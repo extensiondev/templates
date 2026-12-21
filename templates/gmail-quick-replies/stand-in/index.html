@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Project kickoff next week - alex.moreno@northwind.example - Mail</title>
+    <title>Test inbox - extension.dev sample page</title>
     <style>
       *,
       *::before,
@@ -14,7 +14,7 @@
         margin: 0;
         height: 100vh;
         display: grid;
-        grid-template-rows: 64px minmax(0, 1fr);
+        grid-template-rows: auto 64px minmax(0, 1fr);
         font: 14px/1.45 'Google Sans', Roboto, Arial, sans-serif;
         color: #1f1f1f;
         background: #f6f8fc;
@@ -275,6 +275,13 @@
       .format svg:last-child {
         margin-left: auto;
       }
+      .sample-note {
+        margin: 0;
+        padding: 8px 20px;
+        background: #e8eef7;
+        color: #3c4043;
+        font-size: 13px;
+      }
       @media (max-width: 820px) {
         .app {
           grid-template-columns: minmax(0, 1fr);
@@ -288,6 +295,7 @@
     </style>
   </head>
   <body>
+    <p class="sample-note">Test inbox: a sample page from extension.dev with invented mail. It is not Gmail, and it sends nothing.</p>
     <svg style="display: none" aria-hidden="true">
       <symbol id="menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" /></symbol>
       <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6" /><path d="m15 15 5 5" /></symbol>
@@ -318,7 +326,7 @@
     </svg>
     <header class="top">
       <svg><use href="#menu" /></svg>
-      <div class="wordmark">Mail</div>
+      <div class="wordmark">Test inbox</div>
       <div class="search">
         <svg><use href="#search" /></svg>
         <span>Search mail</span>
