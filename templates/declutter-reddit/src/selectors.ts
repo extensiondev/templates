@@ -10,7 +10,9 @@ export const SELECTORS = {
     'shreddit-comments-page-ad',
     'shreddit-sidebar-ad',
     'shreddit-dynamic-ad-link',
-    'article:has(> shreddit-ad-post)'
+    'article:has(> shreddit-ad-post)',
+    'ad-event-tracker[ad-type]',
+    'li:has(> reddit-pdp-right-rail-post ad-event-tracker[ad-type])'
   ],
   sidebar: ['#right-sidebar-container', '[slot="right-sidebar"]'],
   recommended: [

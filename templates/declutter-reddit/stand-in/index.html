@@ -84,7 +84,7 @@
       @media (min-width: 960px) { #right-sidebar-container { display: block; } }
       .rail-card { border-radius: 16px; background: #f6f8f9; padding: 16px; margin-bottom: 16px; }
       .rail-card h2 { margin: 0; font-size: 16px; line-height: 20px; }
-      .rail-card .row { display: flex; align-items: center; gap: 8px; }
+      .rail-card .row, aside .row { display: flex; align-items: center; gap: 8px; }
       .rail-card p { margin: 8px 0 12px; color: #333d42; }
       .stats { display: flex; gap: 24px; padding-top: 12px; border-top: 1px solid #e5ebee; font-size: 12px; color: #576f76; }
       .stats b { display: block; font-size: 16px; color: #0f1a1c; }
@@ -230,6 +230,13 @@
             <div class="art">Fieldstone Coffee</div>
             <shreddit-dynamic-ad-link>Shop the roast</shreddit-dynamic-ad-link>
           </shreddit-sidebar-ad>
+          <aside>
+            <h4>Related posts</h4>
+            <ul>
+              <li><reddit-pdp-right-rail-post class="row"><span class="dot" style="background:#4a8ac9"></span><span>What do you keep in your starter project?<small>84 comments</small></span></reddit-pdp-right-rail-post></li>
+              <li><reddit-pdp-right-rail-post><ad-event-tracker ad-type="display" class="row"><span class="dot" style="background:#2f6fb0"></span><span>Fieldstone Coffee<small>Ad</small></span></ad-event-tracker></reddit-pdp-right-rail-post></li>
+            </ul>
+          </aside>
           <aside aria-label="Recommended">
             <h4>Recommended</h4>
             <ul>

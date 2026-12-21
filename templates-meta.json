@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-21T15:42:52.685Z",
+  "generatedAt": "2026-12-21T15:57:11.071Z",
   "templates": [
     {
       "slug": "ai-chat-companion",
@@ -549,7 +549,7 @@
       "target": "Reddit",
       "shelf": "purpose",
       "builtWith": "mcp",
-      "standInSha256": "a4168c2468520af526d5ca501a8f31f185fde016804997e60723438ed0dc33ee",
+      "standInSha256": "ad06ea7459d1321d6f196931005f24f22456a05262d7f1e39d64577713f21cd6",
       "opensOnStandIn": false
     },
     {
