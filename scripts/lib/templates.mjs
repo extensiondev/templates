@@ -75,6 +75,61 @@ function isOptionalPath(templateDir, value) {
   return fs.existsSync(path.join(templateDir, value))
 }
 
+const STAND_IN_PATH = /^stand-in\/[^/]+\.html$/
+
+function reachableHosts(templateDir) {
+  const manifest = readJson(path.join(templateDir, 'src', 'manifest.json'))
+
+  return [
+    ...(manifest?.content_scripts ?? []).flatMap((script) => script.matches ?? []),
+    ...(manifest?.host_permissions ?? []),
+    ...(manifest?.optional_host_permissions ?? []),
+    ...((manifest?.permissions ?? []).includes('activeTab') ? ['<all_urls>'] : [])
+  ]
+}
+
+function addressMatches(address, patterns) {
+  let host
+
+  try {
+    const url = new URL(address)
+
+    if (url.protocol !== 'https:') return false
+    host = url.hostname
+  } catch {
+    return false
+  }
+
+  return patterns.some((pattern) => {
+    if (pattern === '<all_urls>') return true
+
+    const found = pattern.match(/^(\*|https):\/\/([^/]+)\//)
+
+    if (!found) return false
+
+    const want = found[2]
+
+    if (want === '*') return true
+    if (want.startsWith('*.')) return host === want.slice(2) || host.endsWith(want.slice(1))
+
+    return host === want
+  })
+}
+
+function standInProblems(templateDir, standIn, standInUrl) {
+  const problems = []
+
+  if (!STAND_IN_PATH.test(standIn)) {
+    problems.push(`a sample page must be one HTML file in stand-in/ (got ${JSON.stringify(standIn)})`)
+  }
+
+  if (!addressMatches(standInUrl, reachableHosts(templateDir))) {
+    problems.push(`${standIn} is shown at ${standInUrl}, which the manifest gives the extension no access to`)
+  }
+
+  return problems
+}
+
 export function purposeMetaProblems(templateDir, meta) {
   const problems = []
 
@@ -122,21 +177,27 @@ export function purposeMetaProblems(templateDir, meta) {
     problems.push('"standInUrl" must be the https address the stand-in page is shown at')
   }
 
+  if (typeof meta.standIn === 'string') {
+    problems.push(...standInProblems(templateDir, meta.standIn, meta.standInUrl))
+  }
+
   if ('moreStandIns' in meta) {
     const more = meta.moreStandIns
-    const seen = new Set([meta.standIn])
+    const seen = new Set([path.normalize(String(meta.standIn))])
 
     if (meta.standIn === null || !Array.isArray(more) || more.length === 0) {
       problems.push('"moreStandIns" must be a non-empty list, beside a "standIn" page')
     } else {
       for (const entry of more) {
-        if (!isOptionalPath(templateDir, entry?.standIn) || entry?.standIn === null || seen.has(entry.standIn)) {
+        if (!isOptionalPath(templateDir, entry?.standIn) || entry?.standIn === null || seen.has(path.normalize(entry.standIn))) {
           problems.push(`"moreStandIns" names a page that is missing or listed twice (got ${JSON.stringify(entry?.standIn)})`)
         } else if (!isHttpsUrl(entry.standInUrl)) {
           problems.push(`"moreStandIns" needs the https address ${entry.standIn} is shown at`)
+        } else {
+          problems.push(...standInProblems(templateDir, entry.standIn, entry.standInUrl))
         }
 
-        seen.add(entry?.standIn)
+        seen.add(path.normalize(String(entry?.standIn)))
       }
     }
   }
