@@ -122,6 +122,25 @@ export function purposeMetaProblems(templateDir, meta) {
     problems.push('"standInUrl" must be the https address the stand-in page is shown at')
   }
 
+  if ('moreStandIns' in meta) {
+    const more = meta.moreStandIns
+    const seen = new Set([meta.standIn])
+
+    if (meta.standIn === null || !Array.isArray(more) || more.length === 0) {
+      problems.push('"moreStandIns" must be a non-empty list, beside a "standIn" page')
+    } else {
+      for (const entry of more) {
+        if (!isOptionalPath(templateDir, entry?.standIn) || entry?.standIn === null || seen.has(entry.standIn)) {
+          problems.push(`"moreStandIns" names a page that is missing or listed twice (got ${JSON.stringify(entry?.standIn)})`)
+        } else if (!isHttpsUrl(entry.standInUrl)) {
+          problems.push(`"moreStandIns" needs the https address ${entry.standIn} is shown at`)
+        }
+
+        seen.add(entry?.standIn)
+      }
+    }
+  }
+
   if (!('target' in meta)) {
     problems.push('"target" must be present, as the site name or null')
   } else if (meta.target !== null && !isNonEmptyString(meta.target)) {

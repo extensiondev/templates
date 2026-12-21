@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-21T15:57:11.071Z",
+  "generatedAt": "2026-12-21T22:35:07.153Z",
   "templates": [
     {
       "slug": "ai-chat-companion",
@@ -118,7 +118,8 @@
       "shelf": "purpose",
       "builtWith": "claude-app",
       "standInSha256": null,
-      "opensOnStandIn": false
+      "opensOnStandIn": false,
+      "moreStandIns": []
     },
     {
       "slug": "ask-this-page",
@@ -232,7 +233,8 @@
       "shelf": "purpose",
       "builtWith": "mcp",
       "standInSha256": null,
-      "opensOnStandIn": false
+      "opensOnStandIn": false,
+      "moreStandIns": []
     },
     {
       "slug": "clean-up-youtube",
@@ -334,7 +336,8 @@
       "shelf": "purpose",
       "builtWith": "mcp",
       "standInSha256": "2e677a73974da89fcdb4d94635210be1628fc1e3ba6bd10e16703a827acb6a12",
-      "opensOnStandIn": false
+      "opensOnStandIn": false,
+      "moreStandIns": []
     },
     {
       "slug": "clip-to-markdown",
@@ -438,7 +441,8 @@
       "shelf": "purpose",
       "builtWith": "claude-app",
       "standInSha256": null,
-      "opensOnStandIn": false
+      "opensOnStandIn": false,
+      "moreStandIns": []
     },
     {
       "slug": "declutter-reddit",
@@ -550,7 +554,8 @@
       "shelf": "purpose",
       "builtWith": "mcp",
       "standInSha256": "ad06ea7459d1321d6f196931005f24f22456a05262d7f1e39d64577713f21cd6",
-      "opensOnStandIn": false
+      "opensOnStandIn": false,
+      "moreStandIns": []
     },
     {
       "slug": "focus-gate",
@@ -661,7 +666,8 @@
       "shelf": "purpose",
       "builtWith": "claude-app",
       "standInSha256": null,
-      "opensOnStandIn": false
+      "opensOnStandIn": false,
+      "moreStandIns": []
     },
     {
       "slug": "form-replay",
@@ -762,7 +768,8 @@
       "shelf": "purpose",
       "builtWith": "mcp",
       "standInSha256": "df45ad9b43560deff8861287d2471ebd0f25b3f003f7e99c713bab57a86ecad1",
-      "opensOnStandIn": false
+      "opensOnStandIn": false,
+      "moreStandIns": []
     },
     {
       "slug": "gmail-quick-replies",
@@ -868,7 +875,8 @@
       "shelf": "purpose",
       "builtWith": "mcp",
       "standInSha256": "6a9f4652a05f40c106105e45f391e335df0e295587761ba1a5139de8f0f9f322",
-      "opensOnStandIn": true
+      "opensOnStandIn": true,
+      "moreStandIns": []
     },
     {
       "slug": "hide-private-data",
@@ -970,7 +978,8 @@
       "shelf": "purpose",
       "builtWith": "mcp",
       "standInSha256": "ee9fd601d072e970ab4838fe22ea5c3836d402eef43b2c14363c8a803a191df5",
-      "opensOnStandIn": false
+      "opensOnStandIn": false,
+      "moreStandIns": []
     },
     {
       "slug": "hn-your-way",
@@ -1085,7 +1094,8 @@
       "shelf": "purpose",
       "builtWith": "mcp",
       "standInSha256": "6914c1e54ffe0b2f17368f26374c981a0d88e3b17862c2fadc5ca44bd8781628",
-      "opensOnStandIn": false
+      "opensOnStandIn": false,
+      "moreStandIns": []
     },
     {
       "slug": "license-check",
@@ -1196,7 +1206,8 @@
       "shelf": "purpose",
       "builtWith": "mcp",
       "standInSha256": null,
-      "opensOnStandIn": false
+      "opensOnStandIn": false,
+      "moreStandIns": []
     },
     {
       "slug": "linkedin-profile-notes",
@@ -1301,7 +1312,8 @@
       "shelf": "purpose",
       "builtWith": "mcp",
       "standInSha256": "01f0344580033908871ee6a54f747a4235f691deb89802b5afa6a33ea26e4303",
-      "opensOnStandIn": true
+      "opensOnStandIn": true,
+      "moreStandIns": []
     },
     {
       "slug": "pull-request-helper",
@@ -1400,7 +1412,8 @@
       "shelf": "purpose",
       "builtWith": "claude-app",
       "standInSha256": "082decdb3f062b2f048bc3147ab6f969d97d9ffc0201fd618ff6bf525cc68963",
-      "opensOnStandIn": true
+      "opensOnStandIn": true,
+      "moreStandIns": []
     },
     {
       "slug": "salesforce-record-notes",
@@ -1507,7 +1520,8 @@
       "shelf": "purpose",
       "builtWith": "mcp",
       "standInSha256": "783bc04b71701a0d21359cb5db350b120ea474a3bc53102d17df2863c9954b8d",
-      "opensOnStandIn": false
+      "opensOnStandIn": false,
+      "moreStandIns": []
     },
     {
       "slug": "tab-tidy",
@@ -1606,7 +1620,8 @@
       "shelf": "purpose",
       "builtWith": "mcp",
       "standInSha256": null,
-      "opensOnStandIn": false
+      "opensOnStandIn": false,
+      "moreStandIns": []
     },
     {
       "slug": "theme",
@@ -1688,7 +1703,8 @@
       "shelf": "theme",
       "builtWith": "mcp",
       "standInSha256": null,
-      "opensOnStandIn": false
+      "opensOnStandIn": false,
+      "moreStandIns": []
     },
     {
       "slug": "ticket-actions",
@@ -1794,7 +1810,14 @@
       "shelf": "purpose",
       "builtWith": "mcp",
       "standInSha256": "33c373617f3e68be928ae592370d8f9c6dda918104d4435e8d494b325b3ea350",
-      "opensOnStandIn": true
+      "opensOnStandIn": true,
+      "moreStandIns": [
+        {
+          "standIn": "templates/ticket-actions/stand-in/zendesk.html",
+          "standInUrl": "https://extension-dev-sample.zendesk.com/agent/tickets/1234",
+          "standInSha256": "c889e5492f70898b2c89979026115a2c2f784fe040c236586f15e59095628fe2"
+        }
+      ]
     },
     {
       "slug": "word-saver",
@@ -1899,7 +1922,8 @@
       "shelf": "purpose",
       "builtWith": "claude-app",
       "standInSha256": null,
-      "opensOnStandIn": false
+      "opensOnStandIn": false,
+      "moreStandIns": []
     },
     {
       "slug": "youtube-notes",
@@ -2009,7 +2033,8 @@
       "shelf": "purpose",
       "builtWith": "claude-app",
       "standInSha256": "059f324ad0c0feb93f1dea1aec2fdc22337a1d8a50df1ecc4ab36cd4676a8bf6",
-      "opensOnStandIn": false
+      "opensOnStandIn": false,
+      "moreStandIns": []
     }
   ]
 }

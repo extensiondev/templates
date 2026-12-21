@@ -23,6 +23,12 @@
   "selectors": "src/selectors.ts",
   "standIn": "stand-in/jira.html",
   "standInUrl": "https://extension-dev-sample.atlassian.net/browse/DEMO-42",
+  "moreStandIns": [
+    {
+      "standIn": "stand-in/zendesk.html",
+      "standInUrl": "https://extension-dev-sample.zendesk.com/agent/tickets/1234"
+    }
+  ],
   "target": "Jira and Zendesk",
   "shelf": "purpose",
   "builtWith": "mcp"

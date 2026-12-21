@@ -12,7 +12,9 @@ const meta = JSON.parse(fs.readFileSync('templates-meta.json', 'utf8'))
 function addressOf(dir, file) {
   const entry = meta.templates.find((t) => t.slug === path.basename(dir))
 
-  return path.basename(entry?.standIn ?? '') === file ? entry.standInUrl : undefined
+  const pages = [entry, ...(entry?.moreStandIns ?? [])]
+
+  return pages.find((page) => path.basename(page?.standIn ?? '') === file)?.standInUrl
 }
 
 function atInventedSite(address) {

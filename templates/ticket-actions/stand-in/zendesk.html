@@ -57,7 +57,8 @@
       main {
         padding: 20px 28px;
       }
-      input[data-test-id='omni-header-subject'] {
+      [data-test-id='ticket-pane-subject'] {
+        margin: 0;
         width: 100%;
         padding: 8px 0;
         border: 0;
@@ -109,11 +110,7 @@
         </div>
       </aside>
       <main>
-        <input
-          data-test-id="omni-header-subject"
-          aria-label="Subject"
-          value="Refund for a double charge"
-        />
+        <h1 data-test-id="ticket-pane-subject">Refund for a double charge</h1>
         <div class="message">
           <p>Hi, I was charged twice for order 5521 on Monday. Could you refund one of the charges?</p>
           <p>Thanks, Robin</p>

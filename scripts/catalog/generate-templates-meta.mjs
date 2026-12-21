@@ -556,7 +556,14 @@ function buildTemplateEntry(templateDir, problems) {
     icon: detectTemplateIcon(templateDir, slug, manifest),
     repositoryUrl: `https://github.com/${REPO}/tree/main/templates/${slug}`,
     ...purposeMeta,
-    ...standInFacts(templateDir, rawMeta?.standIn, manifest)
+    ...standInFacts(templateDir, rawMeta?.standIn, manifest),
+    moreStandIns: (rawMeta?.moreStandIns ?? []).map((entry) => ({
+      standIn: templatePath(slug, entry.standIn),
+      standInUrl: entry.standInUrl,
+      standInSha256: createHash('sha256')
+        .update(fs.readFileSync(path.join(templateDir, entry.standIn)))
+        .digest('hex')
+    }))
   }
 }
 
@@ -629,6 +636,7 @@ export interface TemplateMeta {
   standInUrl: string | null
   standInSha256: string | null
   opensOnStandIn: boolean
+  moreStandIns: {standIn: string; standInUrl: string; standInSha256: string}[]
   target: string | null
   shelf: TemplateShelf
   builtWith: TemplateBuiltWith

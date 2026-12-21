@@ -59,6 +59,7 @@ export interface TemplateMeta {
   standInUrl: string | null
   standInSha256: string | null
   opensOnStandIn: boolean
+  moreStandIns: {standIn: string; standInUrl: string; standInSha256: string}[]
   target: string | null
   shelf: TemplateShelf
   builtWith: TemplateBuiltWith
