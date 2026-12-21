@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Front page | Link board</title>
     <style>
-      body { margin: 0; padding: 8px 0; background: #ffffff; font-family: Verdana, Geneva, sans-serif; font-size: 10pt; color: #222222; }
+      body { margin: 0; padding: 0 0 8px; background: #ffffff; font-family: Verdana, Geneva, sans-serif; font-size: 10pt; color: #222222; }
       #board { width: 85%; min-width: 760px; margin: 0 auto; background: #f4f4ee; border-collapse: collapse; }
       #board > tbody > tr > td { padding: 0; }
       .bar { background: #4f7a6a; padding: 4px 6px; color: #ffffff; }
@@ -29,9 +29,20 @@
       .addcomment { margin: 6px 0 10px 28px; }
       .addcomment textarea { width: 480px; height: 60px; display: block; margin-bottom: 4px; }
       .footer { text-align: center; color: #828282; font-size: 8pt; padding: 12px; border-top: 2px solid #4f7a6a; }
+      .sample-note {
+        position: sticky;
+        top: 0;
+        z-index: 2147483647;
+        margin: 0;
+        padding: 8px 20px;
+        background: #e8eef7;
+        color: #3c4043;
+        font: 13px/18px Arial, sans-serif;
+      }
     </style>
   </head>
   <body>
+    <p class="sample-note">Sample page from extension.dev with invented content. It is not Hacker News, and it sends nothing.</p>
     <table id="board">
       <tr><td class="bar"><span class="logo"></span><b>Link board</b><a href="#new">new</a>| <a href="#past">past</a>| <a href="#ask">ask</a>| <a href="#show">show</a>| <a href="#submit">submit</a></td></tr>
       <tr><td>

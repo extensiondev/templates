@@ -12,7 +12,7 @@
       a { color: inherit; text-decoration: none; }
       svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex: none; }
       .muted { color: #576f76; }
-      header.top { position: sticky; top: 0; z-index: 3; height: 56px; display: flex; align-items: center; gap: 8px; padding: 0 16px; background: #ffffff; border-bottom: 1px solid #e5ebee; }
+      header.top { position: sticky; top: 34px; z-index: 3; height: 56px; display: flex; align-items: center; gap: 8px; padding: 0 16px; background: #ffffff; border-bottom: 1px solid #e5ebee; }
       .round { width: 40px; height: 40px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: #0f1a1c; }
       .brand { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 20px; letter-spacing: -0.02em; margin-right: 8px; }
       .brand i { width: 32px; height: 32px; border-radius: 50%; background: #d93a00; display: inline-block; }
@@ -99,9 +99,20 @@
       shreddit-sidebar-ad .copy { padding: 8px 16px; }
       shreddit-sidebar-ad .art { height: 110px; background: linear-gradient(135deg, #2f6fb0, #49a1c9); color: #ffffff; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 18px; }
       shreddit-dynamic-ad-link { padding: 10px 16px; font-weight: 600; color: #0a449b; }
+      .sample-note {
+        position: sticky;
+        top: 0;
+        z-index: 2147483647;
+        margin: 0;
+        padding: 8px 20px;
+        background: #e8eef7;
+        color: #3c4043;
+        font: 13px/18px Arial, sans-serif;
+      }
     </style>
   </head>
   <body>
+    <p class="sample-note">Sample page from extension.dev with invented content. It is not Reddit, and it sends nothing.</p>
     <header class="top">
       <span class="round menu"><svg viewBox="0 0 20 20"><path d="M3 5h14M3 10h14M3 15h14" /></svg></span>
       <div class="brand"><i></i>board</div>

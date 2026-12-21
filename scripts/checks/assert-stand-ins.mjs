@@ -3,7 +3,11 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import {requireTemplates} from '../lib/templates.mjs'
-import {signInRefusal, standInRefusal} from '../lib/stand-in-refusal.mjs'
+import {
+  missingSampleLabel,
+  signInRefusal,
+  standInRefusal
+} from '../lib/stand-in-refusal.mjs'
 
 const meta = JSON.parse(fs.readFileSync('templates-meta.json', 'utf8'))
 
@@ -31,7 +35,8 @@ for (const dir of requireTemplates('assert-stand-ins')) {
     pages++
     const html = fs.readFileSync(path.join(folder, file), 'utf8')
     const refusal =
-      standInRefusal(html) ?? (onInventedSite(dir) ? null : signInRefusal(html))
+      standInRefusal(html) ??
+      (onInventedSite(dir) ? null : signInRefusal(html) ?? missingSampleLabel(html))
 
     if (refusal) {
       problems.push(`${path.basename(dir)}/stand-in/${file} ${refusal}`)
@@ -43,7 +48,7 @@ if (problems.length) {
   console.error(
     `assert-stand-ins: ${problems.length} problems:\n` +
       problems.map((p) => `  - ${p}`).join('\n') +
-      '\nA stand-in page loads nothing: no scripts, no outside addresses, and links only to fragments. At a real site\'s address it also holds no form or sign-in field.'
+      '\nA stand-in page loads nothing: no scripts, no outside addresses, and links only to fragments. At a real site\'s address it also holds no form or sign-in field, and opens with the sample-note line.'
   )
   process.exit(1)
 }

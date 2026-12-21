@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-21T15:39:04.643Z",
+  "generatedAt": "2026-12-21T15:41:03.816Z",
   "templates": [
     {
       "slug": "ai-chat-companion",
@@ -333,7 +333,7 @@
       "target": "YouTube",
       "shelf": "purpose",
       "builtWith": "mcp",
-      "standInSha256": "42d32ff8e1604835799b40b58a7a64bed42d7b0abdcd9671412e51a7aae2f104",
+      "standInSha256": "2e677a73974da89fcdb4d94635210be1628fc1e3ba6bd10e16703a827acb6a12",
       "opensOnStandIn": false
     },
     {
@@ -549,7 +549,7 @@
       "target": "Reddit",
       "shelf": "purpose",
       "builtWith": "mcp",
-      "standInSha256": "290a247a01c58da03562412328dada44ae100389a088975dac7445f3681e2f71",
+      "standInSha256": "1baa9e9868713148f82cd00dfe46c28ffbbf0f6ad18b69a67412260793c78d66",
       "opensOnStandIn": false
     },
     {
@@ -867,7 +867,7 @@
       "target": "Gmail",
       "shelf": "purpose",
       "builtWith": "mcp",
-      "standInSha256": "3c88845a2482437b23f498dcd396bc7aae9516a122a72730f6afd49387383c41",
+      "standInSha256": "6a9f4652a05f40c106105e45f391e335df0e295587761ba1a5139de8f0f9f322",
       "opensOnStandIn": true
     },
     {
@@ -1084,7 +1084,7 @@
       "target": "Hacker News",
       "shelf": "purpose",
       "builtWith": "mcp",
-      "standInSha256": "d349e3cd2d56ac67776d75a97053f7e71ffe85de2f11febd9b748fd4fd517c02",
+      "standInSha256": "6914c1e54ffe0b2f17368f26374c981a0d88e3b17862c2fadc5ca44bd8781628",
       "opensOnStandIn": false
     },
     {
@@ -1300,7 +1300,7 @@
       "target": "LinkedIn",
       "shelf": "purpose",
       "builtWith": "mcp",
-      "standInSha256": "55a02d20d41b3eb9a482ad876bd8600d28f758fe68bfad18da00789f8509aa40",
+      "standInSha256": "01f0344580033908871ee6a54f747a4235f691deb89802b5afa6a33ea26e4303",
       "opensOnStandIn": true
     },
     {
@@ -1399,7 +1399,7 @@
       "target": "GitHub",
       "shelf": "purpose",
       "builtWith": "claude-app",
-      "standInSha256": "11c417d991150119a56be9b4a0ce539a667e073d27b24026e329e80df10ec424",
+      "standInSha256": "530d40ac66a33cb8876311fcd4ed641167a3805d10e3e8d6a11da56f712dfb9b",
       "opensOnStandIn": true
     },
     {
@@ -1506,7 +1506,7 @@
       "target": "Salesforce",
       "shelf": "purpose",
       "builtWith": "mcp",
-      "standInSha256": "d163bfc0f91042bb00c1369a831babe308e2eeb21f34de337ed7a5adaf3bd94c",
+      "standInSha256": "783bc04b71701a0d21359cb5db350b120ea474a3bc53102d17df2863c9954b8d",
       "opensOnStandIn": false
     },
     {
@@ -1793,7 +1793,7 @@
       "target": "Jira and Zendesk",
       "shelf": "purpose",
       "builtWith": "mcp",
-      "standInSha256": "21336935995fb4c18200498b107bfcc3067df4c2848ed1f503815049dd0c89e0",
+      "standInSha256": "33c373617f3e68be928ae592370d8f9c6dda918104d4435e8d494b325b3ea350",
       "opensOnStandIn": true
     },
     {
@@ -2008,7 +2008,7 @@
       "target": "YouTube",
       "shelf": "purpose",
       "builtWith": "claude-app",
-      "standInSha256": "147d94b6972e9934e5d7e03df75372665da803c54e7bc72c62caf250cc200f00",
+      "standInSha256": "059f324ad0c0feb93f1dea1aec2fdc22337a1d8a50df1ecc4ab36cd4676a8bf6",
       "opensOnStandIn": false
     }
   ]

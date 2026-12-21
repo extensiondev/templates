@@ -14,7 +14,7 @@
         margin: 0;
         height: 100vh;
         display: grid;
-        grid-template-rows: 52px minmax(0, 1fr);
+        grid-template-rows: auto 52px minmax(0, 1fr);
         overflow: hidden;
         font:
           14px/1.45 -apple-system,
@@ -302,9 +302,20 @@
           display: none;
         }
       }
+      .sample-note {
+        position: sticky;
+        top: 0;
+        z-index: 2147483647;
+        margin: 0;
+        padding: 8px 20px;
+        background: #e8eef7;
+        color: #3c4043;
+        font: 13px/18px Arial, sans-serif;
+      }
     </style>
   </head>
   <body>
+    <p class="sample-note">Sample page from extension.dev with invented content. It is not Jira, and it sends nothing.</p>
     <svg style="display: none" aria-hidden="true">
       <symbol id="grid" viewBox="0 0 24 24"><path d="M5 5h.01M12 5h.01M19 5h.01M5 12h.01M12 12h.01M19 12h.01M5 19h.01M12 19h.01M19 19h.01" stroke-width="4" /></symbol>
       <symbol id="search" viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="6" /><path d="m15 15 5 5" /></symbol>

@@ -32,9 +32,20 @@
       .seg:hover { background: #f2f2f2; }
       .segment-timestamp, .ytwTranscriptSegmentViewModelTimestamp { flex: none; width: 44px; padding: 1px 4px; border-radius: 4px; background: #ececec; font-size: 12px; font-weight: 600; text-align: center; height: 20px; }
       .chapter { padding: 10px 16px 4px; font-weight: 700; color: #606060; font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+      .sample-note {
+        position: sticky;
+        top: 0;
+        z-index: 2147483647;
+        margin: 0;
+        padding: 8px 20px;
+        background: #e8eef7;
+        color: #3c4043;
+        font: 13px/18px Arial, sans-serif;
+      }
     </style>
   </head>
   <body>
+    <p class="sample-note">Sample page from extension.dev with invented content. It is not YouTube, and it sends nothing.</p>
     <header><div class="logo"><i></i>Video site</div><div class="search">Search</div><span class="av" style="background:#c9a24a;width:32px;height:32px"></span></header>
     <div class="watch">
       <div>

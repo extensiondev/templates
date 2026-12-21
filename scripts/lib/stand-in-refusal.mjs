@@ -48,3 +48,9 @@ export function signInRefusal(html) {
 
   return null
 }
+
+export function missingSampleLabel(html) {
+  return /<body[^>]*>\s*<p class="sample-note">[^<]*from extension\.dev[^<]*It is not [^<]+<\/p>/i.test(html)
+    ? null
+    : 'does not open with the "sample page from extension.dev" line'
+}
