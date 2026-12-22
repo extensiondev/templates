@@ -1,0 +1,35 @@
+{
+  "title": "Chess puzzle new tab",
+  "tags": [
+    "new-tab",
+    "chess",
+    "lichess",
+    "games",
+    "typescript"
+  ],
+  "difficulty": "beginner",
+  "timeToFirstSuccessMinutes": 2,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Open a new tab to see today's puzzle",
+    "Click a piece, then the square to move it to"
+  ],
+  "useCases": [
+    "Solve one chess puzzle a day every time you open a tab",
+    "Starting point for a new tab page that calls a public API once a day",
+    "A small board you can reuse for any FEN position"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "Replaces the new tab page with the Lichess daily chess puzzle, played right on the page.",
+  "makeItYours": [
+    "Keep a streak of the days I solved the puzzle and show it above the board.",
+    "Add a dark and a light board theme switch saved in storage.",
+    "Show a search box under the board so the new tab still works for searching."
+  ],
+  "selectors": null,
+  "standIn": null,
+  "standInUrl": null,
+  "target": "Lichess",
+  "shelf": "purpose",
+  "builtWith": "mcp"
+}

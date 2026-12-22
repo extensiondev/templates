@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-22T11:09:49.410Z",
+  "generatedAt": "2026-12-22T11:09:52.278Z",
   "templates": [
     {
       "slug": "ai-chat-companion",
@@ -230,6 +230,110 @@
       "standIn": null,
       "standInUrl": null,
       "target": null,
+      "shelf": "purpose",
+      "builtWith": "mcp",
+      "standInSha256": null,
+      "opensOnStandIn": false,
+      "moreStandIns": []
+    },
+    {
+      "slug": "chess-puzzle-new-tab",
+      "name": "chess-puzzle-new-tab",
+      "title": "Chess puzzle new tab",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "Replaces the new tab page with the Lichess daily chess puzzle, played right on the page.",
+      "uiContext": [
+        "newtab",
+        "action",
+        "background"
+      ],
+      "surfaces": [
+        "action",
+        "newtab",
+        "background"
+      ],
+      "entrypoints": [
+        "newtab/index.html",
+        "background.ts"
+      ],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "tsconfig.json",
+        "extension.config.js"
+      ],
+      "hasBackground": true,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [
+        "storage"
+      ],
+      "host_permissions": [],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "new-tab",
+        "chess",
+        "lichess",
+        "games",
+        "typescript"
+      ],
+      "difficulty": "beginner",
+      "timeToFirstSuccessMinutes": 2,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the extension",
+        "Open a new tab to see today's puzzle",
+        "Click a piece, then the square to move it to"
+      ],
+      "useCases": [
+        "Solve one chess puzzle a day every time you open a tab",
+        "Starting point for a new tab page that calls a public API once a day",
+        "A small board you can reuse for any FEN position"
+      ],
+      "docsUrl": "https://docs.extension.dev/",
+      "files": [
+        "templates/chess-puzzle-new-tab/extension.config.js",
+        "templates/chess-puzzle-new-tab/src/background.ts",
+        "templates/chess-puzzle-new-tab/src/board.ts",
+        "templates/chess-puzzle-new-tab/src/images/icon-128.png",
+        "templates/chess-puzzle-new-tab/src/images/icon-16.png",
+        "templates/chess-puzzle-new-tab/src/images/icon-32.png",
+        "templates/chess-puzzle-new-tab/src/images/icon-48.png",
+        "templates/chess-puzzle-new-tab/src/manifest.json",
+        "templates/chess-puzzle-new-tab/src/newtab/index.html",
+        "templates/chess-puzzle-new-tab/src/newtab/scripts.ts",
+        "templates/chess-puzzle-new-tab/src/newtab/styles.css",
+        "templates/chess-puzzle-new-tab/src/puzzle.ts"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": "templates/chess-puzzle-new-tab/screenshot.png",
+      "icon": "templates/chess-puzzle-new-tab/src/images/icon-128.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/chess-puzzle-new-tab",
+      "purpose": "Replaces the new tab page with the Lichess daily chess puzzle, played right on the page.",
+      "makeItYours": [
+        "Keep a streak of the days I solved the puzzle and show it above the board.",
+        "Add a dark and a light board theme switch saved in storage.",
+        "Show a search box under the board so the new tab still works for searching."
+      ],
+      "selectors": null,
+      "standIn": null,
+      "standInUrl": null,
+      "target": "Lichess",
       "shelf": "purpose",
       "builtWith": "mcp",
       "standInSha256": null,
@@ -1228,6 +1332,109 @@
       "builtWith": "mcp",
       "standInSha256": "6a9f4652a05f40c106105e45f391e335df0e295587761ba1a5139de8f0f9f322",
       "opensOnStandIn": true,
+      "moreStandIns": []
+    },
+    {
+      "slug": "go-links",
+      "name": "go-links",
+      "title": "Go links",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "Opens short go links from the address bar: type go and a name, and the new tab page lists, searches and edits your links.",
+      "uiContext": [
+        "newtab",
+        "action",
+        "background"
+      ],
+      "surfaces": [
+        "action",
+        "newtab",
+        "background"
+      ],
+      "entrypoints": [
+        "newtab/index.html",
+        "background.ts"
+      ],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "tsconfig.json",
+        "extension.config.js"
+      ],
+      "hasBackground": true,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [
+        "storage"
+      ],
+      "host_permissions": [],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "new-tab",
+        "omnibox",
+        "links",
+        "productivity",
+        "typescript"
+      ],
+      "difficulty": "beginner",
+      "timeToFirstSuccessMinutes": 2,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the extension",
+        "Open a new tab and add a link, for example docs and its address",
+        "Type go, a space and docs in the address bar, then press Enter"
+      ],
+      "useCases": [
+        "Give the links your team uses every day short names like go/standup",
+        "Share a set of go links with a team as one JSON file",
+        "Starting point for an address bar keyword with suggestions"
+      ],
+      "docsUrl": "https://docs.extension.dev/",
+      "files": [
+        "templates/go-links/extension.config.js",
+        "templates/go-links/src/background.ts",
+        "templates/go-links/src/images/icon-128.png",
+        "templates/go-links/src/images/icon-16.png",
+        "templates/go-links/src/images/icon-32.png",
+        "templates/go-links/src/images/icon-48.png",
+        "templates/go-links/src/links.ts",
+        "templates/go-links/src/manifest.json",
+        "templates/go-links/src/newtab/index.html",
+        "templates/go-links/src/newtab/scripts.ts",
+        "templates/go-links/src/newtab/styles.css"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": "templates/go-links/screenshot.png",
+      "icon": "templates/go-links/src/images/icon-128.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/go-links",
+      "purpose": "Opens short go links from the address bar: type go and a name, and the new tab page lists, searches and edits your links.",
+      "makeItYours": [
+        "Let a link hold a %s that is replaced by what I type after its name, like go/jira 123.",
+        "Count how often each link is opened and sort the list by it.",
+        "Load the team's links from a JSON file at an address I set in settings, once a day."
+      ],
+      "selectors": null,
+      "standIn": null,
+      "standInUrl": null,
+      "target": null,
+      "shelf": "purpose",
+      "builtWith": "mcp",
+      "standInSha256": null,
+      "opensOnStandIn": false,
       "moreStandIns": []
     },
     {

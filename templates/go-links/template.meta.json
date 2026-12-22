@@ -1,0 +1,35 @@
+{
+  "title": "Go links",
+  "tags": [
+    "new-tab",
+    "omnibox",
+    "links",
+    "productivity",
+    "typescript"
+  ],
+  "difficulty": "beginner",
+  "timeToFirstSuccessMinutes": 2,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Open a new tab and add a link, for example docs and its address",
+    "Type go, a space and docs in the address bar, then press Enter"
+  ],
+  "useCases": [
+    "Give the links your team uses every day short names like go/standup",
+    "Share a set of go links with a team as one JSON file",
+    "Starting point for an address bar keyword with suggestions"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "Opens short go links from the address bar: type go and a name, and the new tab page lists, searches and edits your links.",
+  "makeItYours": [
+    "Let a link hold a %s that is replaced by what I type after its name, like go/jira 123.",
+    "Count how often each link is opened and sort the list by it.",
+    "Load the team's links from a JSON file at an address I set in settings, once a day."
+  ],
+  "selectors": null,
+  "standIn": null,
+  "standInUrl": null,
+  "target": null,
+  "shelf": "purpose",
+  "builtWith": "mcp"
+}

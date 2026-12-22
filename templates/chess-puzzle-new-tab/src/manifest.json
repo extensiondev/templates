@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json.schemastore.org/chrome-manifest.json",
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Chess puzzle new tab",
+  "description": "Replaces the new tab page with the Lichess daily chess puzzle, played right on the page.",
+  "firefox:browser_specific_settings": {
+    "gecko": {
+      "id": "{e82d900e-1eb4-49eb-96a6-4a61fe43fdf5}",
+      "strict_min_version": "127.0"
+    }
+  },
+  "icons": {
+    "16": "images/icon-16.png",
+    "32": "images/icon-32.png",
+    "48": "images/icon-48.png",
+    "128": "images/icon-128.png"
+  },
+  "action": {
+    "default_title": "Chess puzzle new tab",
+    "default_icon": {
+      "16": "images/icon-16.png",
+      "32": "images/icon-32.png",
+      "48": "images/icon-48.png",
+      "128": "images/icon-128.png"
+    }
+  },
+  "chrome_url_overrides": {
+    "newtab": "newtab/index.html"
+  },
+  "chromium:background": {
+    "service_worker": "background.ts"
+  },
+  "firefox:background": {
+    "scripts": [
+      "background.ts"
+    ]
+  },
+  "chromium:permissions": [
+    "storage"
+  ],
+  "firefox:permissions": [
+    "storage"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "private": true,
+  "name": "go-links",
+  "description": "Opens short go links from the address bar: type go and a name, and the new tab page lists, searches and edits your links.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@types/chrome": "0.0.287",
+    "typescript": "7.0.2",
+    "extension": "4.4.5"
+  },
+  "scripts": {
+    "dev": "extension dev",
+    "start": "extension start",
+    "build": "extension build",
+    "preview": "extension preview",
+    "build:chrome": "extension build --browser chrome",
+    "build:firefox": "extension build --browser firefox",
+    "build:edge": "extension build --browser edge"
+  }
+}

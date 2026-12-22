@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>New Tab</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header>
+        <h1>Go links</h1>
+        <p class="lede">
+          Type <kbd>go</kbd>, a space and a name in the address bar to open a
+          link.
+        </p>
+      </header>
+      <input id="search" class="search" type="search" placeholder="Search your links" autofocus />
+      <form id="add" class="add">
+        <input id="name" placeholder="name" required spellcheck="false" />
+        <input id="url" type="url" placeholder="https://..." required spellcheck="false" />
+        <button type="submit">Add</button>
+      </form>
+      <p id="status" class="status" role="status"></p>
+      <ul id="links" class="links"></ul>
+      <footer class="footer">
+        <button id="export" class="link" type="button">Export</button>
+        <label class="link">
+          Import
+          <input id="import" type="file" accept="application/json" hidden />
+        </label>
+      </footer>
+    </main>
+    <script src="./scripts.ts"></script>
+  </body>
+</html>

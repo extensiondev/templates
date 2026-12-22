@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json.schemastore.org/chrome-manifest.json",
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Go links",
+  "description": "Opens short go links from the address bar: type go and a name, and the new tab page lists, searches and edits your links.",
+  "firefox:browser_specific_settings": {
+    "gecko": {
+      "id": "{404bc144-c2e8-4e15-90c2-16dcd317c6cf}",
+      "strict_min_version": "127.0"
+    }
+  },
+  "icons": {
+    "16": "images/icon-16.png",
+    "32": "images/icon-32.png",
+    "48": "images/icon-48.png",
+    "128": "images/icon-128.png"
+  },
+  "action": {
+    "default_title": "Go links",
+    "default_icon": {
+      "16": "images/icon-16.png",
+      "32": "images/icon-32.png",
+      "48": "images/icon-48.png",
+      "128": "images/icon-128.png"
+    }
+  },
+  "chrome_url_overrides": {
+    "newtab": "newtab/index.html"
+  },
+  "chromium:background": {
+    "service_worker": "background.ts"
+  },
+  "firefox:background": {
+    "scripts": [
+      "background.ts"
+    ]
+  },
+  "omnibox": {
+    "keyword": "go"
+  },
+  "chromium:permissions": [
+    "storage"
+  ],
+  "firefox:permissions": [
+    "storage"
+  ]
+}
