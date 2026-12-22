@@ -1,0 +1,36 @@
+{
+  "title": "Reading trail",
+  "tags": [
+    "side-panel",
+    "sidebar",
+    "reading",
+    "history",
+    "tabs",
+    "typescript"
+  ],
+  "difficulty": "intermediate",
+  "timeToFirstSuccessMinutes": 2,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Click the toolbar button to open the trail panel",
+    "Open a Wikipedia article and follow a few links, some in new tabs"
+  ],
+  "useCases": [
+    "Find your way back through a long research session on Wikipedia or the docs",
+    "See which page led to which, across tabs",
+    "Starting point for a side panel fed by webNavigation and tab events in the background"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "A side panel that draws the trail of pages you followed while reading, as a tree you can click to jump back.",
+  "makeItYours": [
+    "Add an Export button that saves the trail as a Markdown outline with links.",
+    "Keep one trail per day and add a day picker at the top of the panel.",
+    "Only record pages on the sites I list in a settings page."
+  ],
+  "selectors": null,
+  "standIn": null,
+  "standInUrl": null,
+  "target": "Wikipedia",
+  "shelf": "purpose",
+  "builtWith": "mcp"
+}

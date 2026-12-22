@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page notes</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <img class="logo" src="../images/icon-48.png" alt="" width="28" height="28" />
+      <h1>Page notes</h1>
+      <span id="saved" class="saved" role="status"></span>
+    </header>
+    <p id="unsupported" class="empty" hidden>
+      Notes work on web pages. Open a page to write one.
+    </p>
+    <main id="editor" class="editor">
+      <label for="page-note">
+        This page
+        <span id="page-address" class="address"></span>
+      </label>
+      <textarea id="page-note" rows="7" placeholder="A note about this page..."></textarea>
+      <label for="site-note">
+        Everywhere on
+        <span id="site-address" class="address"></span>
+      </label>
+      <textarea id="site-note" rows="4" placeholder="A note for the whole site..."></textarea>
+      <section id="others-section" hidden>
+        <h2>Other pages with notes on this site</h2>
+        <ul id="others"></ul>
+      </section>
+    </main>
+    <script src="./scripts.ts"></script>
+  </body>
+</html>

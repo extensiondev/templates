@@ -1,0 +1,35 @@
+{
+  "title": "Tab tree",
+  "tags": [
+    "side-panel",
+    "sidebar",
+    "tabs",
+    "productivity",
+    "typescript"
+  ],
+  "difficulty": "beginner",
+  "timeToFirstSuccessMinutes": 2,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Click the toolbar button to open the tree",
+    "Open a few links in new tabs and watch them nest under the page that opened them"
+  ],
+  "useCases": [
+    "See which tab opened which when a research session sprawls",
+    "Close a tab together with every tab it opened",
+    "Starting point for a side panel that mirrors live tab events"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "A side panel that lists the window's tabs as a tree, each tab under the tab that opened it, with click to switch and close.",
+  "makeItYours": [
+    "Add a search box at the top that filters the tree by tab title or address.",
+    "Show the number of tabs under each collapsed branch next to its title.",
+    "Add a Move to new window button that moves a tab and the tabs it opened together."
+  ],
+  "selectors": null,
+  "standIn": null,
+  "standInUrl": null,
+  "target": null,
+  "shelf": "purpose",
+  "builtWith": "mcp"
+}

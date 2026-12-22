@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-22T11:09:36.335Z",
+  "generatedAt": "2026-12-22T11:09:49.410Z",
   "templates": [
     {
       "slug": "ai-chat-companion",
@@ -1668,6 +1668,111 @@
       "moreStandIns": []
     },
     {
+      "slug": "page-notes",
+      "name": "page-notes",
+      "title": "Page notes",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "A side panel that keeps a note for the page you are on and one for the whole site, with a count on the toolbar button.",
+      "uiContext": [
+        "sidebar",
+        "action",
+        "background"
+      ],
+      "surfaces": [
+        "action",
+        "sidebar",
+        "background"
+      ],
+      "entrypoints": [
+        "sidebar/index.html",
+        "background.ts"
+      ],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "tsconfig.json",
+        "extension.config.js"
+      ],
+      "hasBackground": true,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [
+        "storage",
+        "tabs",
+        "sidePanel"
+      ],
+      "host_permissions": [],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "side-panel",
+        "sidebar",
+        "notes",
+        "docs",
+        "typescript"
+      ],
+      "difficulty": "beginner",
+      "timeToFirstSuccessMinutes": 2,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the extension",
+        "Open a page on developer.mozilla.org and click the toolbar button",
+        "Type a note for the page and one for the site, then come back to see them"
+      ],
+      "useCases": [
+        "Keep your own notes beside the docs pages you return to",
+        "See from the toolbar button which pages already have a note",
+        "Starting point for a side panel that follows the active tab and a per-tab badge"
+      ],
+      "docsUrl": "https://docs.extension.dev/",
+      "files": [
+        "templates/page-notes/extension.config.js",
+        "templates/page-notes/src/background.ts",
+        "templates/page-notes/src/images/icon-128.png",
+        "templates/page-notes/src/images/icon-16.png",
+        "templates/page-notes/src/images/icon-32.png",
+        "templates/page-notes/src/images/icon-48.png",
+        "templates/page-notes/src/manifest.json",
+        "templates/page-notes/src/notes.ts",
+        "templates/page-notes/src/sidebar/index.html",
+        "templates/page-notes/src/sidebar/scripts.ts",
+        "templates/page-notes/src/sidebar/styles.css"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": "templates/page-notes/screenshot.png",
+      "icon": "templates/page-notes/src/images/icon-128.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/page-notes",
+      "purpose": "A side panel that keeps a note for the page you are on and one for the whole site, with a count on the toolbar button.",
+      "makeItYours": [
+        "Add an Export button that downloads every note as one Markdown file grouped by site.",
+        "Let me tag notes and filter the other pages on this site by tag.",
+        "Show a small dot in the page's corner when it has a note, with a content script."
+      ],
+      "selectors": null,
+      "standIn": null,
+      "standInUrl": null,
+      "target": "MDN",
+      "shelf": "purpose",
+      "builtWith": "mcp",
+      "standInSha256": null,
+      "opensOnStandIn": false,
+      "moreStandIns": []
+    },
+    {
       "slug": "pull-request-helper",
       "name": "pull-request-helper",
       "title": "Pull Request Helper",
@@ -1765,6 +1870,113 @@
       "builtWith": "claude-app",
       "standInSha256": "082decdb3f062b2f048bc3147ab6f969d97d9ffc0201fd618ff6bf525cc68963",
       "opensOnStandIn": true,
+      "moreStandIns": []
+    },
+    {
+      "slug": "reading-trail",
+      "name": "reading-trail",
+      "title": "Reading trail",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "A side panel that draws the trail of pages you followed while reading, as a tree you can click to jump back.",
+      "uiContext": [
+        "sidebar",
+        "action",
+        "background"
+      ],
+      "surfaces": [
+        "action",
+        "sidebar",
+        "background"
+      ],
+      "entrypoints": [
+        "sidebar/index.html",
+        "background.ts"
+      ],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "tsconfig.json",
+        "extension.config.js"
+      ],
+      "hasBackground": true,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [
+        "storage",
+        "tabs",
+        "webNavigation",
+        "sidePanel"
+      ],
+      "host_permissions": [],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "side-panel",
+        "sidebar",
+        "reading",
+        "history",
+        "tabs",
+        "typescript"
+      ],
+      "difficulty": "intermediate",
+      "timeToFirstSuccessMinutes": 2,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the extension",
+        "Click the toolbar button to open the trail panel",
+        "Open a Wikipedia article and follow a few links, some in new tabs"
+      ],
+      "useCases": [
+        "Find your way back through a long research session on Wikipedia or the docs",
+        "See which page led to which, across tabs",
+        "Starting point for a side panel fed by webNavigation and tab events in the background"
+      ],
+      "docsUrl": "https://docs.extension.dev/",
+      "files": [
+        "templates/reading-trail/extension.config.js",
+        "templates/reading-trail/src/background.ts",
+        "templates/reading-trail/src/images/icon-128.png",
+        "templates/reading-trail/src/images/icon-16.png",
+        "templates/reading-trail/src/images/icon-32.png",
+        "templates/reading-trail/src/images/icon-48.png",
+        "templates/reading-trail/src/manifest.json",
+        "templates/reading-trail/src/sidebar/index.html",
+        "templates/reading-trail/src/sidebar/scripts.ts",
+        "templates/reading-trail/src/sidebar/styles.css",
+        "templates/reading-trail/src/trail.ts"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": "templates/reading-trail/screenshot.png",
+      "icon": "templates/reading-trail/src/images/icon-128.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/reading-trail",
+      "purpose": "A side panel that draws the trail of pages you followed while reading, as a tree you can click to jump back.",
+      "makeItYours": [
+        "Add an Export button that saves the trail as a Markdown outline with links.",
+        "Keep one trail per day and add a day picker at the top of the panel.",
+        "Only record pages on the sites I list in a settings page."
+      ],
+      "selectors": null,
+      "standIn": null,
+      "standInUrl": null,
+      "target": "Wikipedia",
+      "shelf": "purpose",
+      "builtWith": "mcp",
+      "standInSha256": null,
+      "opensOnStandIn": false,
       "moreStandIns": []
     },
     {
@@ -1964,6 +2176,111 @@
         "Add a 1 month choice to the Close tabs older than select.",
         "Group mail.google.com and docs.google.com together under google.com.",
         "Also list and tidy the tabs of every open window, not only the current one."
+      ],
+      "selectors": null,
+      "standIn": null,
+      "standInUrl": null,
+      "target": null,
+      "shelf": "purpose",
+      "builtWith": "mcp",
+      "standInSha256": null,
+      "opensOnStandIn": false,
+      "moreStandIns": []
+    },
+    {
+      "slug": "tab-tree",
+      "name": "tab-tree",
+      "title": "Tab tree",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "A side panel that lists the window's tabs as a tree, each tab under the tab that opened it, with click to switch and close.",
+      "uiContext": [
+        "sidebar",
+        "action",
+        "background"
+      ],
+      "surfaces": [
+        "action",
+        "sidebar",
+        "background"
+      ],
+      "entrypoints": [
+        "sidebar/index.html",
+        "background.ts"
+      ],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "tsconfig.json",
+        "extension.config.js"
+      ],
+      "hasBackground": true,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [
+        "storage",
+        "tabs",
+        "sidePanel"
+      ],
+      "host_permissions": [],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "side-panel",
+        "sidebar",
+        "tabs",
+        "productivity",
+        "typescript"
+      ],
+      "difficulty": "beginner",
+      "timeToFirstSuccessMinutes": 2,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the extension",
+        "Click the toolbar button to open the tree",
+        "Open a few links in new tabs and watch them nest under the page that opened them"
+      ],
+      "useCases": [
+        "See which tab opened which when a research session sprawls",
+        "Close a tab together with every tab it opened",
+        "Starting point for a side panel that mirrors live tab events"
+      ],
+      "docsUrl": "https://docs.extension.dev/",
+      "files": [
+        "templates/tab-tree/extension.config.js",
+        "templates/tab-tree/src/background.ts",
+        "templates/tab-tree/src/images/icon-128.png",
+        "templates/tab-tree/src/images/icon-16.png",
+        "templates/tab-tree/src/images/icon-32.png",
+        "templates/tab-tree/src/images/icon-48.png",
+        "templates/tab-tree/src/manifest.json",
+        "templates/tab-tree/src/sidebar/index.html",
+        "templates/tab-tree/src/sidebar/scripts.ts",
+        "templates/tab-tree/src/sidebar/styles.css",
+        "templates/tab-tree/src/tree.ts"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": "templates/tab-tree/screenshot.png",
+      "icon": "templates/tab-tree/src/images/icon-128.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/tab-tree",
+      "purpose": "A side panel that lists the window's tabs as a tree, each tab under the tab that opened it, with click to switch and close.",
+      "makeItYours": [
+        "Add a search box at the top that filters the tree by tab title or address.",
+        "Show the number of tabs under each collapsed branch next to its title.",
+        "Add a Move to new window button that moves a tab and the tabs it opened together."
       ],
       "selectors": null,
       "standIn": null,

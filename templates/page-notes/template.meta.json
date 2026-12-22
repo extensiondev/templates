@@ -1,0 +1,35 @@
+{
+  "title": "Page notes",
+  "tags": [
+    "side-panel",
+    "sidebar",
+    "notes",
+    "docs",
+    "typescript"
+  ],
+  "difficulty": "beginner",
+  "timeToFirstSuccessMinutes": 2,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Open a page on developer.mozilla.org and click the toolbar button",
+    "Type a note for the page and one for the site, then come back to see them"
+  ],
+  "useCases": [
+    "Keep your own notes beside the docs pages you return to",
+    "See from the toolbar button which pages already have a note",
+    "Starting point for a side panel that follows the active tab and a per-tab badge"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "A side panel that keeps a note for the page you are on and one for the whole site, with a count on the toolbar button.",
+  "makeItYours": [
+    "Add an Export button that downloads every note as one Markdown file grouped by site.",
+    "Let me tag notes and filter the other pages on this site by tag.",
+    "Show a small dot in the page's corner when it has a note, with a content script."
+  ],
+  "selectors": null,
+  "standIn": null,
+  "standInUrl": null,
+  "target": "MDN",
+  "shelf": "purpose",
+  "builtWith": "mcp"
+}
