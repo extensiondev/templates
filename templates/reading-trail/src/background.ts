@@ -59,18 +59,19 @@ chrome.webNavigation.onCommitted.addListener((details) => {
 
     if (details.transitionType === 'reload' || here?.url === details.url) return false
 
-    if (backOrForward) {
+    const parent =
+      trail.pendingParent[tabId] ??
+      (FOLLOWED.has(details.transitionType) && here ? here.id : null)
+
+    if (backOrForward || parent === null) {
       const known = [...trail.nodes].reverse().find((node) => node.url === details.url)
 
       if (known) {
         trail.current[tabId] = known.id
+        delete trail.pendingParent[tabId]
         return
       }
     }
-
-    const parent =
-      trail.pendingParent[tabId] ??
-      (FOLLOWED.has(details.transitionType) && here ? here.id : null)
     const node = {
       id: trail.nextId,
       url: details.url,

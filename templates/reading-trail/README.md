@@ -16,7 +16,7 @@ The trail is saved in the browser's extension storage (`storage.local`, never sy
 
 | File | What it does |
 | --- | --- |
-| `src/background.ts` | Builds the trail: a followed link becomes a child of the page it was on, a link opened in a new tab a child of the page that opened it, and a typed address a new root. Back and forward move to the page already in the tree. |
+| `src/background.ts` | Builds the trail: a followed link becomes a child of the page it was on, a link opened in a new tab a child of the page that opened it, and a typed address a new root. Back, forward and opening a page already in the tree move to that page instead of adding it again. |
 | `src/trail.ts` | The shape of the trail in `storage.local` and the 300 page cap. |
 | `src/sidebar/` | The panel: the tree, the pause switch and "New trail". Clicking a page focuses its open tab or opens it again. |
 
