@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json.schemastore.org/chrome-manifest.json",
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Explain this code",
+  "description": "A side panel that explains the GitHub file, pull request or code selection you are reading, using your own Anthropic API key.",
+  "firefox:browser_specific_settings": {
+    "gecko": {
+      "id": "{af8803c0-fcff-49fb-8c74-b167b2001797}",
+      "strict_min_version": "127.0"
+    }
+  },
+  "icons": {
+    "16": "images/icon-16.png",
+    "32": "images/icon-32.png",
+    "48": "images/icon-48.png",
+    "128": "images/icon-128.png"
+  },
+  "action": {
+    "default_title": "Explain this code",
+    "default_icon": {
+      "16": "images/icon-16.png",
+      "32": "images/icon-32.png",
+      "48": "images/icon-48.png",
+      "128": "images/icon-128.png"
+    }
+  },
+  "chromium:side_panel": {
+    "default_path": "sidebar/index.html"
+  },
+  "firefox:sidebar_action": {
+    "default_panel": "sidebar/index.html",
+    "default_title": "Explain this code",
+    "default_icon": "images/icon-32.png",
+    "open_at_install": false
+  },
+  "options_ui": {
+    "page": "options/index.html",
+    "open_in_tab": true
+  },
+  "chromium:background": {
+    "service_worker": "background.ts"
+  },
+  "firefox:background": {
+    "scripts": [
+      "background.ts"
+    ]
+  },
+  "chromium:permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "sidePanel"
+  ],
+  "firefox:permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://api.anthropic.com/*"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Claim check",
+  "tags": [
+    "ai",
+    "side-panel",
+    "wikipedia",
+    "research",
+    "options",
+    "typescript"
+  ],
+  "difficulty": "intermediate",
+  "timeToFirstSuccessMinutes": 3,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Open Settings from the side panel and paste your Anthropic API key",
+    "Open a Wikipedia article, click the toolbar button and press Find claims"
+  ],
+  "useCases": [
+    "See at a glance which claims in an article have no citation next to them",
+    "Jump from a claim in the panel to the sentence on the page",
+    "Starting point for a side panel that asks a model for JSON and checks the answer against the page"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "A side panel that lists the main claims of the page you read and marks those with no source, using your own Anthropic API key.",
+  "makeItYours": [
+    "Add a Copy button that copies the claims with no source as a list I can paste into a talk page.",
+    "Also mark a claim when its citation points to a source older than ten years.",
+    "Remember the claims found for each article and show the date I checked it."
+  ],
+  "selectors": null,
+  "standIn": null,
+  "standInUrl": null,
+  "target": "Wikipedia",
+  "shelf": "purpose",
+  "builtWith": "mcp"
+}

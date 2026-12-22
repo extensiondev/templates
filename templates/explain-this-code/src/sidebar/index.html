@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Explain this code</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <img class="logo" src="../images/icon-48.png" alt="" width="28" height="28" />
+      <h1>Explain this code</h1>
+      <button id="settings" class="link" type="button">Settings</button>
+    </header>
+    <p id="setup" class="notice" hidden>
+      No API key yet. Add your Anthropic API key in
+      <button id="open-options" class="link" type="button">Settings</button>
+      to start.
+    </p>
+    <main class="controls">
+      <p class="hint">
+        Open a file or a pull request's changed files on GitHub, or select
+        some code, then press Explain.
+      </p>
+      <button id="explain" class="primary" type="button">Explain</button>
+      <form id="question-form">
+        <label for="question">Ask about this code</label>
+        <textarea id="question" rows="3" placeholder="Where does this function get its input from?" required></textarea>
+        <button id="ask" class="primary" type="submit">Ask</button>
+      </form>
+      <p id="status" role="status"></p>
+    </main>
+    <section id="answer-section" aria-live="polite" hidden>
+      <div class="answers-head">
+        <h2>Answers</h2>
+        <button id="clear" class="link" type="button">Clear</button>
+      </div>
+      <ol id="answers"></ol>
+    </section>
+    <script src="./scripts.ts"></script>
+  </body>
+</html>

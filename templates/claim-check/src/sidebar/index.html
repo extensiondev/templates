@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Claim check</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <img class="logo" src="../images/icon-48.png" alt="" width="28" height="28" />
+      <h1>Claim check</h1>
+      <button id="settings" class="link" type="button">Settings</button>
+    </header>
+    <p id="setup" class="notice" hidden>
+      No API key yet. Add your Anthropic API key in
+      <button id="open-options" class="link" type="button">Settings</button>
+      to start.
+    </p>
+    <main class="controls">
+      <p class="hint">
+        Lists the page's main claims and marks the ones with no source cited
+        next to them. It does not say whether a claim is true.
+      </p>
+      <button id="check" class="primary" type="button">Find claims</button>
+      <label class="toggle">
+        <input id="only-unsourced" type="checkbox" />
+        Show only claims with no source
+      </label>
+      <p id="status" role="status"></p>
+    </main>
+    <section id="answer-section" aria-live="polite" hidden>
+      <div class="answers-head">
+        <h2 id="summary">Claims</h2>
+        <button id="clear" class="link" type="button">Clear</button>
+      </div>
+      <ol id="claims"></ol>
+    </section>
+    <script src="./scripts.ts"></script>
+  </body>
+</html>

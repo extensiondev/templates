@@ -1,0 +1,36 @@
+{
+  "title": "Explain this paper",
+  "tags": [
+    "ai",
+    "side-panel",
+    "arxiv",
+    "research",
+    "options",
+    "typescript"
+  ],
+  "difficulty": "beginner",
+  "timeToFirstSuccessMinutes": 3,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Open Settings from the side panel and paste your Anthropic API key",
+    "Open a paper on arxiv.org, click the toolbar button and press Explain"
+  ],
+  "useCases": [
+    "Get a plain explanation of a research paper before reading it in full",
+    "Ask follow-up questions about a paper's method with your own Anthropic key",
+    "Starting point for a side panel that reads one site's page structure on a button press"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "A side panel that explains the arXiv paper you are reading in plain words and answers follow-ups, using your own Anthropic API key.",
+  "makeItYours": [
+    "Add a Glossary button that lists every technical term in the paper with a one-line meaning.",
+    "Keep a reading list of the papers I explained, with the date and the arXiv link, in the side panel.",
+    "Read the paper's HTML version when I am on its abstract page, so the explanation covers the whole text."
+  ],
+  "selectors": null,
+  "standIn": null,
+  "standInUrl": null,
+  "target": "arXiv",
+  "shelf": "purpose",
+  "builtWith": "mcp"
+}

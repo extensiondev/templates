@@ -1,0 +1,36 @@
+{
+  "title": "Explain this code",
+  "tags": [
+    "ai",
+    "side-panel",
+    "github",
+    "code",
+    "options",
+    "typescript"
+  ],
+  "difficulty": "beginner",
+  "timeToFirstSuccessMinutes": 3,
+  "firstSteps": [
+    "Run npm run dev to open a browser with the extension",
+    "Open Settings from the side panel and paste your Anthropic API key",
+    "Open a file on github.com, click the toolbar button and press Explain"
+  ],
+  "useCases": [
+    "Understand an unfamiliar file on GitHub before changing it",
+    "Ask how a pull request's changes fit together with your own Anthropic key",
+    "Starting point for a side panel that reads code or a selection on a button press"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "A side panel that explains the GitHub file, pull request or code selection you are reading, using your own Anthropic API key.",
+  "makeItYours": [
+    "Add an Explain like I'm new button that also defines every library and pattern the code uses.",
+    "Read the files the open file imports from the same repository and add them to the prompt.",
+    "Keep the last explanation for each file path and show it again when I come back to that file."
+  ],
+  "selectors": null,
+  "standIn": null,
+  "standInUrl": null,
+  "target": "GitHub",
+  "shelf": "purpose",
+  "builtWith": "mcp"
+}

@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-21T22:35:07.153Z",
+  "generatedAt": "2026-12-22T11:09:36.335Z",
   "templates": [
     {
       "slug": "ai-chat-companion",
@@ -230,6 +230,124 @@
       "standIn": null,
       "standInUrl": null,
       "target": null,
+      "shelf": "purpose",
+      "builtWith": "mcp",
+      "standInSha256": null,
+      "opensOnStandIn": false,
+      "moreStandIns": []
+    },
+    {
+      "slug": "claim-check",
+      "name": "claim-check",
+      "title": "Claim check",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "A side panel that lists the main claims of the page you read and marks those with no source, using your own Anthropic API key.",
+      "uiContext": [
+        "sidebar",
+        "action",
+        "options",
+        "background"
+      ],
+      "surfaces": [
+        "action",
+        "sidebar",
+        "options",
+        "background"
+      ],
+      "entrypoints": [
+        "sidebar/index.html",
+        "options/index.html",
+        "background.ts"
+      ],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "tsconfig.json",
+        "extension.config.js"
+      ],
+      "hasBackground": true,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [
+        "storage",
+        "activeTab",
+        "scripting",
+        "sidePanel"
+      ],
+      "host_permissions": [
+        "https://api.anthropic.com/*"
+      ],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "ai",
+        "side-panel",
+        "wikipedia",
+        "research",
+        "options",
+        "typescript"
+      ],
+      "difficulty": "intermediate",
+      "timeToFirstSuccessMinutes": 3,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the extension",
+        "Open Settings from the side panel and paste your Anthropic API key",
+        "Open a Wikipedia article, click the toolbar button and press Find claims"
+      ],
+      "useCases": [
+        "See at a glance which claims in an article have no citation next to them",
+        "Jump from a claim in the panel to the sentence on the page",
+        "Starting point for a side panel that asks a model for JSON and checks the answer against the page"
+      ],
+      "docsUrl": "https://docs.extension.dev/",
+      "files": [
+        "templates/claim-check/extension.config.js",
+        "templates/claim-check/src/anthropic.ts",
+        "templates/claim-check/src/background.ts",
+        "templates/claim-check/src/claims.ts",
+        "templates/claim-check/src/images/icon-128.png",
+        "templates/claim-check/src/images/icon-16.png",
+        "templates/claim-check/src/images/icon-32.png",
+        "templates/claim-check/src/images/icon-48.png",
+        "templates/claim-check/src/manifest.json",
+        "templates/claim-check/src/options/index.html",
+        "templates/claim-check/src/options/scripts.ts",
+        "templates/claim-check/src/options/styles.css",
+        "templates/claim-check/src/page.ts",
+        "templates/claim-check/src/settings.ts",
+        "templates/claim-check/src/sidebar/index.html",
+        "templates/claim-check/src/sidebar/scripts.ts",
+        "templates/claim-check/src/sidebar/styles.css"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": "templates/claim-check/screenshot.png",
+      "icon": "templates/claim-check/src/images/icon-128.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/claim-check",
+      "purpose": "A side panel that lists the main claims of the page you read and marks those with no source, using your own Anthropic API key.",
+      "makeItYours": [
+        "Add a Copy button that copies the claims with no source as a list I can paste into a talk page.",
+        "Also mark a claim when its citation points to a source older than ten years.",
+        "Remember the claims found for each article and show the date I checked it."
+      ],
+      "selectors": null,
+      "standIn": null,
+      "standInUrl": null,
+      "target": "Wikipedia",
       "shelf": "purpose",
       "builtWith": "mcp",
       "standInSha256": null,
@@ -554,6 +672,240 @@
       "shelf": "purpose",
       "builtWith": "mcp",
       "standInSha256": "ad06ea7459d1321d6f196931005f24f22456a05262d7f1e39d64577713f21cd6",
+      "opensOnStandIn": false,
+      "moreStandIns": []
+    },
+    {
+      "slug": "explain-this-code",
+      "name": "explain-this-code",
+      "title": "Explain this code",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "A side panel that explains the GitHub file, pull request or code selection you are reading, using your own Anthropic API key.",
+      "uiContext": [
+        "sidebar",
+        "action",
+        "options",
+        "background"
+      ],
+      "surfaces": [
+        "action",
+        "sidebar",
+        "options",
+        "background"
+      ],
+      "entrypoints": [
+        "sidebar/index.html",
+        "options/index.html",
+        "background.ts"
+      ],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "tsconfig.json",
+        "extension.config.js"
+      ],
+      "hasBackground": true,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [
+        "storage",
+        "activeTab",
+        "scripting",
+        "sidePanel"
+      ],
+      "host_permissions": [
+        "https://api.anthropic.com/*"
+      ],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "ai",
+        "side-panel",
+        "github",
+        "code",
+        "options",
+        "typescript"
+      ],
+      "difficulty": "beginner",
+      "timeToFirstSuccessMinutes": 3,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the extension",
+        "Open Settings from the side panel and paste your Anthropic API key",
+        "Open a file on github.com, click the toolbar button and press Explain"
+      ],
+      "useCases": [
+        "Understand an unfamiliar file on GitHub before changing it",
+        "Ask how a pull request's changes fit together with your own Anthropic key",
+        "Starting point for a side panel that reads code or a selection on a button press"
+      ],
+      "docsUrl": "https://docs.extension.dev/",
+      "files": [
+        "templates/explain-this-code/extension.config.js",
+        "templates/explain-this-code/src/anthropic.ts",
+        "templates/explain-this-code/src/background.ts",
+        "templates/explain-this-code/src/code.ts",
+        "templates/explain-this-code/src/images/icon-128.png",
+        "templates/explain-this-code/src/images/icon-16.png",
+        "templates/explain-this-code/src/images/icon-32.png",
+        "templates/explain-this-code/src/images/icon-48.png",
+        "templates/explain-this-code/src/manifest.json",
+        "templates/explain-this-code/src/options/index.html",
+        "templates/explain-this-code/src/options/scripts.ts",
+        "templates/explain-this-code/src/options/styles.css",
+        "templates/explain-this-code/src/settings.ts",
+        "templates/explain-this-code/src/sidebar/index.html",
+        "templates/explain-this-code/src/sidebar/scripts.ts",
+        "templates/explain-this-code/src/sidebar/styles.css"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": "templates/explain-this-code/screenshot.png",
+      "icon": "templates/explain-this-code/src/images/icon-128.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/explain-this-code",
+      "purpose": "A side panel that explains the GitHub file, pull request or code selection you are reading, using your own Anthropic API key.",
+      "makeItYours": [
+        "Add an Explain like I'm new button that also defines every library and pattern the code uses.",
+        "Read the files the open file imports from the same repository and add them to the prompt.",
+        "Keep the last explanation for each file path and show it again when I come back to that file."
+      ],
+      "selectors": null,
+      "standIn": null,
+      "standInUrl": null,
+      "target": "GitHub",
+      "shelf": "purpose",
+      "builtWith": "mcp",
+      "standInSha256": null,
+      "opensOnStandIn": false,
+      "moreStandIns": []
+    },
+    {
+      "slug": "explain-this-paper",
+      "name": "explain-this-paper",
+      "title": "Explain this paper",
+      "version": "1.0.0",
+      "manifest_version": 3,
+      "description": "A side panel that explains the arXiv paper you are reading in plain words and answers follow-ups, using your own Anthropic API key.",
+      "uiContext": [
+        "sidebar",
+        "action",
+        "options",
+        "background"
+      ],
+      "surfaces": [
+        "action",
+        "sidebar",
+        "options",
+        "background"
+      ],
+      "entrypoints": [
+        "sidebar/index.html",
+        "options/index.html",
+        "background.ts"
+      ],
+      "uiFramework": "",
+      "css": "css",
+      "configFiles": [
+        "tsconfig.json",
+        "extension.config.js"
+      ],
+      "hasBackground": true,
+      "hasEnv": false,
+      "setup": {
+        "packageManager": "pnpm",
+        "scripts": {
+          "dev": "extension dev",
+          "build": "extension build"
+        },
+        "env": {
+          "hasEnvExample": false,
+          "hasEnv": false
+        }
+      },
+      "permissions": [
+        "storage",
+        "activeTab",
+        "scripting",
+        "sidePanel"
+      ],
+      "host_permissions": [
+        "https://api.anthropic.com/*"
+      ],
+      "optional_permissions": [],
+      "featured": false,
+      "tags": [
+        "ai",
+        "side-panel",
+        "arxiv",
+        "research",
+        "options",
+        "typescript"
+      ],
+      "difficulty": "beginner",
+      "timeToFirstSuccessMinutes": 3,
+      "firstSteps": [
+        "Run npm run dev to open a browser with the extension",
+        "Open Settings from the side panel and paste your Anthropic API key",
+        "Open a paper on arxiv.org, click the toolbar button and press Explain"
+      ],
+      "useCases": [
+        "Get a plain explanation of a research paper before reading it in full",
+        "Ask follow-up questions about a paper's method with your own Anthropic key",
+        "Starting point for a side panel that reads one site's page structure on a button press"
+      ],
+      "docsUrl": "https://docs.extension.dev/",
+      "files": [
+        "templates/explain-this-paper/extension.config.js",
+        "templates/explain-this-paper/src/anthropic.ts",
+        "templates/explain-this-paper/src/background.ts",
+        "templates/explain-this-paper/src/images/icon-128.png",
+        "templates/explain-this-paper/src/images/icon-16.png",
+        "templates/explain-this-paper/src/images/icon-32.png",
+        "templates/explain-this-paper/src/images/icon-48.png",
+        "templates/explain-this-paper/src/manifest.json",
+        "templates/explain-this-paper/src/options/index.html",
+        "templates/explain-this-paper/src/options/scripts.ts",
+        "templates/explain-this-paper/src/options/styles.css",
+        "templates/explain-this-paper/src/paper.ts",
+        "templates/explain-this-paper/src/settings.ts",
+        "templates/explain-this-paper/src/sidebar/index.html",
+        "templates/explain-this-paper/src/sidebar/scripts.ts",
+        "templates/explain-this-paper/src/sidebar/styles.css"
+      ],
+      "browsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "screenshot": "templates/explain-this-paper/screenshot.png",
+      "icon": "templates/explain-this-paper/src/images/icon-128.png",
+      "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/explain-this-paper",
+      "purpose": "A side panel that explains the arXiv paper you are reading in plain words and answers follow-ups, using your own Anthropic API key.",
+      "makeItYours": [
+        "Add a Glossary button that lists every technical term in the paper with a one-line meaning.",
+        "Keep a reading list of the papers I explained, with the date and the arXiv link, in the side panel.",
+        "Read the paper's HTML version when I am on its abstract page, so the explanation covers the whole text."
+      ],
+      "selectors": null,
+      "standIn": null,
+      "standInUrl": null,
+      "target": "arXiv",
+      "shelf": "purpose",
+      "builtWith": "mcp",
+      "standInSha256": null,
       "opensOnStandIn": false,
       "moreStandIns": []
     },

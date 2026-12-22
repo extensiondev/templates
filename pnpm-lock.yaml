@@ -19,12 +19,24 @@ importers:
         version: 0.0.287
       extension:
         specifier: 4.4.5
-        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0)
+        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0(postcss@8.5.23))
       typescript:
         specifier: 7.0.2
         version: 7.0.2
 
   templates/ask-this-page:
+    devDependencies:
+      '@types/chrome':
+        specifier: 0.0.287
+        version: 0.0.287
+      extension:
+        specifier: 4.4.5
+        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0)
+      typescript:
+        specifier: 7.0.2
+        version: 7.0.2
+
+  templates/claim-check:
     devDependencies:
       '@types/chrome':
         specifier: 0.0.287
@@ -72,6 +84,30 @@ importers:
         specifier: 7.0.2
         version: 7.0.2
 
+  templates/explain-this-code:
+    devDependencies:
+      '@types/chrome':
+        specifier: 0.0.287
+        version: 0.0.287
+      extension:
+        specifier: 4.4.5
+        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0)
+      typescript:
+        specifier: 7.0.2
+        version: 7.0.2
+
+  templates/explain-this-paper:
+    devDependencies:
+      '@types/chrome':
+        specifier: 0.0.287
+        version: 0.0.287
+      extension:
+        specifier: 4.4.5
+        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0)
+      typescript:
+        specifier: 7.0.2
+        version: 7.0.2
+
   templates/focus-gate:
     devDependencies:
       '@types/chrome':
@@ -103,7 +139,7 @@ importers:
         version: 0.0.287
       extension:
         specifier: 4.4.5
-        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0(postcss@8.5.23))
+        version: 4.4.5(svelte@5.61.0)(typescript@7.0.2)(webpack@5.113.0)
       typescript:
         specifier: 7.0.2
         version: 7.0.2
