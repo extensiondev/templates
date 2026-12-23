@@ -179,7 +179,9 @@ What the Publish API cannot set, typed once on Partner Center:
 
 - Bundle identifier: TODO com.example.my-extension
   <!-- Reverse DNS, permanent once the first build reaches App Store
-  Connect. -->
+  Connect. This line is a note for people: extension.dev reads the bundle
+  id from the Safari store settings, else from browser.safari.bundleId in
+  extension.config.js at the built commit, so set it there too. -->
 - Review contact name: TODO
 - Review contact email: TODO
 - Review contact phone: TODO
