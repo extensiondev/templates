@@ -31,5 +31,6 @@
   "standInUrl": "https://www.youtube.com/watch?v=sourdough-start",
   "target": "YouTube",
   "shelf": "purpose",
-  "builtWith": "claude-app"
+  "builtWith": "claude-app",
+  "heroOrder": 3
 }

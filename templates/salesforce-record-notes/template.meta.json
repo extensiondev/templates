@@ -25,5 +25,6 @@
   "standInUrl": "https://extension-dev-sample.lightning.force.com/lightning/r/Account/001Dn00000Stnd1AAA/view",
   "target": "Salesforce",
   "shelf": "purpose",
-  "builtWith": "mcp"
+  "builtWith": "mcp",
+  "heroOrder": 5
 }

@@ -35,7 +35,8 @@ const PURPOSE_KEYS = [
   'standInUrl',
   'target',
   'shelf',
-  'builtWith'
+  'builtWith',
+  'heroOrder'
 ]
 
 const TITLE_TOKEN_MAP = {
@@ -640,6 +641,7 @@ export interface TemplateMeta {
   target: string | null
   shelf: TemplateShelf
   builtWith: TemplateBuiltWith
+  heroOrder: number | null
 }
 
 export interface TemplatesMetaV2 {
@@ -655,6 +657,17 @@ declare const templatesMeta: TemplatesMetaV2
 export default templatesMeta
 `
 
+function heroOrderProblems(templates) {
+  const places = templates
+    .filter((entry) => entry.heroOrder !== null)
+    .map((entry) => entry.heroOrder)
+    .sort((a, b) => a - b)
+
+  return places.every((place, index) => place === index + 1)
+    ? []
+    : [`heroOrder must number the hero templates 1 to ${places.length} with no gap or repeat (got ${places.join(', ')})`]
+}
+
 function main() {
   const dirs = listTemplateDirs()
 
@@ -667,6 +680,8 @@ function main() {
   const templates = dirs
     .map((dir) => buildTemplateEntry(dir, problems))
     .filter(Boolean)
+
+  problems.push(...heroOrderProblems(templates))
 
   if (problems.length) {
     console.error(

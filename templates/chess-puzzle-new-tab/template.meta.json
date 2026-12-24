@@ -31,5 +31,6 @@
   "standInUrl": null,
   "target": "Lichess",
   "shelf": "purpose",
-  "builtWith": "mcp"
+  "builtWith": "mcp",
+  "heroOrder": 2
 }
