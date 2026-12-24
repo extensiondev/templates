@@ -63,6 +63,7 @@ scripts/                the catalog generator, the checks and the build
 | `target` | The site the template works on, such as `YouTube`, or `null` when it works on any page. |
 | `shelf` | `purpose` or `theme`. |
 | `builtWith` | The extension.dev product that made it: `mcp`, `code`, `claude-app` or `chatgpt-app`. |
+| `heroOrder` | Optional. The template's place, from 1, in the templates.extension.dev hero carousel; `null` when it is not there. Places run 1 to n with no gap. |
 
 ## Work on the templates
 

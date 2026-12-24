@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-22T11:09:52.278Z",
+  "generatedAt": "2026-12-24T16:37:41.696Z",
   "templates": [
     {
       "slug": "ai-chat-companion",
@@ -117,6 +117,7 @@
       "target": null,
       "shelf": "purpose",
       "builtWith": "claude-app",
+      "heroOrder": null,
       "standInSha256": null,
       "opensOnStandIn": false,
       "moreStandIns": []
@@ -232,6 +233,7 @@
       "target": null,
       "shelf": "purpose",
       "builtWith": "mcp",
+      "heroOrder": null,
       "standInSha256": null,
       "opensOnStandIn": false,
       "moreStandIns": []
@@ -336,6 +338,7 @@
       "target": "Lichess",
       "shelf": "purpose",
       "builtWith": "mcp",
+      "heroOrder": 2,
       "standInSha256": null,
       "opensOnStandIn": false,
       "moreStandIns": []
@@ -454,6 +457,7 @@
       "target": "Wikipedia",
       "shelf": "purpose",
       "builtWith": "mcp",
+      "heroOrder": null,
       "standInSha256": null,
       "opensOnStandIn": false,
       "moreStandIns": []
@@ -557,6 +561,7 @@
       "target": "YouTube",
       "shelf": "purpose",
       "builtWith": "mcp",
+      "heroOrder": null,
       "standInSha256": "2e677a73974da89fcdb4d94635210be1628fc1e3ba6bd10e16703a827acb6a12",
       "opensOnStandIn": false,
       "moreStandIns": []
@@ -662,6 +667,7 @@
       "target": null,
       "shelf": "purpose",
       "builtWith": "claude-app",
+      "heroOrder": null,
       "standInSha256": null,
       "opensOnStandIn": false,
       "moreStandIns": []
@@ -775,6 +781,7 @@
       "target": "Reddit",
       "shelf": "purpose",
       "builtWith": "mcp",
+      "heroOrder": 4,
       "standInSha256": "ad06ea7459d1321d6f196931005f24f22456a05262d7f1e39d64577713f21cd6",
       "opensOnStandIn": false,
       "moreStandIns": []
@@ -892,6 +899,7 @@
       "target": "GitHub",
       "shelf": "purpose",
       "builtWith": "mcp",
+      "heroOrder": null,
       "standInSha256": null,
       "opensOnStandIn": false,
       "moreStandIns": []
@@ -1009,6 +1017,7 @@
       "target": "arXiv",
       "shelf": "purpose",
       "builtWith": "mcp",
+      "heroOrder": null,
       "standInSha256": null,
       "opensOnStandIn": false,
       "moreStandIns": []
@@ -1121,6 +1130,7 @@
       "target": null,
       "shelf": "purpose",
       "builtWith": "claude-app",
+      "heroOrder": null,
       "standInSha256": null,
       "opensOnStandIn": false,
       "moreStandIns": []
@@ -1223,6 +1233,7 @@
       "target": null,
       "shelf": "purpose",
       "builtWith": "mcp",
+      "heroOrder": null,
       "standInSha256": "df45ad9b43560deff8861287d2471ebd0f25b3f003f7e99c713bab57a86ecad1",
       "opensOnStandIn": false,
       "moreStandIns": []
@@ -1330,6 +1341,7 @@
       "target": "Gmail",
       "shelf": "purpose",
       "builtWith": "mcp",
+      "heroOrder": null,
       "standInSha256": "6a9f4652a05f40c106105e45f391e335df0e295587761ba1a5139de8f0f9f322",
       "opensOnStandIn": true,
       "moreStandIns": []
@@ -1433,6 +1445,7 @@
       "target": null,
       "shelf": "purpose",
       "builtWith": "mcp",
+      "heroOrder": null,
       "standInSha256": null,
       "opensOnStandIn": false,
       "moreStandIns": []
@@ -1536,6 +1549,7 @@
       "target": null,
       "shelf": "purpose",
       "builtWith": "mcp",
+      "heroOrder": null,
       "standInSha256": "ee9fd601d072e970ab4838fe22ea5c3836d402eef43b2c14363c8a803a191df5",
       "opensOnStandIn": false,
       "moreStandIns": []
@@ -1652,6 +1666,7 @@
       "target": "Hacker News",
       "shelf": "purpose",
       "builtWith": "mcp",
+      "heroOrder": null,
       "standInSha256": "6914c1e54ffe0b2f17368f26374c981a0d88e3b17862c2fadc5ca44bd8781628",
       "opensOnStandIn": false,
       "moreStandIns": []
@@ -1764,6 +1779,7 @@
       "target": null,
       "shelf": "purpose",
       "builtWith": "mcp",
+      "heroOrder": null,
       "standInSha256": null,
       "opensOnStandIn": false,
       "moreStandIns": []
@@ -1870,6 +1886,7 @@
       "target": "LinkedIn",
       "shelf": "purpose",
       "builtWith": "mcp",
+      "heroOrder": null,
       "standInSha256": "01f0344580033908871ee6a54f747a4235f691deb89802b5afa6a33ea26e4303",
       "opensOnStandIn": true,
       "moreStandIns": []
@@ -1975,6 +1992,7 @@
       "target": "MDN",
       "shelf": "purpose",
       "builtWith": "mcp",
+      "heroOrder": null,
       "standInSha256": null,
       "opensOnStandIn": false,
       "moreStandIns": []
@@ -2075,6 +2093,7 @@
       "target": "GitHub",
       "shelf": "purpose",
       "builtWith": "claude-app",
+      "heroOrder": 1,
       "standInSha256": "082decdb3f062b2f048bc3147ab6f969d97d9ffc0201fd618ff6bf525cc68963",
       "opensOnStandIn": true,
       "moreStandIns": []
@@ -2182,6 +2201,7 @@
       "target": "Wikipedia",
       "shelf": "purpose",
       "builtWith": "mcp",
+      "heroOrder": null,
       "standInSha256": null,
       "opensOnStandIn": false,
       "moreStandIns": []
@@ -2290,6 +2310,7 @@
       "target": "Salesforce",
       "shelf": "purpose",
       "builtWith": "mcp",
+      "heroOrder": 5,
       "standInSha256": "783bc04b71701a0d21359cb5db350b120ea474a3bc53102d17df2863c9954b8d",
       "opensOnStandIn": false,
       "moreStandIns": []
@@ -2390,6 +2411,7 @@
       "target": null,
       "shelf": "purpose",
       "builtWith": "mcp",
+      "heroOrder": null,
       "standInSha256": null,
       "opensOnStandIn": false,
       "moreStandIns": []
@@ -2495,6 +2517,7 @@
       "target": null,
       "shelf": "purpose",
       "builtWith": "mcp",
+      "heroOrder": null,
       "standInSha256": null,
       "opensOnStandIn": false,
       "moreStandIns": []
@@ -2578,6 +2601,7 @@
       "target": null,
       "shelf": "theme",
       "builtWith": "mcp",
+      "heroOrder": null,
       "standInSha256": null,
       "opensOnStandIn": false,
       "moreStandIns": []
@@ -2685,6 +2709,7 @@
       "target": "Jira and Zendesk",
       "shelf": "purpose",
       "builtWith": "mcp",
+      "heroOrder": null,
       "standInSha256": "33c373617f3e68be928ae592370d8f9c6dda918104d4435e8d494b325b3ea350",
       "opensOnStandIn": true,
       "moreStandIns": [
@@ -2797,6 +2822,7 @@
       "target": null,
       "shelf": "purpose",
       "builtWith": "claude-app",
+      "heroOrder": null,
       "standInSha256": null,
       "opensOnStandIn": false,
       "moreStandIns": []
@@ -2908,6 +2934,7 @@
       "target": "YouTube",
       "shelf": "purpose",
       "builtWith": "claude-app",
+      "heroOrder": 3,
       "standInSha256": "059f324ad0c0feb93f1dea1aec2fdc22337a1d8a50df1ecc4ab36cd4676a8bf6",
       "opensOnStandIn": false,
       "moreStandIns": []

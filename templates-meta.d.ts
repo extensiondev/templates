@@ -63,6 +63,7 @@ export interface TemplateMeta {
   target: string | null
   shelf: TemplateShelf
   builtWith: TemplateBuiltWith
+  heroOrder: number | null
 }
 
 export interface TemplatesMetaV2 {

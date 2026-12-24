@@ -208,6 +208,10 @@ export function purposeMetaProblems(templateDir, meta) {
     problems.push(`"target" must be null or the site name (got ${JSON.stringify(meta.target)})`)
   }
 
+  if ('heroOrder' in meta && !(Number.isInteger(meta.heroOrder) && meta.heroOrder > 0)) {
+    problems.push(`"heroOrder" must be a whole number from 1, the template's place in the hero carousel (got ${JSON.stringify(meta.heroOrder)})`)
+  }
+
   if (meta.shelf === 'theme' && meta.selectors !== null) {
     problems.push('a theme has no selectors file, so "selectors" must be null')
   }

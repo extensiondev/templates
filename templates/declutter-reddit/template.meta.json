@@ -31,5 +31,6 @@
   "standInUrl": "https://www.reddit.com/r/extension_dev_samples/comments/sample0/were_side_projects_simpler_with_one_script_tag/",
   "target": "Reddit",
   "shelf": "purpose",
-  "builtWith": "mcp"
+  "builtWith": "mcp",
+  "heroOrder": 4
 }
