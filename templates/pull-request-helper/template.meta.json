@@ -31,6 +31,6 @@
   "standInUrl": "https://github.com/extension-dev--sample/invoices/pull/42/files",
   "target": "GitHub",
   "shelf": "purpose",
-  "builtWith": "claude-app",
+  "builtWith": null,
   "heroOrder": 1
 }

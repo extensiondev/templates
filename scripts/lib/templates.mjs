@@ -19,7 +19,7 @@ export const SKIP_DIRS = new Set([
 ])
 
 export const SHELVES = ['purpose', 'theme']
-export const BUILT_WITH = ['mcp', 'code', 'claude-app', 'chatgpt-app']
+export const BUILT_WITH = ['mcp', 'chatgpt-app']
 
 export function listTemplateDirs() {
   if (!fs.existsSync(TEMPLATES_DIR)) return []
@@ -155,8 +155,8 @@ export function purposeMetaProblems(templateDir, meta) {
     problems.push(`"shelf" must be one of ${SHELVES.join(', ')}`)
   }
 
-  if (!BUILT_WITH.includes(meta.builtWith)) {
-    problems.push(`"builtWith" must be one of ${BUILT_WITH.join(', ')}`)
+  if (meta.builtWith !== null && !BUILT_WITH.includes(meta.builtWith)) {
+    problems.push(`"builtWith" must be one of ${BUILT_WITH.join(', ')} or null`)
   }
 
   for (const key of ['selectors', 'standIn']) {
