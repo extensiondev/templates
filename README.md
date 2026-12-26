@@ -31,7 +31,7 @@ extension.dev's own purpose templates and themes. Each template does one job wel
 
 ## Create from a template
 
-Start from a template on [code.extension.dev](https://code.extension.dev) or from the console at [extension.dev](https://www.extension.dev). Either one copies the template into a new project of yours. A public create link is coming later.
+Start from a template in the console at [extension.dev](https://www.extension.dev). It copies the template into a new project of yours. A public create link is coming later.
 
 ## Layout
 
@@ -62,7 +62,7 @@ scripts/                the catalog generator, the checks and the build
 | `opensOnStandIn` | `true` when the template works only on a page, with no popup, side panel, new tab or devtools panel, so a preview opens on its stand-in. The generator works it out from the manifest. |
 | `target` | The site the template works on, such as `YouTube`, or `null` when it works on any page. |
 | `shelf` | `purpose` or `theme`. |
-| `builtWith` | The extension.dev product that made it: `mcp`, `code`, `claude-app` or `chatgpt-app`. |
+| `builtWith` | The extension.dev product that made it, `mcp` or `chatgpt-app`, or `null`. |
 | `heroOrder` | Optional. The template's place, from 1, in the templates.extension.dev hero carousel; `null` when it is not there. Places run 1 to n with no gap. |
 
 ## Work on the templates

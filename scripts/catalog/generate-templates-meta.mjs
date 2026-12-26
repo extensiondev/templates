@@ -580,7 +580,7 @@ const DTS = `export type TemplateDifficulty = 'beginner' | 'intermediate' | 'adv
 
 export type TemplateShelf = 'purpose' | 'theme'
 
-export type TemplateBuiltWith = 'mcp' | 'code' | 'claude-app' | 'chatgpt-app'
+export type TemplateBuiltWith = 'mcp' | 'chatgpt-app'
 
 export interface TemplateIntegrity {
   sha256: string
@@ -640,7 +640,7 @@ export interface TemplateMeta {
   moreStandIns: {standIn: string; standInUrl: string; standInSha256: string}[]
   target: string | null
   shelf: TemplateShelf
-  builtWith: TemplateBuiltWith
+  builtWith: TemplateBuiltWith | null
   heroOrder: number | null
 }
 
