@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pull Request Helper</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <img
+        class="logo"
+        src="../images/icon.png"
+        alt=""
+        width="40"
+        height="40"
+      />
+      <div>
+        <h1>Pull Request Helper</h1>
+        <p class="lede">Files you marked as reviewed, per pull request.</p>
+      </div>
+    </header>
+    <ul id="pulls"></ul>
+    <p id="empty" class="empty" hidden>
+      Open the Files changed tab of a GitHub pull request and tick a file to
+      start.
+    </p>
+    <p class="footer"><span id="summary">Loading...</span></p>
+    <script src="./scripts.ts"></script>
+  </body>
+</html>

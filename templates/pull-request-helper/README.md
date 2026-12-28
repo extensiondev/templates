@@ -2,7 +2,7 @@
 
 > Lists the changed files on a GitHub pull request and lets you mark each one as reviewed.
 
-A browser extension template with one job. Open a pull request's Files changed tab on github.com and a small panel in the corner lists every changed file. Tick a file once you have read it; the progress bar and the count show how far through the review you are, and Go scrolls to a file's diff. Your ticks are saved per pull request, so they are still there when you come back.
+A browser extension template with one job. Open a pull request's Files changed tab on github.com and a small panel in the corner lists every changed file. Tick a file once you have read it; the progress bar and the count show how far through the review you are, and Go scrolls to a file's diff. Your ticks are saved per pull request, so they are still there when you come back, and the toolbar popup lists every pull request you have started reviewing with a link back to its files.
 
 It is written in TypeScript on Manifest V3 and builds for Chrome, Firefox and Edge with [Extension.js](https://extension.js.org).
 
@@ -15,9 +15,10 @@ The content script runs only on `github.com`, and shows the panel only on pull r
 | File | What it does |
 | --- | --- |
 | `src/selectors.ts` | The GitHub selectors and attributes that carry a changed file's path, and the pull request URL pattern. The only file to change when GitHub changes its markup. |
-| `src/reviewed.ts` | Reads and writes the reviewed paths for one pull request in `chrome.storage.local`. |
+| `src/reviewed.ts` | Reads and writes the reviewed paths for one pull request in `chrome.storage.local`, and lists every pull request that has some. |
 | `src/content/scripts.ts` | Finds the changed files, draws the panel and keeps it in step as GitHub loads more diffs or moves to another page. |
 | `src/content/styles.css` | The panel's look, every rule scoped under `#pull-request-helper` so it cannot restyle GitHub. |
+| `src/action/` | The toolbar popup: each pull request with reviewed files, how many, and a link to its Files changed tab. It updates while open. |
 
 GitHub moves between pages without a full load and draws long diffs in parts, so the content script watches the page and re-reads the file list at most twice a second. The list is stored under `reviewed:<owner>/<repo>#<number>`.
 
