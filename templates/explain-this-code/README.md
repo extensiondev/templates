@@ -1,4 +1,4 @@
-# Explain this code
+# Code help for GitHub
 
 > A side panel that explains the GitHub file, pull request or code selection you are reading, using your own Anthropic API key.
 

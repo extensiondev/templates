@@ -20,7 +20,7 @@ Last updated: 2026-12-22
 section per extra language, headed "## Listing (pt-BR)" with that folder's
 language code and holding the same Name, Summary and Description lines. -->
 
-- Name: Explain this paper
+- Name: Reader for arXiv
   <!-- The store title, 100 characters at most on every store. -->
 - Summary: Explains the arXiv paper you are reading in plain words and answers
   follow-ups, using your own Anthropic API key.

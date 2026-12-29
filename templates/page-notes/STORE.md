@@ -20,7 +20,7 @@ Last updated: 2026-12-22
 section per extra language, headed "## Listing (pt-BR)" with that folder's
 language code and holding the same Name, Summary and Description lines. -->
 
-- Name: Page notes
+- Name: Notes for any page
   <!-- The store title, 100 characters at most on every store. -->
 - Summary: Keeps a note for the page you are on and one for the whole site, with a
   count on the toolbar button.

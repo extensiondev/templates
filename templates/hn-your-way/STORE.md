@@ -20,7 +20,7 @@ Last updated: 2026-12-17
 section per extra language, headed "## Listing (pt-BR)" with that folder's
 language code and holding the same Name, Summary and Description lines. -->
 
-- Name: Hacker News, your way
+- Name: Filters for Hacker News
   <!-- The store title, 100 characters at most on every store. -->
 - Summary: Mutes Hacker News stories by keyword or domain, highlights the
   ones you watch, and lets you collapse any top level comment thread.

@@ -1,4 +1,4 @@
-# Pull Request Helper
+# Reviews for GitHub
 
 > Lists the changed files on a GitHub pull request and lets you mark each one as reviewed.
 

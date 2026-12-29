@@ -3,12 +3,12 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-28T22:43:29.756Z",
+  "generatedAt": "2026-12-29T15:31:43.567Z",
   "templates": [
     {
       "slug": "ai-chat-companion",
       "name": "ai-chat-companion",
-      "title": "AI Chat Companion",
+      "title": "Chat about any page",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "A side panel chat about the current page, using your own API key for the AI provider you pick.",
@@ -125,7 +125,7 @@
     {
       "slug": "ask-this-page",
       "name": "ask-this-page",
-      "title": "Ask this page",
+      "title": "Ask any page",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "A side panel that summarizes the page you are on or answers your questions about it, using your own Anthropic API key.",
@@ -346,7 +346,7 @@
     {
       "slug": "claim-check",
       "name": "claim-check",
-      "title": "Claim check",
+      "title": "Fact-check Wikipedia",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "A side panel that lists the main claims of the page you read and marks those with no source, using your own Anthropic API key.",
@@ -465,7 +465,7 @@
     {
       "slug": "clean-up-youtube",
       "name": "clean-up-youtube",
-      "title": "Clean Up YouTube",
+      "title": "Cleanup for YouTube",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "Hides YouTube Shorts, the suggested videos sidebar and comments, with three switches in a popup.",
@@ -789,7 +789,7 @@
     {
       "slug": "explain-this-code",
       "name": "explain-this-code",
-      "title": "Explain this code",
+      "title": "Code help for GitHub",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "A side panel that explains the GitHub file, pull request or code selection you are reading, using your own Anthropic API key.",
@@ -907,7 +907,7 @@
     {
       "slug": "explain-this-paper",
       "name": "explain-this-paper",
-      "title": "Explain this paper",
+      "title": "Reader for arXiv",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "A side panel that explains the arXiv paper you are reading in plain words and answers follow-ups, using your own Anthropic API key.",
@@ -1025,7 +1025,7 @@
     {
       "slug": "focus-gate",
       "name": "focus-gate",
-      "title": "Focus Gate",
+      "title": "Block distractions",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "Puts a short countdown gate in front of the sites you list, with a popup switch to turn focus on or off.",
@@ -1138,7 +1138,7 @@
     {
       "slug": "form-replay",
       "name": "form-replay",
-      "title": "Form Replay",
+      "title": "Refill any form",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "Records the values of a form on the current page and fills them back later on the same site, from a popup.",
@@ -1241,7 +1241,7 @@
     {
       "slug": "gmail-quick-replies",
       "name": "gmail-quick-replies",
-      "title": "Gmail Quick Replies",
+      "title": "Replies for Gmail",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "Adds a Quick replies button to Gmail's reply box that inserts your saved snippets at the cursor.",
@@ -1349,7 +1349,7 @@
     {
       "slug": "go-links",
       "name": "go-links",
-      "title": "Go links",
+      "title": "Make go links",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "Opens short go links from the address bar: type go and a name, and the new tab page lists, searches and edits your links.",
@@ -1453,7 +1453,7 @@
     {
       "slug": "hide-private-data",
       "name": "hide-private-data",
-      "title": "Hide Private Data",
+      "title": "Hide private data",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "Hides emails, phone numbers and card numbers on every page behind one switch in a popup.",
@@ -1557,7 +1557,7 @@
     {
       "slug": "hn-your-way",
       "name": "hn-your-way",
-      "title": "Hacker News, your way",
+      "title": "Filters for Hacker News",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "Mutes Hacker News stories by keyword or domain, highlights the ones you watch, and lets you collapse any top level comment thread.",
@@ -1674,7 +1674,7 @@
     {
       "slug": "license-check",
       "name": "license-check",
-      "title": "License Check",
+      "title": "Check license keys",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "Checks a license key against your own server and unlocks a paid feature in the popup, with a demo mode that needs no account.",
@@ -1787,7 +1787,7 @@
     {
       "slug": "linkedin-profile-notes",
       "name": "linkedin-profile-notes",
-      "title": "LinkedIn Profile Notes",
+      "title": "Notes for LinkedIn",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "Adds private notes and tags to LinkedIn profiles, kept in your browser and exportable as JSON.",
@@ -1894,7 +1894,7 @@
     {
       "slug": "page-notes",
       "name": "page-notes",
-      "title": "Page notes",
+      "title": "Notes for any page",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "A side panel that keeps a note for the page you are on and one for the whole site, with a count on the toolbar button.",
@@ -2000,7 +2000,7 @@
     {
       "slug": "pull-request-helper",
       "name": "pull-request-helper",
-      "title": "Pull Request Helper",
+      "title": "Reviews for GitHub",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "Lists the changed files on a GitHub pull request and lets you mark each one as reviewed.",
@@ -2107,7 +2107,7 @@
     {
       "slug": "reading-trail",
       "name": "reading-trail",
-      "title": "Reading trail",
+      "title": "Reading trail for Wikipedia",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "A side panel that draws the trail of pages you followed while reading, as a tree you can click to jump back.",
@@ -2215,7 +2215,7 @@
     {
       "slug": "salesforce-record-notes",
       "name": "salesforce-record-notes",
-      "title": "Salesforce Record Notes",
+      "title": "Notes for Salesforce",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "Keeps a private note for each Salesforce record in a side panel, saved only in your browser.",
@@ -2324,7 +2324,7 @@
     {
       "slug": "tab-tidy",
       "name": "tab-tidy",
-      "title": "Tab tidy",
+      "title": "Tidy your tabs",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "Lists the current window's tabs by site, closes duplicate and unused tabs, and groups tabs by site into tab groups.",
@@ -2425,7 +2425,7 @@
     {
       "slug": "tab-tree",
       "name": "tab-tree",
-      "title": "Tab tree",
+      "title": "See tabs as a tree",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "A side panel that lists the window's tabs as a tree, each tab under the tab that opened it, with click to switch and close.",
@@ -2531,7 +2531,7 @@
     {
       "slug": "theme",
       "name": "theme",
-      "title": "Browser Theme",
+      "title": "Paint your browser",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "A starter browser theme: change the colors in src/manifest.json.",
@@ -2615,7 +2615,7 @@
     {
       "slug": "ticket-actions",
       "name": "ticket-actions",
-      "title": "Ticket Actions",
+      "title": "Ticket shortcuts",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "Adds an action bar to Jira and Zendesk tickets: copy a Markdown link or a short summary, or open the ticket in a new tab.",
@@ -2729,7 +2729,7 @@
     {
       "slug": "word-saver",
       "name": "word-saver",
-      "title": "Word Saver",
+      "title": "Save words you read",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "Saves a word you select on any page with its sentence, and lists your words in a popup with search, CSV export and delete.",
@@ -2836,7 +2836,7 @@
     {
       "slug": "youtube-notes",
       "name": "youtube-notes",
-      "title": "YouTube Notes and Transcript",
+      "title": "Notes for YouTube",
       "version": "1.0.0",
       "manifest_version": 3,
       "description": "Shows a YouTube video's transcript in a side panel and keeps timestamped notes for each video.",

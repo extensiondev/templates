@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/chrome-manifest.json",
   "manifest_version": 3,
   "version": "1.0.0",
-  "name": "Explain this paper",
+  "name": "Reader for arXiv",
   "description": "A side panel that explains the arXiv paper you are reading in plain words and answers follow-ups, using your own Anthropic API key.",
   "firefox:browser_specific_settings": {
     "gecko": {

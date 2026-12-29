@@ -1,4 +1,4 @@
-# Word Saver
+# Save words you read
 
 > Saves a word you select on any page with its sentence, and lists your words in a popup with search, CSV export and delete.
 

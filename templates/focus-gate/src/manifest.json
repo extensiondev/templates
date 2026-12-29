@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/chrome-manifest.json",
   "manifest_version": 3,
   "version": "1.0.0",
-  "name": "Focus Gate",
+  "name": "Block distractions",
   "description": "Puts a short countdown gate in front of the sites you list, with a popup switch to turn focus on or off.",
   "firefox:browser_specific_settings": {
     "gecko": {

@@ -1,4 +1,4 @@
-# Explain this paper
+# Reader for arXiv
 
 > A side panel that explains the arXiv paper you are reading in plain words and answers follow-ups, using your own Anthropic API key.
 

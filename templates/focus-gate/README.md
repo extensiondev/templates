@@ -1,4 +1,4 @@
-# Focus Gate
+# Block distractions
 
 > Puts a short countdown gate in front of the sites you list, with a popup switch to turn focus on or off.
 

@@ -20,7 +20,7 @@ Last updated: 2026-12-17
 section per extra language, headed "## Listing (pt-BR)" with that folder's
 language code and holding the same Name, Summary and Description lines. -->
 
-- Name: Form Replay
+- Name: Refill any form
   <!-- The store title, 100 characters at most on every store. -->
 - Summary: Records the values of a form on the current page and fills them
   back later on the same site, from a popup.

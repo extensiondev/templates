@@ -20,7 +20,7 @@ Last updated: 2026-12-16
 section per extra language, headed "## Listing (pt-BR)" with that folder's
 language code and holding the same Name, Summary and Description lines. -->
 
-- Name: Focus Gate
+- Name: Block distractions
   <!-- The store title, 100 characters at most on every store. -->
 - Summary: Puts a short countdown gate in front of the sites you list, with a
   popup switch to turn focus on or off.

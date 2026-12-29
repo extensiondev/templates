@@ -1,4 +1,4 @@
-# Clean Up YouTube
+# Cleanup for YouTube
 
 > Hides YouTube Shorts, the suggested videos sidebar and comments, with three switches in a popup.
 

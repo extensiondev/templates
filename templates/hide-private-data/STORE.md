@@ -20,7 +20,7 @@ Last updated: 2026-12-16
 section per extra language, headed "## Listing (pt-BR)" with that folder's
 language code and holding the same Name, Summary and Description lines. -->
 
-- Name: Hide Private Data
+- Name: Hide private data
   <!-- The store title, 100 characters at most on every store. -->
 - Summary: Hides emails, phone numbers and card numbers on every page behind
   one switch in a popup.

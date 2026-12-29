@@ -20,7 +20,7 @@ Last updated: 2026-12-17
 section per extra language, headed "## Listing (pt-BR)" with that folder's
 language code and holding the same Name, Summary and Description lines. -->
 
-- Name: Tab tidy
+- Name: Tidy your tabs
   <!-- The store title, 100 characters at most on every store. -->
 - Summary: Lists the current window's tabs by site, closes duplicate and
   unused tabs, and groups tabs by site into tab groups.

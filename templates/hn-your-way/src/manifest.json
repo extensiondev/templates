@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/chrome-manifest.json",
   "manifest_version": 3,
   "version": "1.0.0",
-  "name": "Hacker News, your way",
+  "name": "Filters for Hacker News",
   "description": "Mutes Hacker News stories by keyword or domain, highlights the ones you watch, and lets you collapse any top level comment thread.",
   "firefox:browser_specific_settings": {
     "gecko": {

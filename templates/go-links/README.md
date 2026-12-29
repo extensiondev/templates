@@ -1,4 +1,4 @@
-# Go links
+# Make go links
 
 > Opens short go links from the address bar: type go and a name, and the new tab page lists, searches and edits your links.
 

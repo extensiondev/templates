@@ -20,7 +20,7 @@ Last updated: 2026-12-22
 section per extra language, headed "## Listing (pt-BR)" with that folder's
 language code and holding the same Name, Summary and Description lines. -->
 
-- Name: Tab tree
+- Name: See tabs as a tree
   <!-- The store title, 100 characters at most on every store. -->
 - Summary: Lists the window's tabs as a tree, each tab under the tab that opened it,
   with click to switch and close.

@@ -20,7 +20,7 @@ Last updated: 2026-12-17
 section per extra language, headed "## Listing (pt-BR)" with that folder's
 language code and holding the same Name, Summary and Description lines. -->
 
-- Name: Ask this page
+- Name: Ask any page
   <!-- The store title, 100 characters at most on every store. -->
 - Summary: Summarizes the page you are on or answers questions about it,
   using your own Anthropic API key.

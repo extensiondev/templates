@@ -1,5 +1,5 @@
 {
-  "title": "Gmail Quick Replies",
+  "title": "Replies for Gmail",
   "tags": ["gmail", "content-script", "options", "typescript"],
   "difficulty": "beginner",
   "timeToFirstSuccessMinutes": 2,

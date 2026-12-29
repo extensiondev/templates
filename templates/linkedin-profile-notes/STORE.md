@@ -20,7 +20,7 @@ Last updated: 2026-12-17
 section per extra language, headed "## Listing (pt-BR)" with that folder's
 language code and holding the same Name, Summary and Description lines. -->
 
-- Name: LinkedIn Profile Notes
+- Name: Notes for LinkedIn
   <!-- The store title, 100 characters at most on every store. -->
 - Summary: Adds private notes and tags to LinkedIn profiles, kept in your
   browser and exportable as JSON.

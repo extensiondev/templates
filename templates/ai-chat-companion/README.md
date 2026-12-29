@@ -1,4 +1,4 @@
-# AI Chat Companion
+# Chat about any page
 
 > A side panel chat about the current page, using your own API key for the AI provider you pick.
 

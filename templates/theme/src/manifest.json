@@ -8,7 +8,7 @@
       "id": "{b56ab398-b7fd-4224-9166-1c1a1511a446}"
     }
   },
-  "name": "Theme",
+  "name": "Paint your browser",
   "description": "A starter browser theme: change the colors in src/manifest.json.",
   "icons": {
     "16": "images/icon-16.png",

@@ -1,5 +1,5 @@
 {
-  "title": "Word Saver",
+  "title": "Save words you read",
   "tags": ["language-learning", "content-script", "context-menu", "typescript"],
   "difficulty": "beginner",
   "timeToFirstSuccessMinutes": 2,

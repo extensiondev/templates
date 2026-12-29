@@ -20,7 +20,7 @@ Last updated: 2026-12-17
 section per extra language, headed "## Listing (pt-BR)" with that folder's
 language code and holding the same Name, Summary and Description lines. -->
 
-- Name: License Check
+- Name: Check license keys
   <!-- The store title, 100 characters at most on every store. -->
 - Summary: Checks a license key against your own server and unlocks a paid
   feature in the popup, with a demo mode that needs no account.

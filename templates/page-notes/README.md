@@ -1,4 +1,4 @@
-# Page notes
+# Notes for any page
 
 > A side panel that keeps a note for the page you are on and one for the whole site, with a count on the toolbar button.
 

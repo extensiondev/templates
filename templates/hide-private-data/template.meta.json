@@ -1,5 +1,5 @@
 {
-  "title": "Hide Private Data",
+  "title": "Hide private data",
   "tags": ["privacy", "content-script", "popup", "typescript"],
   "difficulty": "beginner",
   "timeToFirstSuccessMinutes": 2,

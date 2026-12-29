@@ -20,7 +20,7 @@ Last updated: 2026-12-17
 section per extra language, headed "## Listing (pt-BR)" with that folder's
 language code and holding the same Name, Summary and Description lines. -->
 
-- Name: Salesforce Record Notes
+- Name: Notes for Salesforce
   <!-- The store title, 100 characters at most on every store. -->
 - Summary: Keeps a private note for each Salesforce record in a side panel,
   saved only in your browser.
