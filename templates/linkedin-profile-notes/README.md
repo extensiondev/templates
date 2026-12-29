@@ -1,4 +1,4 @@
-# LinkedIn Profile Notes
+# Notes for LinkedIn
 
 > Adds private notes and tags to LinkedIn profiles, kept in your browser and exportable as JSON.
 

@@ -1,4 +1,4 @@
-# License Check
+# Check license keys
 
 > Checks a license key against your own server and unlocks a paid feature in the popup, with a demo mode that needs no account.
 

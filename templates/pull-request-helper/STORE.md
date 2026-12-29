@@ -20,7 +20,7 @@ Last updated: 2026-12-16
 section per extra language, headed "## Listing (pt-BR)" with that folder's
 language code and holding the same Name, Summary and Description lines. -->
 
-- Name: Pull Request Helper
+- Name: Reviews for GitHub
   <!-- The store title, 100 characters at most on every store. -->
 - Summary: Lists the changed files on a GitHub pull request and lets you
   mark each one as reviewed.

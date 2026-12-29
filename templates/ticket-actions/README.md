@@ -1,4 +1,4 @@
-# Ticket Actions
+# Ticket shortcuts
 
 > Adds an action bar to Jira and Zendesk tickets: copy a Markdown link or a short summary, or open the ticket in a new tab.
 

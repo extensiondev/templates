@@ -1,4 +1,4 @@
-# Ask this page
+# Ask any page
 
 > A side panel that summarizes the page you are on or answers your questions about it, using your own Anthropic API key.
 

@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/chrome-manifest.json",
   "manifest_version": 3,
   "version": "1.0.0",
-  "name": "Go links",
+  "name": "Make go links",
   "description": "Opens short go links from the address bar: type go and a name, and the new tab page lists, searches and edits your links.",
   "firefox:browser_specific_settings": {
     "gecko": {

@@ -20,7 +20,7 @@ Last updated: 2026-12-16
 section per extra language, headed "## Listing (pt-BR)" with that folder's
 language code and holding the same Name, Summary and Description lines. -->
 
-- Name: YouTube Notes and Transcript
+- Name: Notes for YouTube
   <!-- The store title, 100 characters at most on every store. -->
 - Summary: Shows a YouTube video's transcript in a side panel and keeps
   timestamped notes for each video.

@@ -20,7 +20,7 @@ Last updated: 2026-12-22
 section per extra language, headed "## Listing (pt-BR)" with that folder's
 language code and holding the same Name, Summary and Description lines. -->
 
-- Name: Explain this code
+- Name: Code help for GitHub
   <!-- The store title, 100 characters at most on every store. -->
 - Summary: Explains the GitHub file, pull request or code selection you are reading,
   using your own Anthropic API key.

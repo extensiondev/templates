@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/chrome-manifest.json",
   "manifest_version": 3,
   "version": "1.0.0",
-  "name": "LinkedIn Profile Notes",
+  "name": "Notes for LinkedIn",
   "description": "Adds private notes and tags to LinkedIn profiles, kept in your browser and exportable as JSON.",
   "firefox:browser_specific_settings": {
     "gecko": {

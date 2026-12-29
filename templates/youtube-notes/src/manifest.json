@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/chrome-manifest.json",
   "manifest_version": 3,
   "version": "1.0.0",
-  "name": "YouTube Notes and Transcript",
+  "name": "Notes for YouTube",
   "description": "Shows a YouTube video's transcript in a side panel and keeps timestamped notes for each video.",
   "firefox:browser_specific_settings": {
     "gecko": {

@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/chrome-manifest.json",
   "manifest_version": 3,
   "version": "1.0.0",
-  "name": "Clean Up YouTube",
+  "name": "Cleanup for YouTube",
   "description": "Hides YouTube Shorts, the suggested videos sidebar and comments, with three switches in a popup.",
   "firefox:browser_specific_settings": {
     "gecko": {

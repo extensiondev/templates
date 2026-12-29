@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/chrome-manifest.json",
   "manifest_version": 3,
   "version": "1.0.0",
-  "name": "Claim check",
+  "name": "Fact-check Wikipedia",
   "description": "A side panel that lists the main claims of the page you read and marks those with no source, using your own Anthropic API key.",
   "firefox:browser_specific_settings": {
     "gecko": {

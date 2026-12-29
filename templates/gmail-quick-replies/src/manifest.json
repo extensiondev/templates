@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/chrome-manifest.json",
   "manifest_version": 3,
   "version": "1.0.0",
-  "name": "Gmail Quick Replies",
+  "name": "Replies for Gmail",
   "description": "Adds a Quick replies button to Gmail's reply box that inserts your saved snippets at the cursor.",
   "firefox:browser_specific_settings": {
     "gecko": {

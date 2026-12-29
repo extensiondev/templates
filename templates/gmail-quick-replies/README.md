@@ -1,4 +1,4 @@
-# Gmail Quick Replies
+# Replies for Gmail
 
 > Adds a Quick replies button to Gmail's reply box that inserts your saved snippets at the cursor.
 

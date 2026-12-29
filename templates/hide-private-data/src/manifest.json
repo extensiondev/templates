@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/chrome-manifest.json",
   "manifest_version": 3,
   "version": "1.0.0",
-  "name": "Hide Private Data",
+  "name": "Hide private data",
   "description": "Hides emails, phone numbers and card numbers on every page behind one switch in a popup.",
   "firefox:browser_specific_settings": {
     "gecko": {

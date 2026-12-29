@@ -20,7 +20,7 @@ Last updated: 2026-12-14
 section per extra language, headed "## Listing (pt-BR)" with that folder's
 language code and holding the same Name, Summary and Description lines. -->
 
-- Name: theme
+- Name: Paint your browser
   <!-- The store title, 100 characters at most on every store. -->
 - Summary: A clean light browser theme with a blue accent.
   <!-- Chrome's summary, 132 characters at most. It doubles as the Safari

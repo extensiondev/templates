@@ -1,4 +1,4 @@
-# YouTube Notes and Transcript
+# Notes for YouTube
 
 > Shows a YouTube video's transcript in a side panel and keeps timestamped notes for each video.
 

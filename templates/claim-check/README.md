@@ -1,4 +1,4 @@
-# Claim check
+# Fact-check Wikipedia
 
 > A side panel that lists the main claims of the page you read and marks those with no source, using your own Anthropic API key.
 

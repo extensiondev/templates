@@ -20,7 +20,7 @@ Last updated: 2026-12-14
 section per extra language, headed "## Listing (pt-BR)" with that folder's
 language code and holding the same Name, Summary and Description lines. -->
 
-- Name: Clean Up YouTube
+- Name: Cleanup for YouTube
   <!-- The store title, 100 characters at most on every store. -->
 - Summary: Hides YouTube Shorts, the suggested videos sidebar and comments, with
   three switches in a popup.

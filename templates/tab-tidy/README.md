@@ -1,4 +1,4 @@
-# Tab tidy
+# Tidy your tabs
 
 > Lists the current window's tabs by site, closes duplicate and unused tabs, and groups tabs by site into tab groups.
 

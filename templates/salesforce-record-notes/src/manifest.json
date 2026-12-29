@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/chrome-manifest.json",
   "manifest_version": 3,
   "version": "1.0.0",
-  "name": "Salesforce Record Notes",
+  "name": "Notes for Salesforce",
   "description": "Keeps a private note for each Salesforce record in a side panel, saved only in your browser.",
   "firefox:browser_specific_settings": {
     "gecko": {

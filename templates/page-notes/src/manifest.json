@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/chrome-manifest.json",
   "manifest_version": 3,
   "version": "1.0.0",
-  "name": "Page notes",
+  "name": "Notes for any page",
   "description": "A side panel that keeps a note for the page you are on and one for the whole site, with a count on the toolbar button.",
   "firefox:browser_specific_settings": {
     "gecko": {

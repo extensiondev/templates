@@ -1,5 +1,5 @@
 {
-  "title": "Clean Up YouTube",
+  "title": "Cleanup for YouTube",
   "tags": ["youtube", "content-script", "popup", "typescript"],
   "difficulty": "beginner",
   "timeToFirstSuccessMinutes": 2,

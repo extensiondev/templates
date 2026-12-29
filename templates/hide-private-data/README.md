@@ -1,4 +1,4 @@
-# Hide Private Data
+# Hide private data
 
 > Hides emails, phone numbers and card numbers on every page behind one switch in a popup.
 

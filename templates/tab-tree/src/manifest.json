@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/chrome-manifest.json",
   "manifest_version": 3,
   "version": "1.0.0",
-  "name": "Tab tree",
+  "name": "See tabs as a tree",
   "description": "A side panel that lists the window's tabs as a tree, each tab under the tab that opened it, with click to switch and close.",
   "firefox:browser_specific_settings": {
     "gecko": {

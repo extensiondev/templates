@@ -1,4 +1,4 @@
-# Reading trail
+# Reading trail for Wikipedia
 
 > A side panel that draws the trail of pages you followed while reading, as a tree you can click to jump back.
 

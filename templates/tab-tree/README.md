@@ -1,4 +1,4 @@
-# Tab tree
+# See tabs as a tree
 
 > A side panel that lists the window's tabs as a tree, each tab under the tab that opened it, with click to switch and close.
 

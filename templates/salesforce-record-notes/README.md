@@ -1,4 +1,4 @@
-# Salesforce Record Notes
+# Notes for Salesforce
 
 > Keeps a private note for each Salesforce record in a side panel, saved only in your browser.
 

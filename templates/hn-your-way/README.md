@@ -1,4 +1,4 @@
-# Hacker News, your way
+# Filters for Hacker News
 
 > Mutes Hacker News stories by keyword or domain, highlights the ones you watch, and lets you collapse any top level comment thread.
 

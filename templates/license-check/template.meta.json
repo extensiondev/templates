@@ -1,5 +1,5 @@
 {
-  "title": "License Check",
+  "title": "Check license keys",
   "tags": ["license", "paid", "options", "background", "popup", "typescript"],
   "difficulty": "intermediate",
   "timeToFirstSuccessMinutes": 3,

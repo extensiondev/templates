@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/chrome-manifest.json",
   "manifest_version": 3,
   "version": "1.0.0",
-  "name": "Pull Request Helper",
+  "name": "Reviews for GitHub",
   "description": "Lists the changed files on a GitHub pull request and lets you mark each one as reviewed.",
   "firefox:browser_specific_settings": {
     "gecko": {

@@ -20,7 +20,7 @@ Last updated: 2026-12-22
 section per extra language, headed "## Listing (pt-BR)" with that folder's
 language code and holding the same Name, Summary and Description lines. -->
 
-- Name: Go links
+- Name: Make go links
   <!-- The store title, 100 characters at most on every store. -->
 - Summary: Opens short go links from the address bar: type go and a name. The new tab
   page lists, searches and edits them.

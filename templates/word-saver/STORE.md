@@ -20,7 +20,7 @@ Last updated: 2026-12-16
 section per extra language, headed "## Listing (pt-BR)" with that folder's
 language code and holding the same Name, Summary and Description lines. -->
 
-- Name: Word Saver
+- Name: Save words you read
   <!-- The store title, 100 characters at most on every store. -->
 - Summary: Saves a word you select on any page with its sentence, and lists
   your words in a popup with search, CSV export and delete.

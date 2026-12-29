@@ -1,5 +1,5 @@
 {
-  "title": "Hacker News, your way",
+  "title": "Filters for Hacker News",
   "tags": ["news", "content-script", "popup", "options-page", "typescript"],
   "difficulty": "beginner",
   "timeToFirstSuccessMinutes": 3,
