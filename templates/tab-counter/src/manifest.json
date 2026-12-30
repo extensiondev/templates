@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Count your tabs",
+  "description": "Shows how many tabs are open in the current window on the toolbar button, with the count in a small popup.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{e5f6c5c3-fb5b-402d-a4d7-5296122c1372}",
+      "strict_min_version": "121.0"
+    }
+  },
+  "minimum_chrome_version": "121",
+  "icons": {
+    "16": "images/icon-16.png",
+    "32": "images/icon-32.png",
+    "48": "images/icon-48.png",
+    "64": "images/icon-64.png",
+    "128": "images/icon-128.png"
+  },
+  "action": {
+    "default_popup": "action/index.html",
+    "default_title": "Count your tabs",
+    "default_icon": {
+      "16": "images/icon-16.png",
+      "32": "images/icon-32.png",
+      "48": "images/icon-48.png",
+      "64": "images/icon-64.png",
+      "128": "images/icon-128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "scripts": ["background.js"]
+  }
+}

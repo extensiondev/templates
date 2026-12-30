@@ -21,8 +21,11 @@ extension.dev's own purpose templates and themes. Each template does one job wel
 | [hn-your-way](templates/hn-your-way) | purpose | Mutes Hacker News stories by keyword or domain, highlights the ones you watch, and lets you collapse any top level comment thread. |
 | [license-check](templates/license-check) | purpose | Checks a license key against your own server and unlocks a paid feature in the popup, with a demo mode that needs no account. |
 | [linkedin-profile-notes](templates/linkedin-profile-notes) | purpose | Adds private notes and tags to LinkedIn profiles, kept in your browser and exportable as JSON. |
+| [pause-distracting-sites](templates/pause-distracting-sites) | purpose | Puts a short countdown in front of the sites you list, with a popup switch to turn it on or off. No build step. |
 | [pull-request-helper](templates/pull-request-helper) | purpose | Lists the changed files on a GitHub pull request and lets you mark each one as reviewed. |
+| [quiet-youtube](templates/quiet-youtube) | purpose | Hides YouTube Shorts, the suggested videos and comments, with a switch for each in a popup. No build step. |
 | [salesforce-record-notes](templates/salesforce-record-notes) | purpose | Keeps a private note for each Salesforce record in a side panel, saved only in your browser. |
+| [tab-counter](templates/tab-counter) | purpose | Shows how many tabs are open in the current window on the toolbar button, with the count in a small popup. No build step. |
 | [tab-tidy](templates/tab-tidy) | purpose | Lists the current window's tabs by site, closes duplicate and unused tabs, and groups tabs by site into tab groups. |
 | [ticket-actions](templates/ticket-actions) | purpose | Adds an action bar to Jira and Zendesk tickets: copy a Markdown link or a short summary, or open the ticket in a new tab. |
 | [word-saver](templates/word-saver) | purpose | Saves a word you select on any page with its sentence, and lists your words in a popup with search, CSV export and delete. |
@@ -41,13 +44,19 @@ templates/<slug>/
   STORE.md              store listing material, with TODO lines the owner fills in
   template.meta.json    catalog fields, including the purpose fields below
   src/manifest.json     the extension's manifest
-  extension.config.js   Extension.js config
-  package.json          exact pinned dependencies
+  extension.config.js   Extension.js config (not in a no-build template)
+  package.json          exact pinned dependencies (not in a no-build template)
   screenshot.png        the picture the catalog shows
 templates-meta.json     the generated catalog every extension.dev surface reads
 templates-meta.d.ts     its TypeScript types
 scripts/                the catalog generator, the checks and the build
 ```
+
+A folder under `templates/` is a template when it holds a `package.json` or a `src/manifest.json`.
+
+### No-build templates
+
+A no-build template has no `package.json`: every file in its folder is one a browser loads as it is, so a person can change it from a chat and load `src/` with no install or build. Its folder holds only pages, stylesheets, scripts, images, fonts, JSON, Markdown and text files, with no dotfile, lockfile, `tsconfig.json`, `extension.config.*` or other `*.config.*` file, and its manifest uses no browser-prefixed keys, `key` or `update_url`. The rule in `scripts/lib/planable.mjs` is the one extension.dev uses to decide that a project's first edit needs no approval page, and the generator refuses a template with no `package.json` that breaks it. `pnpm run build:templates` builds such a template from a copy outside the repository, with the root's Extension.js.
 
 `templates-meta.json` uses the same version 2 schema as the Extension.js templates catalog, plus the fields below, read from each `template.meta.json`:
 
@@ -63,6 +72,7 @@ scripts/                the catalog generator, the checks and the build
 | `target` | The site the template works on, such as `YouTube`, or `null` when it works on any page. |
 | `shelf` | `purpose` or `theme`. |
 | `builtWith` | The extension.dev product that made it, `mcp` or `chatgpt-app`, or `null`. |
+| `planable` | `true` when every file in the template's folder passes the no-build rule above. The generator works it out from the files. |
 | `heroOrder` | Optional. The template's place, from 1, in the templates.extension.dev hero carousel; `null` when it is not there. Places run 1 to n with no gap. |
 
 ## Work on the templates

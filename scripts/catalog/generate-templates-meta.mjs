@@ -9,6 +9,7 @@ import {
   purposeMetaProblems,
   readJson
 } from '../lib/templates.mjs'
+import {isPlanable} from '../lib/planable.mjs'
 
 const REPO = 'extensiondev/templates'
 const OUT_FILE = path.join(ROOT, 'templates-meta.json')
@@ -513,6 +514,14 @@ function buildTemplateEntry(templateDir, problems) {
 
   for (const problem of metaProblems) problems.push(`${slug}: ${problem}`)
 
+  const planable = isPlanable(ROOT, templateDir)
+
+  if (!exists(path.join(templateDir, 'package.json')) && !planable) {
+    problems.push(
+      `${slug}: has no package.json, so every file must load in the browser as it is (see scripts/lib/planable.mjs)`
+    )
+  }
+
   const curated = pickCuratedMeta(rawMeta) || {}
   const purposeMeta = {}
 
@@ -528,7 +537,7 @@ function buildTemplateEntry(templateDir, problems) {
     slug,
     name: packageJson.name || slug,
     title: curated.title || prettifyTitle(slug),
-    version: packageJson.version || '0.0.1',
+    version: packageJson.version || manifest.version || '0.0.1',
     manifest_version: Number(manifest.manifest_version || 3),
     description: manifest.description || packageJson.description || '',
     uiContext: inferUIContext(manifest),
@@ -556,6 +565,7 @@ function buildTemplateEntry(templateDir, problems) {
     screenshot: detectScreenshot(templateDir, slug),
     icon: detectTemplateIcon(templateDir, slug, manifest),
     repositoryUrl: `https://github.com/${REPO}/tree/main/templates/${slug}`,
+    planable,
     ...purposeMeta,
     ...standInFacts(templateDir, rawMeta?.standIn, manifest),
     moreStandIns: (rawMeta?.moreStandIns ?? []).map((entry) => ({
@@ -630,6 +640,7 @@ export interface TemplateMeta {
   downloads?: Record<string, string>
   integrity?: Record<string, TemplateIntegrity>
   repositoryUrl?: string
+  planable: boolean
   purpose: string
   makeItYours: string[]
   selectors: string | null

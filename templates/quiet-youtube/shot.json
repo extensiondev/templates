@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "build": {
+    "template": "quiet-youtube",
+    "sha": "ce45562"
+  },
+  "browser": "chromium",
+  "surface": "popup",
+  "view": {
+    "width": 1000,
+    "height": 740,
+    "scale": 2,
+    "theme": "light"
+  },
+  "pin": "d0514a7c31cf8a4fdbe5ef7394411afbaf6e0517",
+  "png": "cdd0406b3bf439049c9d9ba2d68e3ef05d4eec514edeae9b90f9a70f2549637d",
+  "state": "eyJ2IjoxLCJzdXJmYWNlIjoicG9wdXAifQ",
+  "draft": true
+}
