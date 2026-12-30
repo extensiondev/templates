@@ -3,7 +3,7 @@
   "sourceRepo": "extensiondev/templates",
   "generatorVersion": "2",
   "commit": "main",
-  "generatedAt": "2026-12-30T14:48:47.637Z",
+  "generatedAt": "2026-12-30T18:58:11.496Z",
   "templates": [
     {
       "slug": "ai-chat-companion",
@@ -2102,7 +2102,7 @@
         "edge",
         "firefox"
       ],
-      "screenshot": null,
+      "screenshot": "templates/pause-distracting-sites/screenshot.png",
       "icon": "templates/pause-distracting-sites/src/images/icon.png",
       "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/pause-distracting-sites",
       "planable": true,
@@ -2310,7 +2310,7 @@
         "edge",
         "firefox"
       ],
-      "screenshot": null,
+      "screenshot": "templates/quiet-youtube/screenshot.png",
       "icon": "templates/quiet-youtube/src/images/icon.png",
       "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/quiet-youtube",
       "planable": true,
@@ -2624,7 +2624,7 @@
         "edge",
         "firefox"
       ],
-      "screenshot": null,
+      "screenshot": "templates/tab-counter/screenshot.png",
       "icon": "templates/tab-counter/src/images/icon.png",
       "repositoryUrl": "https://github.com/extensiondev/templates/tree/main/templates/tab-counter",
       "planable": true,

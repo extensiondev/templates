@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "build": {
+    "template": "tab-counter",
+    "sha": "ce45562"
+  },
+  "browser": "chromium",
+  "surface": "popup",
+  "view": {
+    "width": 1000,
+    "height": 740,
+    "scale": 2,
+    "theme": "light"
+  },
+  "pin": "d0514a7c31cf8a4fdbe5ef7394411afbaf6e0517",
+  "png": "5bcd2c23465025984969a20971031561ae43c682615470d78396cbbd7cc4cbee",
+  "state": "eyJ2IjoxLCJzdXJmYWNlIjoicG9wdXAifQ",
+  "draft": true
+}

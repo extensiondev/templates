@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "build": {
+    "template": "pause-distracting-sites",
+    "sha": "ce45562"
+  },
+  "browser": "chromium",
+  "surface": "popup",
+  "view": {
+    "width": 1000,
+    "height": 740,
+    "scale": 2,
+    "theme": "light"
+  },
+  "pin": "d0514a7c31cf8a4fdbe5ef7394411afbaf6e0517",
+  "png": "ccb435fffd97fccfb369d10adb08d5b960c895641c24ded6cf3af274af31c3b8",
+  "state": "eyJ2IjoxLCJzdXJmYWNlIjoicG9wdXAifQ",
+  "draft": true
+}
