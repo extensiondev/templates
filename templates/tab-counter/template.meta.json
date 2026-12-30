@@ -1,0 +1,29 @@
+{
+  "title": "Count your tabs",
+  "tags": ["tabs", "productivity", "background", "popup", "no-build"],
+  "difficulty": "beginner",
+  "timeToFirstSuccessMinutes": 1,
+  "firstSteps": [
+    "Load the src folder as an unpacked extension, or run npx extension dev",
+    "Open and close a few tabs and watch the number on the toolbar button",
+    "Click the button to see the count for this window and for all windows"
+  ],
+  "useCases": [
+    "Keep an eye on how many tabs you have open",
+    "A first extension you can change from a chat with no install or build",
+    "Starting point for a toolbar badge that a background script keeps current"
+  ],
+  "docsUrl": "https://docs.extension.dev/",
+  "purpose": "Shows how many tabs are open in the current window on the toolbar button, with the count in a small popup.",
+  "makeItYours": [
+    "Turn the badge red when I have more than 20 tabs open.",
+    "Count the tabs in every window on the badge, not only this one.",
+    "List the five sites with the most open tabs in the popup."
+  ],
+  "selectors": null,
+  "standIn": null,
+  "standInUrl": null,
+  "target": null,
+  "shelf": "purpose",
+  "builtWith": null
+}

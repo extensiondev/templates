@@ -28,7 +28,11 @@ export function listTemplateDirs() {
     .readdirSync(TEMPLATES_DIR, {withFileTypes: true})
     .filter((entry) => entry.isDirectory())
     .map((entry) => path.join(TEMPLATES_DIR, entry.name))
-    .filter((dir) => fs.existsSync(path.join(dir, 'package.json')))
+    .filter(
+      (dir) =>
+        fs.existsSync(path.join(dir, 'package.json')) ||
+        fs.existsSync(path.join(dir, 'src', 'manifest.json'))
+    )
     .sort()
 }
 

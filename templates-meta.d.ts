@@ -52,6 +52,7 @@ export interface TemplateMeta {
   downloads?: Record<string, string>
   integrity?: Record<string, TemplateIntegrity>
   repositoryUrl?: string
+  planable: boolean
   purpose: string
   makeItYours: string[]
   selectors: string | null
