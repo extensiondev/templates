@@ -8,7 +8,7 @@ Every file is one the browser loads as it is, on Manifest V3 for Chrome, Firefox
 
 ## What it can read
 
-The page script loads on every http and https page, because the list of sites is yours to change. On each page it reads only the address's host name and compares it with your list; on any other site it does nothing. The list, the countdown and the on/off switch are saved in the browser's extension storage. A pass for a site you chose to continue to is kept in that site's session storage for the tab. It makes no network requests.
+It reads only the address of each page to decide whether to show the countdown, and sends nothing anywhere. The page script loads on every http and https page, because the list of sites is yours to change. On each page it reads only the address's host name and compares it with your list; on any other site it does nothing. The list, the countdown and the on/off switch are saved in the browser's extension storage. A pass for a site you chose to continue to is kept in that site's session storage for the tab. It makes no network requests.
 
 ## How it works
 
