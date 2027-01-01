@@ -98,7 +98,8 @@ Per store answer sheets, filled from the two lines above:
 ### Single purpose
 
 Puts a short countdown in front of the sites you list, with a popup switch
-to turn it on or off.
+to turn it on or off. It reads only the address of each page to decide
+whether to show the countdown, and sends nothing anywhere.
 
 ### Permissions justification
 
