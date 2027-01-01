@@ -130,8 +130,8 @@ TODO the steps a reviewer follows to exercise the extension, with test
 credentials when sign-in is required. Keep the build paragraph below: AMO
 wants a reproducible build for a bundled package.
 
-Build from source with Node 24.18.1 and Extension.js 4.4.5: run
-npx extension@4.4.5 build --browser firefox. The upload is dist/firefox,
+Build from source with Node 24.18.1 and Extension.js 4.6.0: run
+npx extension@4.6.0 build --browser firefox. The upload is dist/firefox,
 byte for byte. Upload the repository at the built commit as the source
 archive.
 
