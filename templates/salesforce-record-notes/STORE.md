@@ -133,7 +133,7 @@ TODO the steps a reviewer follows to exercise the extension, with test
 credentials when sign-in is required. Keep the build paragraph below: AMO
 wants a reproducible build for a bundled package.
 
-Build from source with Node 24.18.1, npm 12.0.2 and Extension.js 4.4.5: run
+Build from source with Node 24.18.1, npm 12.0.2 and Extension.js 4.6.0: run
 npm ci, then npm run build:firefox. The
 upload is dist/firefox, byte for byte. Upload the repository at the built
 commit as the source archive.

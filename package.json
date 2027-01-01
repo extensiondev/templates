@@ -27,6 +27,6 @@
     "templates-meta.d.ts"
   ],
   "devDependencies": {
-    "extension": "4.4.5"
+    "extension": "4.6.0"
   }
 }
